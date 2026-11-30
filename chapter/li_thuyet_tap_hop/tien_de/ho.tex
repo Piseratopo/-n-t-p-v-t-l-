@@ -415,7 +415,7 @@ Với mọi $f$ thuộc $\left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \i
 \end{cases}$. Từ định nghĩa tích Đề-các, $f$ là một ánh xạ có tập nguồn $I$ và có $\begin{cases}
    \forall i \in I, f(i) \in B(i) \\
    \forall i \in I, f(i) \in C(i)
-\end{cases}$. Sử dụng tính chất phân phối của lượng từ phổ quát đối với phép hội, suy ra được $\forall i \in I, \left( f(i) \in B(i) \land f(i) \in C(i) \right)$, dẫn đến $\forall i \in I, f(i) \in B(i) \cap C(i)$. Vì với mọi $i \in I$, $f(i) \in B(i) \cap C(i) \subseteq \mathcal{F}$ nên $f \in \mathcal{F}^I$. Từ định nghĩa, có $f \in \prod_{i \in I}(B(i) \cap C(i))$. Chúng ta đã khẳng định được \begin{equation*}
+\end{cases}$. Sử dụng tính chất phân phối của lượng từ phổ quát đối với phép hội, suy ra được $\forall i \in I, \left( f(i) \in B(i) \land f(i) \in C(i) \right)$, dẫn đến $\forall i \in I, f(i) \in B(i) \cap C(i)$. Vì $B(i) \cap C(i) \subseteq \mathcal{F}$ nên $f \in \mathcal{F}^I$. Từ định nghĩa, có $f \in \prod_{i \in I}(B(i) \cap C(i))$. Chúng ta đã khẳng định được \begin{equation*}
 \left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right) \subseteq \prod_{i \in I}(B(i) \cap C(i)).
 \end{equation*}
 
@@ -429,25 +429,25 @@ Xét $g$ thuộc $\prod_{i \in I}(B(i) \cap C(i))$ tùy ý. Từ định nghĩa 
 
 Từ đó, có ngay được $\prod_{i \in I}(B(i) \cap C(i)) = \left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right)$. Điều phải chứng minh.
 
-\stepSubexercise Với mọi $i \in I$, $B(i)$ và $C(i)$ đều xác định duy nhất. Cho nên, tồn tại một và chỉ một $B(i) \cup C(i)$ ứng với mỗi $i$. Vì thế, $\left(B(i) \cup C(i)\right)_{i \in I}$ được định nghĩa tốt. Đặt $F_{B \cup C} = \bigcup_{i \in I}(B(i) \cup C(i))$.
+\stepSubexercise Với mọi $i \in I$, $B(i)$ và $C(i)$ đều xác định duy nhất. Cho nên, tồn tại một và chỉ một $B(i) \cup C(i)$ ứng với mỗi $i$. Vì thế, $\left(B(i) \cup C(i)\right)_{i \in I}$ được định nghĩa tốt. Đặt $\mathfrak{F} = \bigcup_{i \in I}(B(i) \cup C(i))$.
 
-Với mọi phần tử $b$ thuộc $\left(\prod_{i \in I}B(i)\right) \cup \left(\prod_{i \in I}C(i)\right)$, chúng ta có $b$ là ánh xạ thuộc $\left(\bigcup_{i \in I}B(i)\right)^I$ hoặc $\left(\bigcup_{i \in I}C(i)\right)^I$ (nên trong cả hai khả năng đều có $b \in F_{B \cup C}^I$) và $
+Với mọi phần tử $b$ thuộc $\left(\prod_{i \in I}B(i)\right) \cup \left(\prod_{i \in I}C(i)\right)$, chúng ta có $b$ là ánh xạ thuộc $\left(\bigcup_{i \in I}B(i)\right)^I$ hoặc $\left(\bigcup_{i \in I}C(i)\right)^I$ (nên trong cả hai khả năng đều có $b \in \mathfrak{F}^I$) và $
    \left[\begin{aligned}
       \forall i \in I, b(i) \in B(i) \\
       \forall i \in I, b(i) \in C(i)
    \end{aligned}\right.
-$. Cả hai khả năng đều suy ra được $\forall i \in I, \left(b(i) \in B(i) \lor b(i) \in C(i)\right)$, hay $\forall i \in I, b(i) \in B(i) \cup C(i)$. Kết hợp với $b \in F_{B \cup C}^I$, có \begin{equation*}
+$. Cả hai khả năng đều suy ra được $\forall i \in I, \left(b(i) \in B(i) \lor b(i) \in C(i)\right)$, hay $\forall i \in I, b(i) \in B(i) \cup C(i)$. Kết hợp với $b \in \mathfrak{F}^I$, có \begin{equation*}
    \forall b \in \left(\prod_{i \in I}B(i)\right) \cup \left(\prod_{i \in I}C(i)\right), b \in \prod_{i \in I}\left(B(i) \cup C(i)\right).
 \end{equation*} 
 
 Vì vậy, $\left(\prod_{i \in I}B(i)\right) \cup \left(\prod_{i \in I}C(i)\right) \subseteq \prod_{i \in I}\left(B(i) \cup C(i)\right)$. Qua đó, có được điều phải chứng minh.
 
-\stepSubexercise Tương tự như các phần trước, chúng ta có thể khẳng định $\left(B(i) \setminus C(i)\right)_{i \in I}$ có nghĩa. Dưới điều kiện $I \neq \varnothing$, gọi $b \in \prod_{i \in I}\left(B(i) \setminus C(i)\right)$. Khi đó, $b \in \left(\bigcup_{i \in I}(B(i) \setminus C(i))\right)^I \subseteq \left(\bigcup_{i \in I}B(i)\right)^I$ và $\forall i \in I, \left(b(i) \in B(i) \land b(i) \notin C(i)\right)$. Tính chất phân phối quen thuộc cho chúng ta $\forall i \in I, b(i) \in B(i) \land \forall i \in I, b(i) \notin C(i)$. Vì $I$ không phải là tập hợp rỗng, chúng ta có thể gọi ra phần tử $j$ từ $I$ sao cho $b(j) \notin C(j)$ để có $\overline{\forall i \in I, b(i) \in C(i)}$. Từ đó, kết hợp với $b \in \left(\bigcup_{i \in I}B(i)\right)^I$, từ $\begin{cases}
+\stepSubexercise Tương tự như các phần trước, chúng ta có thể khẳng định $\left(B(i) \setminus C(i)\right)_{i \in I}$ có nghĩa. Dưới điều kiện $I \neq \varnothing$, gọi $b \in \prod_{i \in I}\left(B(i) \setminus C(i)\right)$. Khi đó, $b \in \left(\bigcup_{i \in I}(B(i) \setminus C(i))\right)^I$, tập con của $\left(\bigcup_{i \in I}B(i)\right)^I$, và, với mọi $i \in I$, $b(i) \in B(i)$ và $b(i) \notin C(i)$. Tính chất phân phối quen thuộc cho chúng ta $\forall i \in I, b(i) \in B(i) \land \forall i \in I, b(i) \notin C(i)$. Vì $I$ không phải là tập hợp rỗng, chúng ta có thể gọi ra phần tử $j$ từ $I$ sao cho $b(j) \notin C(j)$ để có $\overline{\forall i \in I, b(i) \in C(i)}$. Từ đó, kết hợp với $b \in \left(\bigcup_{i \in I}B(i)\right)^I$, từ $\begin{cases}
    \forall i \in I, b(i) \in B(i) \\
    \overline{\forall i \in I, b(i) \in C(i)}
 \end{cases}$ chúng ta suy ra $\begin{cases}
    b \in \prod_{i \in I}B(i) \\
    b \notin \prod_{i \in I}C(i)
-\end{cases}$. Suy ra, $b \in \left(\prod_{i \in I}B(i)\right) \setminus \left(\prod_{i \in I}C(i)\right)$. Hiển nhiên rằng lập luận này kéo theo $\prod_{i \in I}\left(B(i) \setminus C(i)\right) \subseteq \left(\prod_{i \in I}B(i)\right) \setminus \left(\prod_{i \in I}C(i)\right)$ khi $I \neq \varnothing$. Điều phải chứng minh.
+\end{cases}$. Suy ra, $b \in \left(\prod_{i \in I}B(i)\right) \setminus \left(\prod_{i \in I}C(i)\right)$. Hiển nhiên rằng lập luận này kéo theo $\prod_{i \in I}\left(B(i) \setminus C(i)\right) \subseteq \left(\prod_{i \in I}B(i)\right) \setminus \left(\prod_{i \in I}C(i)\right)$ khi $I \neq \varnothing$. Như vậy, được điều phải chứng minh.
 
 
