@@ -407,25 +407,22 @@ $. Chứng minh rằng
 
 \resetSubexercise Đặt $F = \bigcup_{i \in I}A(i)$ và $G = \bigcup_{i \in I}B(i)$. Từ giả thiết $\forall i \in I, B(i) \subseteq A(i)$, có $G \subseteq F$. Xét $b$ bất kì thuộc $\prod_{i \in I}B(i)$, từ định nghĩa tích Đề-các, $b \in G^I$ và $\forall i \in I, b(i) \in B(i)$. Sử dụng $G \subseteq F$, dễ thấy có thể coi như $b: I \to F$ là một thác triển của $b: I \to G$, suy ra, $b \in F^I$. Hơn nữa, kết hợp $\forall i \in I, b(i) \in B(i)$ với $\forall i \in I, B(i) \subseteq A(i)$, chúng ta có $\forall i \in I, b(i) \in A(i)$. Do đó, $b \in \prod_{i \in I}A(i)$. Qua đó, chúng ta có được $\prod_{i \in I}B(i) \subseteq \prod_{i \in I}A(i)$, tức điều phải chứng minh.
 
-\stepSubexercise Với mọi $i \in I$, $B(i)$ và $C(i)$ đều xác định duy nhất. Cho nên, tồn tại một và chỉ một $B(i) \cap C(i)$ ứng với mỗi $i$. Vì thế, $\left(B(i) \cap C(i)\right)_{i \in I}$ được định nghĩa tốt. Đặt $F_{B \cap C} = \bigcup_{i \in I}(B(i) \cap C(i))$.
+\stepSubexercise Với mọi $i \in I$, $B(i)$ và $C(i)$ đều xác định duy nhất. Cho nên, tồn tại một và chỉ một $B(i) \cap C(i)$ ứng với mỗi $i$. Vì thế, $\left(B(i) \cap C(i)\right)_{i \in I}$ được định nghĩa tốt. Đặt $\mathcal{F} = \bigcup_{i \in I}(B(i) \cap C(i))$.
 
 Với mọi $f$ thuộc $\left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right)$, từ định nghĩa phép giao, có được $\begin{cases}
    f \in \left(\prod_{i \in I}B(i)\right) \\
    f \in \left(\prod_{i \in I}C(i)\right)
-\end{cases}$. Từ định nghĩa tích Đề-các, $f$ là một ánh xạ có tập nguồn $I$ và có \begin{equation*}
-   \begin{cases}
-      \forall i \in I, f(i) \in B(i) \\
-      \forall i \in I, f(i) \in C(i)
-   \end{cases}.
-\end{equation*}
-Sử dụng tính chất phân phối của lượng từ phổ quát với phép hội, suy ra được $\forall i \in I, \left( f(i) \in B(i) \land f(i) \in C(i) \right)$, dẫn đến $\forall i \in I, f(i) \in B(i) \cap C(i)$. Vì với mọi $i \in I$, $f(i) \in B(i) \cap C(i) \subseteq F_{B \cap C}$ nên $f \in F_{B \cap C}^I$. Từ định nghĩa, có $f \in \prod_{i \in I}(B(i) \cap C(i))$. Chúng ta đã khẳng định được \begin{equation*}
-   \left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right) \subseteq \prod_{i \in I}(B(i) \cap C(i)).
+\end{cases}$. Từ định nghĩa tích Đề-các, $f$ là một ánh xạ có tập nguồn $I$ và có $\begin{cases}
+   \forall i \in I, f(i) \in B(i) \\
+   \forall i \in I, f(i) \in C(i)
+\end{cases}$. Sử dụng tính chất phân phối của lượng từ phổ quát đối với phép hội, suy ra được $\forall i \in I, \left( f(i) \in B(i) \land f(i) \in C(i) \right)$, dẫn đến $\forall i \in I, f(i) \in B(i) \cap C(i)$. Vì với mọi $i \in I$, $f(i) \in B(i) \cap C(i) \subseteq \mathcal{F}$ nên $f \in \mathcal{F}^I$. Từ định nghĩa, có $f \in \prod_{i \in I}(B(i) \cap C(i))$. Chúng ta đã khẳng định được \begin{equation*}
+\left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right) \subseteq \prod_{i \in I}(B(i) \cap C(i)).
 \end{equation*}
 
-Xét $g$ thuộc $\prod_{i \in I}(B(i) \cap C(i))$ tùy ý. Từ định nghĩa tích Đề-các, $g \in F_{B \cap C}^I$ và có được $\forall i \in I, g(i) \in B(i) \cap C(i)$, hay $\forall i \in I, \left(g(i) \in B(i) \land g(i) \in C(i)\right)$. Chiều ngược lại của tính chất phân phối vừa đề cập cũng đúng, cho nên có được $\begin{cases}
+Xét $g$ thuộc $\prod_{i \in I}(B(i) \cap C(i))$ tùy ý. Từ định nghĩa tích Đề-các, $g \in \mathcal{F}^I$ và có được $\forall i \in I, g(i) \in B(i) \cap C(i)$, hay $\forall i \in I, \left(g(i) \in B(i) \land g(i) \in C(i)\right)$. Chiều ngược lại của tính chất phân phối vừa đề cập cũng đúng, cho nên có được $\begin{cases}
    \forall i \in I, g(i) \in B(i) \\
    \forall i \in I, g(i) \in C(i)
-\end{cases}$. Ngoài ra, do $F_{B \cap C} \subseteq \bigcup_{i \in I}B(i)$ và $F_{B \cap C} \subseteq \bigcup_{i \in I}C(i)$ nên $g \in \left(\bigcup_{i \in I}B(i)\right)^I$ và $g \in \left(\bigcup_{i \in I}C(i)\right)^I$. Tiếp tục áp dụng định nghĩa của tích Đề-các một lần nữa, có được $g \in \prod_{i \in I}B(i) \land g \in \prod_{i \in I}C(i)$, đồng nghĩa với $g \in \left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right)$. Vì vậy, 
+\end{cases}$. Ngoài ra, do $\mathcal{F} \subseteq \bigcup_{i \in I}B(i)$ và $\mathcal{F} \subseteq \bigcup_{i \in I}C(i)$ nên $g \in \left(\bigcup_{i \in I}B(i)\right)^I$ và $g \in \left(\bigcup_{i \in I}C(i)\right)^I$. Tiếp tục áp dụng định nghĩa của tích Đề-các một lần nữa, có được $g \in \prod_{i \in I}B(i) \land g \in \prod_{i \in I}C(i)$, đồng nghĩa với $g \in \left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right)$. Vì vậy, 
 \begin{equation*}
    \prod_{i \in I}(B(i) \cap C(i)) \subseteq \left(\prod_{i \in I}B(i)\right) \cap \left(\prod_{i \in I}C(i)\right).
 \end{equation*}
