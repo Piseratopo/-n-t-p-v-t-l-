@@ -45,10 +45,15 @@ Bây giờ, chúng ta sẽ chứng minh dãy số vô hạn tạo ra bởi $g$ l
 \end{equation*}
 Từ đó, có $h = g$. Chúng ta đã đạt được tất cả những điều phải chứng minh.
 
-Chúng ta có thể mở rộng tính chất truy hồi để có khẳng định sau:
+Sử dụng tính chất truy hồi đó, chúng ta có một khẳng định mở rộng sau:
+
 \begin{quotation}
-   Cho tập $x$ khác rỗng và $f: x \to x$ là một ánh xạ. Với mọi $n \in \mathbb{N}$, tồn tại duy nhất một ánh xạ $f^n: x \to x$ sao cho \begin{itemize}
-      \item $\forall a \in x, f^0(a) = a$;
-      \item $\forall n \in \mathbb{N}, \forall a \in A, f^{s(n)}(a) = f(f^n(a))$.
-   \end{itemize}
+    Cho $x$ là một tập hợp và $R \subseteq x \times x$ là một quan hệ hai ngôi trên $x$. Tồn tại duy nhất một dãy vô hạn $(R^n)_{n \in \mathbb{N}}$ trong $\mathfrak{P}(x \times x)$ sao cho:
+    \[
+    \begin{cases}
+        R^0 = \mathds{1}_x \\
+        \forall n \in \mathbb{N},\; R^{s(n)} = R \circ R^n
+    \end{cases}.
+    \]
 \end{quotation}
+Ở đây, $R^n$ được gọi là \defText{lũy thừa thứ $n$ của quan hệ $R$}. Định nghĩa này tương thích với định nghĩa tích các quan hệ đã đề cập trước đó $\left(R^2 = R \circ R^1 = R \circ (R \circ R^0) = R \circ (R \circ \mathds{1}_x) = R \circ R\right)$\footnote{Chúng ta chưa đề cập đến cộng trừ số tự nhiên mà đã có lũy thừa các quan hệ rồi. Đó là sự ảo diệu của lí thuyết tập hợp.}.
