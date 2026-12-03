@@ -1,11 +1,11 @@
-\section{Dãy số}
+\section{Dãy}
 
-Thông thường, tập $\mathbb{N}$ sẽ được viết dưới dạng $\{0; 1; 2; \dots\}$. Nếu tương ứng, một số hoặc tất cả, các phần tử theo thứ tự của $\mathbb{N}$ vào các phần tử bên trong $x$, chúng ta sẽ tạo ra một \defText{dãy số}. Chính xác hơn, nếu $f$ là một ánh xạ nối từ $\mathbb{N}$ vào $x$, định nghĩa họ $(f(i))_{i \in \mathbb{N}}$ là \defText{dãy số vô hạn} (trong $x$). 
+Thông thường, tập $\mathbb{N}$ sẽ được viết dưới dạng $\{0; 1; 2; \dots\}$. Nếu tương ứng, một số hoặc tất cả, các phần tử theo thứ tự của $\mathbb{N}$ vào các phần tử bên trong $x$, chúng ta sẽ tạo ra một \defText{dãy}. Chính xác hơn, nếu $f$ là một ánh xạ nối từ $\mathbb{N}$ vào $x$, định nghĩa họ $(f(i))_{i \in \mathbb{N}}$ là \defText{dãy vô hạn} (trong $x$). 
 
-Tiên đề quy nạp cho phép chúng ta chứng minh nhiều kết quả hữu ích liên quan đến dãy số, trong đó là khả năng xác định chuỗi bằng phương pháp \defText{truy hồi}.
+Tiên đề quy nạp cho phép chúng ta chứng minh nhiều kết quả hữu ích liên quan đến dãy, trong đó là khả năng xác định chuỗi bằng phương pháp \defText{truy hồi}.
 
 \begin{quotation}
-    Cho $x$ là một tập khác rỗng và $f: x \to x$ là một ánh xạ. Lấy $\bar{a} \in x$. Khi đó, tồn tại duy nhất một dãy số vô hạn $(t(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
+    Cho $x$ là một tập khác rỗng và $f: x \to x$ là một ánh xạ. Lấy $\bar{a} \in x$. Khi đó, tồn tại duy nhất một dãy vô hạn $(t(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
         \begin{cases}
             f(0) = \bar{a}\\
             \forall i \in \mathbb{N}, t(s(i)) = f(t(i))
@@ -13,7 +13,7 @@ Tiên đề quy nạp cho phép chúng ta chứng minh nhiều kết quả hữu
     \end{equation*}
 \end{quotation}
 
-Để chứng minh tính chất này, chúng ta cần nhắc lại rằng một dãy số vô hạn chính là một họ, một họ thì là một ánh xạ, một ánh xạ là một quan hệ, và quan hệ đang xét là một tập con của $\mathbb{N} \times x$. Do đó, xét tập hợp tất cả các quan hệ trên $\mathbb{N} \times x$ --- chính là tập $\mathfrak{P}(\mathbb{N} \times x)$ ---, gọi $R$ trong tập hợp đó có \defText{tính chất truy hồi} nếu và chỉ nếu $R$ thỏa mãn:
+Để chứng minh tính chất này, chúng ta cần nhắc lại rằng một dãy vô hạn chính là một họ, một họ thì là một ánh xạ, một ánh xạ là một quan hệ, và quan hệ đang xét là một tập con của $\mathbb{N} \times x$. Do đó, xét tập hợp tất cả các quan hệ trên $\mathbb{N} \times x$ --- chính là tập $\mathfrak{P}(\mathbb{N} \times x)$ ---, gọi $R$ trong tập hợp đó có \defText{tính chất truy hồi} nếu và chỉ nếu $R$ thỏa mãn:
 \begin{itemize}
    \item $0\;R\;\bar{a}$;
    \item $\forall i \in \mathbb{N}, \forall a \in A, \left(i\;R\;a \implies s(i)\;R\;f(a)\right)$.
@@ -32,9 +32,9 @@ Tiếp theo, chúng ta cần khẳng định $s(n) \in T$ khi $n \in T$. Chứng
 Kết hợp với mệnh đề hiển nhiên là $T \subseteq \mathbb{N}$, có $T = \mathbb{N}$ theo quy nạp. Sử dụng định nghĩa của $T$, có thể suy ra được \begin{equation*}
    \forall i \in \mathbb{N}, \exists ! a \in x, i\;g\;a.
 \end{equation*}
-Theo định nghĩa, $g$ là một ánh xạ từ $\mathbb{N}$ đến $x$. Cũng có thể phát biểu rằng $(g(i))_{i \in \mathbb{N}}$ là một dãy số vô hạn trong $x$. 
+Theo định nghĩa, $g$ là một ánh xạ từ $\mathbb{N}$ đến $x$. Cũng có thể phát biểu rằng $(g(i))_{i \in \mathbb{N}}$ là một dãy vô hạn trong $x$. 
 
-Bây giờ, chúng ta sẽ chứng minh dãy số vô hạn tạo ra bởi $g$ là duy nhất thỏa mãn. Giả thiết rằng cũng có một dãy số vô hạn $(h(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
+Bây giờ, chúng ta sẽ chứng minh dãy vô hạn tạo ra bởi $g$ là duy nhất thỏa mãn. Giả thiết rằng cũng có một dãy vô hạn $(h(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
    \begin{cases}
       h(0) = \bar{a} \\
       \forall i \in \mathbb{N}, h(s(i)) = f(h(i)).
@@ -48,12 +48,57 @@ Từ đó, có $h = g$. Chúng ta đã đạt được tất cả những điề
 Sử dụng tính chất truy hồi đó, chúng ta có một khẳng định mở rộng sau:
 
 \begin{quotation}
-    Cho $x$ là một tập hợp và $R \subseteq x \times x$ là một quan hệ hai ngôi trên $x$. Tồn tại duy nhất một dãy vô hạn $(R^n)_{n \in \mathbb{N}}$ trong $\mathfrak{P}(x \times x)$ sao cho:
-    \[
-    \begin{cases}
-        R^0 = \mathds{1}_x \\
-        \forall n \in \mathbb{N},\; R^{s(n)} = R \circ R^n
-    \end{cases}.
-    \]
+   Cho $x$ là một tập hợp và $R \subseteq x \times x$ là một quan hệ hai ngôi trên $x$. Tồn tại duy nhất một dãy vô hạn $(R^n)_{n \in \mathbb{N}}$ trong $\mathfrak{P}(x \times x)$ sao cho:
+   \[
+   \begin{cases}
+      R^0 = \mathds{1}_x \\
+      \forall n \in \mathbb{N},\; R^{s(n)} = R \circ R^n
+   \end{cases}.
+   \]
 \end{quotation}
 Ở đây, $R^n$ được gọi là \defText{lũy thừa thứ $n$ của quan hệ $R$}. Định nghĩa này tương thích với định nghĩa tích các quan hệ đã đề cập trước đó $\left(R^2 = R \circ R^1 = R \circ (R \circ R^0) = R \circ (R \circ \mathds{1}_x) = R \circ R\right)$\footnote{Chúng ta chưa đề cập đến cộng trừ số tự nhiên mà đã có lũy thừa các quan hệ rồi. Đó là sự ảo diệu của lí thuyết tập hợp.}.
+
+
+\exercise Cho $X, Y$ là hai tập hợp khác rỗng, $\bar{a} \in X$, $\bar{b} \in Y$ và hai ánh xạ $f: X \times Y \to X$, $g: X \times Y \to Y$. Chứng minh rằng tồn tại duy nhất một cặp dãy vô hạn $(a(n))_{n \in \mathbb{N}}$ trong $X$ và $(b(n))_{n \in \mathbb{N}}$ trong $Y$ sao cho
+\[
+   \begin{cases}
+      a(0) = \bar{a} \land b(0) = \bar{b} \\
+      \forall n \in \mathbb{N},\left( a(s(n)) = f((a(n); b(n))) \land b(s(n)) = g((a(n); b(n)))\right)
+   \end{cases}.
+\]
+
+\solution 
+
+Gọi $h$ là quan hệ trong $X \times Y$ thỏa mãn mệnh đề:
+$\forall d \in X \times Y, \forall e \in X \times Y, ()$
+
+
+\exercise Giả sử rằng tồn tại $(A(n))_{n \in \mathbb{N}}$ là dãy các tập con không rỗng của $\mathcal{A}$ và tồn tại $(f(n))_{n \in \mathbb{N}}$ là dãy các ánh xạ thỏa mãn với mọi $n \in \mathbb{N}$, $f(n)$ là ánh xạ từ $A(n)$ đến $A(s(n))$. Gọi $\bar{a} \in A(0)$. Chứng minh rằng tồn tại duy nhất một dãy vô hạn $(a(n))_{n \in \mathbb{N}}$ trong $\mathcal{A}$ sao cho
+\[
+   \begin{cases}
+      a(0) = \bar{a} \\
+      \forall n \in \mathbb{N}, a(s(n)) = (f(n))(a(n))
+   \end{cases}.
+\]
+
+\solution
+
+\exercise Gọi $A$ là một tập khác rỗng. Quan hệ $\preccurlyeq$ là một quan hệ thứ tự trong $\mathfrak{P}(A)$ được định nghĩa là \[
+   \forall B \in \mathfrak{P}(A), C \in \mathfrak{P}(A), \left(B \preccurlyeq C \iff B \subseteq C\right).
+\]
+Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng.
+\begin{enumerate}
+   \item Chứng minh rằng tồn tại hai dãy vô hạn $(D(n))_{n \in \mathbb{N}}$ và $(T(n))_{n \in \mathbb{N}}$ trong $\mathfrak{P}(A)$ sao cho \[
+      \begin{cases}
+         D(0) = \varnothing \\
+         \forall n \in \mathbb{N}, D(s(n)) = S(D(n))
+      \end{cases} \quad\text{và}\quad
+      \begin{cases}
+         T(0) = A \\
+         \forall n \in \mathbb{N}, T(s(n)) = S(T(n))
+      \end{cases}.
+   \]
+   \item Chứng minh rằng
+\end{enumerate}
+
+\solution
