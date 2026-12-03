@@ -5,10 +5,10 @@ Thông thường, tập $\mathbb{N}$ sẽ được viết dưới dạng $\{0; 1
 Tiên đề quy nạp cho phép chúng ta chứng minh nhiều kết quả hữu ích liên quan đến dãy số, trong đó là khả năng xác định chuỗi bằng phương pháp \defText{truy hồi}.
 
 \begin{quotation}
-    Cho $x$ là một tập khác rỗng và $f: x \to x$ là một ánh xạ. Lấy $\bar{a} \in x$. Khi đó, tồn tại duy nhất một dãy số vô hạn $(f(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
+    Cho $x$ là một tập khác rỗng và $f: x \to x$ là một ánh xạ. Lấy $\bar{a} \in x$. Khi đó, tồn tại duy nhất một dãy số vô hạn $(t(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
         \begin{cases}
             f(0) = \bar{a}\\
-            \forall i \in \mathbb{N}, f(s(i)) = f(f(i))
+            \forall i \in \mathbb{N}, t(s(i)) = f(t(i))
         \end{cases}.
     \end{equation*}
 \end{quotation}
@@ -32,7 +32,23 @@ Tiếp theo, chúng ta cần khẳng định $s(n) \in T$ khi $n \in T$. Chứng
 Kết hợp với mệnh đề hiển nhiên là $T \subseteq \mathbb{N}$, có $T = \mathbb{N}$ theo quy nạp. Sử dụng định nghĩa của $T$, có thể suy ra được \begin{equation*}
    \forall i \in \mathbb{N}, \exists ! a \in x, i\;g\;a.
 \end{equation*}
-Theo định nghĩa, $g$ là một ánh xạ từ $\mathbb{N}$ đến $x$. Cũng có thể phát biểu rằng $(g(i))_{i \in \mathbb{N}}$ là một dãy số vô hạn trong $x$.
+Theo định nghĩa, $g$ là một ánh xạ từ $\mathbb{N}$ đến $x$. Cũng có thể phát biểu rằng $(g(i))_{i \in \mathbb{N}}$ là một dãy số vô hạn trong $x$. 
 
+Bây giờ, chúng ta sẽ chứng minh dãy số vô hạn tạo ra bởi $g$ là duy nhất thỏa mãn. Giả thiết rằng cũng có một dãy số vô hạn $(h(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
+   \begin{cases}
+      h(0) = \bar{a} \\
+      \forall i \in \mathbb{N}, h(s(i)) = f(h(i)).
+   \end{cases}
+\end{equation*}
+Đặt $U = \{i \in \mathbb{N} \mid h(i) = g(i)\}$. Trước hết, $U \subseteq \mathbb{N}$ theo cách đặt. Sau đó, có $0 \in U$ do $h(0) = g(0) = \bar{a}$. Cuối cùng, với mọi $i \in \mathbb{N}$, nếu $i \in U$ thì $h(i) = g(i)$, dẫn đến. Do tính chất truy hồi có được ở cả $h$ và $g$, chúng ta có $h(s(i)) = f(h(i)) = f(g(i)) = g(s(i))$, dẫn đến $s(i)$ cũng thuộc $U$. Vì vậy, sử dụng tính chất quy nạp của số tự nhiên, có $U = \mathbb{N}$, tức là, \begin{equation*}
+   \forall i \in \mathbb{N}, h(i) = g(i).
+\end{equation*}
+Từ đó, có $h = g$. Chúng ta đã đạt được tất cả những điều phải chứng minh.
 
-
+Chúng ta có thể mở rộng tính chất truy hồi để có khẳng định sau:
+\begin{quotation}
+   Cho tập $x$ khác rỗng và $f: x \to x$ là một ánh xạ. Với mọi $n \in \mathbb{N}$, tồn tại duy nhất một ánh xạ $f^n: x \to x$ sao cho \begin{itemize}
+      \item $\forall a \in x, f^0(a) = a$;
+      \item $\forall n \in \mathbb{N}, \forall a \in A, f^{s(n)}(a) = f(f^n(a))$.
+   \end{itemize}
+\end{quotation}
