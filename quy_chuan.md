@@ -8,12 +8,16 @@ Tài liệu "PFÉIV" cần được viết theo quy chuẩn chính tả như sau
 - Sử dụng ``` `` ``` và `''` để viết dấu ngoặc kép.
 - Đảm bảo định dạng kí hiệu thống nhất trong tài liệu, trong đó bao gồm kiểu hoa/thường, kiểu phông, kích cỡ, vân vân. Khi có thể, sử dụng những định dạng đã có trong `main.tex`.
 - Chỉ sử dụng màu đen và những màu đã được định nghĩa sẵn trong `main.tex` để viết và vẽ (ngoài trừ hình ảnh ngoài).
-- Đại từ nhân xưng: Khi cần ngôi thứ nhất, dùng "tác giả". Khi cần ngôi thứ hai, dùng "bạn đọc". Khi cần ngôi thứ nhất số nhiều mà bao gồm cả người đọc, dùng "chúng ta". Ví dụ điển hình: không viết `Ta có`, mà viết `Chúng ta có`.
+- Đại từ nhân xưng: Khi cần ngôi thứ nhất, dùng `tác giả`. Khi cần ngôi thứ hai, dùng `bạn đọc`. Khi cần ngôi thứ nhất số nhiều mà bao gồm cả người đọc, dùng "chúng ta". Ví dụ điển hình: không viết `Ta có`, mà viết `Chúng ta có`.
 - Chú thích tên bảng và tên hình cần phải có dấu chấm cuối câu.
 - Kích thước của một "Tab" bằng $3$ dấu cách.
+- Sử dụng quy tắc chính tả mới --- `i` sau một phụ âm ---. Ví dụ, `vật lí` chứ không phải `vật lý`, nhưng `quy tắc` chứ không phải `qui tắc` (vì `u` là nguyên âm).
+- Viết tên theo cách phiên âm, ngoại trừ duy nhất ở chú thích chân trang dành cho tên người xuất hiện lần đầu. Ví dụ: `lô-gích` chứ không phải `logic`, `véc-tơ` chứ không phải `vectơ` hay `vector`, `Anh-xtanh` chứ không phải `Einstein`. 
 
 ## Toán học
 
+- Lập luận toán học phải chính xác, không có lỗi.
+- Có thể giới thiệu các kiến thức, kí hiệu, phương pháp chưa định nghĩa để tạo một bức tranh tổng quan cho phần đang viết, nhưng không dùng nó để lập luận chi tiết lí thuyết hay các bài toán.
 - Với bài yêu cầu chứng minh, thì phải kết bằng "điều phải chứng minh" hoặc những câu mang ý nghĩa tương đương.
 - Kí hiệu số bằng hàm `num{}` từ thư viện `sinunitx`. Trong trường hợp cần viết số thập phân mà không dùng được hàm `num{}`, đặt dấu phẩy trong ngoặc kép như trong $1{,}23$ (`1{,}23`).
 - Kí hiệu tập hợp bằng kiểu liệt kê phần tử hay viết bộ số thì phân cách các phần tử bằng dấu `;`, kể cả các phần tử có phải là số hay không. Ví dụ: tập hợp $\left\{0; 1; 2\right\}$ hay bộ số $\left(a; b; c\right)$.
@@ -24,14 +28,14 @@ Tài liệu "PFÉIV" cần được viết theo quy chuẩn chính tả như sau
 $$
 2(x + 1) = 8 \iff x + 1 = 4 \iff x = 3.
 $$
-Ví dụ cho cách viết đúng, có thể viết lại như sau:
+Có thể viết đúng như sau:
 $$
 \begin{aligned}
 2(x + 1) = 8 &\iff x + 1 = 4; \\
 2(x + 1) = 8 &\iff x = 3 && \left(\text{để ý cách dùng dấu câu và vị trí của chúng}\right),
 \end{aligned}
 $$
-hoặc viết như sau (nhưng hạn chế)
+hoặc viết như sau (nhưng hạn chế):
 $$
 \begin{aligned}
 2(x + 1) &= 8; \\

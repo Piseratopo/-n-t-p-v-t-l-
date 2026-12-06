@@ -63,9 +63,19 @@ Từ đó suy ra $\forall y, (y \in u_1 \iff y \in u_2)$, tức là $u_1 = u_2$.
 
 Tập hợp này được gọi là \defText{hợp} của $x$ và kí hiệu là $$\defMath{\bigcup x}\text{ hoặc }\defMath{\bigcup_{A \in x} A}.$$
 
-Đặt $x = \{A; B\}$. Khi này, mọi phần tử của A và B đều là phần tử của $\bigcup x$ và ngược lại. Chúng ta có thể hiểu $\bigcup x$ như là hợp của hai tập hợp A và B, tức định nghĩa tương đương \begin{equation*}
+Đặt $x = \{A; B\}$. Khi này, mọi phần tử của $A$ và $B$ đều là phần tử của $\bigcup x$ và ngược lại. Chúng ta có thể hiểu $\bigcup x$ như là hợp của hai tập hợp $A$ và $B$, tức định nghĩa tương đương \begin{equation*}
    \defMath{A \cup B = \bigcup \{A; B\}}.
 \end{equation*}
+
+Nhờ phép hợp và tiên đề cặp, chúng ta đã có thể mở rộng cách viết liệt kê phần tử cho những tập hợp có từ ba phần tử trở lên. Chẳng hạn, với ba tập hợp $A$, $B$ và $C$, chúng ta định nghĩa
+\begin{equation*}
+   \defMath{\{A; B; C\} = \{A; B\} \cup \{C\} = \bigcup \big\{\{A; B\}; \{C\}\big\}}.
+\end{equation*}
+Như sẽ được chứng minh ngay ở bài tập đầu tiên bên dưới, $\{A; B; C\}$ là tập hợp duy nhất chứa và chỉ chứa $A$, $B$, $C$ làm phần tử. Bằng cách lặp lại từng bước ghép thêm một phần tử đơn lẻ, nếu đã xây dựng được tập hợp $\{A_1; A_2; \cdots; A_n\}$, chúng ta có thể đặt tiếp
+\begin{equation*}
+   \defMath{\{A_1; A_2; \cdots; A_n; A_{n+1}\} = \{A_1; A_2; \cdots; A_n\} \cup \{A_{n+1}\} = \bigcup \left\{\{A_1; A_2; \cdots; A_n\}; \{A_{n+1}\}\right\}}\footnotemark.
+\end{equation*}
+\footnotetext{Cần lưu ý rằng ở thời điểm hiện tại, khi chúng ta chưa xây dựng tập hợp số tự nhiên $\mathbb{N}$ và định lí đệ quy, cách viết có dấu ba chấm như $\{A_1; A_2; \cdots; A_n\}$ chỉ đóng vai trò là một quy ước viết tắt ở tầng ngôn ngữ trình bày cho một số bước ghép hữu hạn cụ thể.}
 
 \exercise Có các tập hợp $A$, $B$ và $C$. Chứng minh rằng tồn tại duy nhất một tập hợp $S$ thỏa mãn $\forall x, (x \in S \iff x = A \lor x = B \lor x = C)$.
 
@@ -97,9 +107,7 @@ Tất cả ba trường hợp đều cho kết quả $z \in S$. Do đó, $\foral
 
 Từ hai điều trên, chúng ta được $\forall x, (x \in S \iff x = A \lor x = B \lor x = C)$.
 
-Tiếp theo, giả sử tồn tại một tập hợp $S'$ khác cũng có tính chất $\forall x, (x \in S' \iff x = A \lor x = B \lor x = C)$. Từ đó suy ra $\forall x, (x \in S \iff x \in S')$, dẫn đến $S = S'$. Điều này chứng tỏ $S$ là tập duy nhất. Chúng ta có điều phải chứng minh.
-
-Chúng ta đặt $S$ bởi một kí hiệu quen thuộc hơn là $\{A; B; C\}$. Ngoài ra, chúng ta có thể mở rộng định nghĩa này cho nhiều phần tử hơn. Cụ thể, giả sử chúng ta có một tập $\{A_1; A_2; \cdots; A_n\}$. Chúng ta có thể thêm một phần tử vào tập này bằng cách đặt $$\defMath{\{A_1; A_2; \cdots; A_n; A_{n+1}\} = \bigcup \left\{\{A_1; A_2; \cdots; A_n\}; \{A_{n+1}\}\right\}}.$$
+Tiếp theo, giả sử tồn tại một tập hợp $S'$ khác cũng có tính chất $\forall x, (x \in S' \iff x = A \lor x = B \lor x = C)$. Từ đó suy ra $\forall x, (x \in S \iff x \in S')$, dẫn đến $S = S'$. Điều này chứng tỏ $S = \{A; B; C\}$ là tập duy nhất thỏa mãn. Chúng ta có điều phải chứng minh.
 
 \exercise Cho $A$, $B$, $C$ là các tập hợp. Chứng minh rằng
 \begin{multicols}{2}

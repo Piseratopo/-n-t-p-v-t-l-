@@ -267,14 +267,14 @@ Kết hợp lại, quan hệ đẳng giá đã được chứng minh. Từ đó,
 \end{align*}
 Qua đó, $\bigcap_{k \in K} D(k) = \left(\bigcap_{i \in I} A(i)\right) \cup \left(\bigcap_{j \in J} B(j)\right)$. Điều phải chứng minh.
 
-\exercise Cho $A$ và $B$ là hai tập hợp, $R$ là một quan hệ từ $A$ sang $B$. Với mọi họ $(m(i))_{i \in I}$ những tập con của $A$, chứng minh rằng $\Imf \left(R\middle|_{\left(\bigcup_{i \in I}m(i)\right) \times B} \right) = \bigcup_{i \in I} \left(\Imf(R|_{m(i) \times B})\right)$ và $\Imf \left(R\middle|_{\left(\bigcap_{i \in I}m(i)\right) \times B} \right) \subseteq \bigcap_{i \in I} \left(\Imf(R|_{m(i) \times B})\right)$.
+\exercise Cho $A$ và $B$ là hai tập hợp, $R$ là một quan hệ từ $A$ sang $B$. Với mọi họ $(m(i))_{i \in I}$ những tập con của $A$, chứng minh rằng $R\left[\bigcup_{i \in I} m(i)\right] = \bigcup_{i \in I} R[m(i)]$ và $R\left[\bigcap_{i \in I} m(i)\right] \subseteq \bigcap_{i \in I} R[m(i)]$.
 
 \solution
 
-Với mọi $i \in I$, chúng ta xác định được một và chỉ một $m(i)$. Vì thế, $\Imf(R|_{m(i) \times B})$ là duy nhất. Ngoài ra, $\Imf(R|_{m(i) \times B}) \subseteq B$, kéo theo xác định được họ $\left(\Imf(R|_{m(i) \times B})\right)_{i \in I}$ của $\mathfrak{P}(B)$.
+Với mọi $i \in I$, chúng ta xác định được một và chỉ một $m(i)$. Vì thế, $R[m(i)]$ là duy nhất. Ngoài ra, $R[m(i)] \subseteq B$, kéo theo xác định được họ $\left(R[m(i)]\right)_{i \in I}$ của $\mathfrak{P}(B)$.
 
-Xét $c$, giả sử $c \in \bigcup_{i \in I} \left(\Imf(R|_{m(i) \times B})\right)$. Có được rằng \begin{align*}
-   &\exists i \in I, c \in \Imf(R|_{m(i) \times B}); \\
+Xét $c$, giả sử $c \in \bigcup_{i \in I} R[m(i)]$. Có được rằng \begin{align*}
+   &\exists i \in I, c \in R[m(i)]; \\
    &\exists i \in I, \exists d \in m(i), d\;R\;c.
 \end{align*}
 Sử dụng cụ thể hóa lượng từ tồn tại, chúng ta có thể gọi $\mathfrak{i}$ và $\mathfrak{d}$ sao cho $\mathfrak{i} \in I \land \mathfrak{d} \in m(\mathfrak{i}) \land \mathfrak{d}\;R\;c$. Từ đó, hiển nhiên rằng
@@ -283,34 +283,34 @@ Sử dụng cụ thể hóa lượng từ tồn tại, chúng ta có thể gọi
    &\exists d, \left(\left(\exists i \in I, d \in m(i)\right) \land d\;R\;c\right) &\equationexplanation{tổng quát hóa $\mathfrak{d}$ thành $\exists d$}; \\
    &\exists d \in \bigcup_{i \in I}m(i), d\;R\;c.
 \end{align*}
-Do đó, suy ra được $c \in \Imf\left(R \middle|_{\left(\bigcup_{i \in I}m(i)\right) \times B}\right)$.
+Do đó, suy ra được $c \in R\left[\bigcup_{i \in I} m(i)\right]$.
 
-Bây giờ, giả thiết rằng $c \in \Imf\left(R \middle|_{\left(\bigcup_{i \in I}m(i)\right) \times B}\right)$. Khi đó, \begin{align*}
+Bây giờ, giả thiết rằng $c \in R\left[\bigcup_{i \in I} m(i)\right]$. Khi đó, \begin{align*}
    &\exists d \in \bigcup_{i \in I}m(i), d\;R\;c; \\
    &\exists d, \left(d \in \bigcup_{i \in I}m(i) \land d\;R\;c\right); \\
    &\exists d, \left(\left(\exists i \in I, d \in m(i)\right) \land d\;R\;c\right); \\
    &\exists d, \exists i \in I, \left(d \in m(i) \land d\;R\;c\right) \equationexplanation{áp dụng liên tiếp cttt và tqtt}; \\
-   &\exists d, \exists i \in I, c \in \Imf(R|_{m(i) \times B}).
+   &\exists d, \exists i \in I, c \in R[m(i)].
 \end{align*}
-$d$ không xuất hiện trong ``$c \in \Imf(R|_{m(i) \times B})$'' nên có khẳng định $\exists i \in I, c \in \Imf(R|_{m(i) \times B})$, dẫn đến $c \in \bigcup_{i \in I} \left(\Imf(R|_{m(i) \times B})\right)$. Vì vậy, $\Imf\left(R \middle|_{\left(\bigcup_{i \in I}m(i)\right) \times B}\right) = \bigcup_{i \in I} \left(\Imf(R|_{m(i) \times B})\right)$.
+$d$ không xuất hiện trong ``$c \in R[m(i)]$'' nên có khẳng định $\exists i \in I, c \in R[m(i)]$, dẫn đến $c \in \bigcup_{i \in I} R[m(i)]$. Vì vậy, $R\left[\bigcup_{i \in I} m(i)\right] = \bigcup_{i \in I} R[m(i)]$.
 
-Cuối cùng, hãy cho $c \in \Imf\left(R \middle|_{\left(\bigcap_{i \in I}m(i)\right) \times B}\right)$. Khi này, có $c \in B$ và tồn tại $d \in \bigcap_{i \in I}m(i)$ sao cho $d\;R\;c$. Từ đó, chúng ta có $\forall i \in I, d \in m(i) \land d\;R\;c$. Vì $d\;R\;c \implies \forall i \in I, d\;R\;c$ nên từ $\forall i \in I, d \in m(i) \land d\;R\;c$ suy ra được $\forall i \in I, (d \in m(i) \land d\;R\;c).$
-Từ đó, $\forall i \in I, c \in \Imf(R|_{m(i) \times B})$. Kết hợp với $c \in B$ để có $c \in \bigcap_{i \in I}(\Imf(R|_{m(i) \times B}))$. Qua đó, $\Imf \left(R\middle|_{\left(\bigcap_{i \in I}m(i)\right) \times B} \right)\subseteq \bigcap_{i \in I}(\Imf(R|_{m(i) \times B}))$. Chúng ta có điều phải chứng minh.
+Cuối cùng, hãy cho $c \in R\left[\bigcap_{i \in I} m(i)\right]$. Khi này, có $c \in B$ và tồn tại $d \in \bigcap_{i \in I}m(i)$ sao cho $d\;R\;c$. Từ đó, chúng ta có $\forall i \in I, d \in m(i) \land d\;R\;c$. Vì $d\;R\;c \implies \forall i \in I, d\;R\;c$ nên từ $\forall i \in I, d \in m(i) \land d\;R\;c$ suy ra được $\forall i \in I, (d \in m(i) \land d\;R\;c).$
+Từ đó, $\forall i \in I, c \in R[m(i)]$. Kết hợp với $c \in B$ để có $c \in \bigcap_{i \in I} R[m(i)]$. Qua đó, $R\left[\bigcap_{i \in I} m(i)\right]\subseteq \bigcap_{i \in I} R[m(i)]$. Chúng ta có điều phải chứng minh.
 
-\exercise Cho $A$ và $B$ là tập hợp, $f : A \to B$ là toàn ánh. Chứng minh rằng, nếu tập ảnh $\Imf(m)$ của họ $(m(i))_{i \in I}$ là một phân hoạch của $B$, thì tập ảnh $\Imf(H)$ của họ $H = \left(\Imf\left(f^{-1}\middle|_{m(i) \times A}\right)\right)_{i \in I}$ là một phân hoạch của $A$.
+\exercise Cho $A$ và $B$ là tập hợp, $f : A \to B$ là toàn ánh. Chứng minh rằng, nếu tập ảnh $\Imf(m)$ của họ $(m(i))_{i \in I}$ là một phân hoạch của $B$, thì tập ảnh $\Imf(H)$ của họ $H = \left(f^{-1}[m(i)]\right)_{i \in I}$ là một phân hoạch của $A$.
 
 \solution 
 
-Dễ thấy, với mỗi $i \in I$, $\Imf\left(f^{-1}\middle|_{m(i) \times A}\right)$ xác định duy nhất và nó là một tập con của $A$, nên $H = \left(\Imf\left(f^{-1}\middle|_{m(i) \times A}\right)\right)_{i \in I}$ là một họ phần tử của $\mathfrak{P}(A)$ và $\Imf(H) \in \mathfrak{P}(\mathfrak{P}(A))$.
+Dễ thấy, với mỗi $i \in I$, $f^{-1}[m(i)]$ xác định duy nhất và nó là một tập con của $A$, nên $H = \left(f^{-1}[m(i)]\right)_{i \in I}$ là một họ phần tử của $\mathfrak{P}(A)$ và $\Imf(H) \in \mathfrak{P}(\mathfrak{P}(A))$.
 
-Xét từ $\Imf(H)$ một phần tử $h$ tùy ý, tồn tại $i \in I$ sao cho $h = \Imf\left(f^{-1}\middle|_{m(i) \times A}\right)$. Nhận thấy rằng $m(i)$ là một phần tử trong phân hoạch $\Imf(m)$ của $B$, $m(i)$ phải có phần tử. Gọi một phần tử trong đó là $b$. Do $f$ toàn ánh, tồn tại $a \in A$ sao cho $b = f(a)$, hay, $b\;f^{-1}\;a$. Từ đó, có $a \in h$, suy ra \begin{equation*}
+Xét từ $\Imf(H)$ một phần tử $h$ tùy ý, tồn tại $i \in I$ sao cho $h = f^{-1}[m(i)]$. Nhận thấy rằng $m(i)$ là một phần tử trong phân hoạch $\Imf(m)$ của $B$, $m(i)$ phải có phần tử. Gọi một phần tử trong đó là $b$. Do $f$ toàn ánh, tồn tại $a \in A$ sao cho $b = f(a)$, hay, $b\;f^{-1}\;a$. Từ đó, có $a \in h$, suy ra \begin{equation*}
    \forall h \in \Imf(H), h \neq \varnothing.
 \end{equation*}
 
-Từ $\Imf(H)$ lấy các phần tử $c$ và $d$ sao cho $c \neq d$, tồn tại $i$ và $j$ cùng thuộc $I$ sao cho $c = \Imf\left(f^{-1}\middle|_{m(i) \times A}\right)$ và $d = \Imf\left(f^{-1}\middle|_{m(j) \times A}\right)$. Bởi $c$ và $d$ là hai tập khác nhau nên $m(i) \neq m(j)$. Ngoài ra, $m(i)$ và $m(j)$ thuộc cùng một phân hoạch $\Imf(m)$ nên $m(i)$ và $m(j)$ không có phần tử chung. Xét trường hợp mà $c$ và $d$ có chung phần tử $e$, bởi $
+Từ $\Imf(H)$ lấy các phần tử $c$ và $d$ sao cho $c \neq d$, tồn tại $i$ và $j$ cùng thuộc $I$ sao cho $c = f^{-1}[m(i)]$ và $d = f^{-1}[m(j)]$. Bởi $c$ và $d$ là hai tập khác nhau nên $m(i) \neq m(j)$. Ngoài ra, $m(i)$ và $m(j)$ thuộc cùng một phân hoạch $\Imf(m)$ nên $m(i)$ và $m(j)$ không có phần tử chung. Xét trường hợp mà $c$ và $d$ có chung phần tử $e$, bởi $
    \begin{cases}
-      c = \Imf\left(f^{-1}\middle|_{m(i) \times A}\right) \\
-      d = \Imf\left(f^{-1}\middle|_{m(j) \times A}\right)
+      c = f^{-1}[m(i)] \\
+      d = f^{-1}[m(j)]
    \end{cases}
 $, phải có $\begin{cases}
    f(e) \in m(i) \\
@@ -319,16 +319,16 @@ $, phải có $\begin{cases}
    \forall c \in \Imf(H), \forall d \in \Imf(H), (c \neq d \implies c \cap d = \varnothing).
 \end{equation*}
 
-Vì $\Imf(m)$ là một phân hoạch của $B$, với mọi $a \in A$, có $f(a) \in B$ nên tồn tại $i \in I$ sao cho $f(a) \in m(i)$. Do đó, $a \in \Imf\left(f^{-1}\middle|_{m(i) \times A}\right)$ với $\Imf\left(f^{-1}\middle|_{m(i) \times A}\right) \in \Imf(H)$, dẫn đến \begin{equation*}
+Vì $\Imf(m)$ là một phân hoạch của $B$, với mọi $a \in A$, có $f(a) \in B$ nên tồn tại $i \in I$ sao cho $f(a) \in m(i)$. Do đó, $a \in f^{-1}[m(i)]$ với $f^{-1}[m(i)] \in \Imf(H)$, dẫn đến \begin{equation*}
    \forall a \in A, \exists h \in \Imf(H), a \in h.
 \end{equation*}
 
 Kết hợp các kết quả đã có, hiển nhiên có được điều phải chứng minh.
 
-\exercise[ex:li_thuyet_tap_hop:tien_de:ho:liet_ke] Gọi $0$, $1$, $2$ là các tập hợp đôi một khác nhau xác định từ trước. Đặt $I = \{0; 1; 2\}$ và $A = \left\{a; b; \xNom; \alpha; \beta; \gamma\right\}$. Xây dựng ánh xạ $f$ từ $I$ vào $\mathfrak{P}(A)$ dựa theo bảng sau:
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:liet_ke] Gọi $0$, $1$, $2$ là các tập hợp đôi một khác nhau xác định từ trước. Đặt $I = \{0; 1; 2\}$ và $A = \left\{a; b; \xNom; \alpha; \beta; \gamma\right\}$. Xây dựng ánh xạ $f$ từ $I$ vào $\mathfrak{P}(A)$ dựa theo bảng sau:
 \begin{table}[H]
    \centering
-   \caption{Định nghĩa ánh xạ $f$ trong bài \ref{ex:li_thuyet_tap_hop:tien_de:ho:liet_ke}}
+   \caption{Định nghĩa ánh xạ $f$ trong bài \ref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:liet_ke}}
    \begin{tblr}{
       colspec = {c c c c},
       hlines,
@@ -340,7 +340,7 @@ Kết hợp các kết quả đã có, hiển nhiên có được điều phải
 \end{table}
 \noindent Xác định các phần tử của $(f(i))_{i \in I}$ và $\prod_{i \in I} f(i)$.
 
-\solution[ex:li_thuyet_tap_hop:tien_de:ho:liet_ke] 
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:liet_ke] 
 
 Trước hết, hãy xét các phần tử của họ $(f(i))_{i \in I}$. Theo định nghĩa họ tập hợp, $(f(i))_{i \in I}$ là một cách viết khác của ánh xạ $f$, cho nên các phần tử của $(f(i))_{i \in I}$ là $(0; \{a; b\})$, $\left(1; \left\{\xNom\right\}\right)$ và $(2; \{\alpha; \beta; \gamma\})$. Vì vậy, \begin{equation*}
    (f(i))_{i \in I} = \left\{(0; \{a; b\}); \left(1; \left\{\xNom\right\}\right); (2; \{\alpha; \beta; \gamma\})\right\}.
@@ -353,12 +353,12 @@ Sau đó, hãy xác định các phần tử của tích $\prod_{i \in I} f(i)$.
    g(1) \in \left\{\xNom\right\} \\
    g(2) \in \{\alpha; \beta; \gamma\}
 \end{cases}$. 
-Sử dụng quy tắc chia trường hợp, chúng ta dễ dàng có những ánh xạ từ $g_1$ đến $g_6$ khả thi được liệt kê trong bảng \ref{tab:li_thuyet_tap_hop:tien_de:ho:bang_liet_ke}.
+Sử dụng quy tắc chia trường hợp, chúng ta dễ dàng có những ánh xạ từ $g_1$ đến $g_6$ khả thi được liệt kê trong bảng \ref{tab:li_thuyet_tap_hop:doi_tuong_ngoai:ho:bang_liet_ke}.
 
 \begin{table}[H]
    \centering
    \caption{Định nghĩa các ánh xạ thuộc tích Đề-các $\prod_{i \in I} f(i)$.}
-   \label{tab:li_thuyet_tap_hop:tien_de:ho:bang_liet_ke}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:ho:bang_liet_ke}
    \begin{tblr}{
       colspec = {c c c c},
       hlines,

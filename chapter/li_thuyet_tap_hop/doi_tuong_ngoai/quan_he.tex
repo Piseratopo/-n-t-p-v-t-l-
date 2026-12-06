@@ -22,7 +22,7 @@ suy ra $\left\{\{a\}; \{a; b\}\right\} \subseteq \mathfrak{P}(x \cup y)$. Nhắc
 Vì vậy, từ tiên đề tách, chúng ta có thể khẳng định rằng định nghĩa là hợp lí, và ngoài ra được kết quả sau,
 \begin{equation}
    \forall a \in x, \forall b \in y, (a; b) \in x \times y.
-   \label{eq:li_thuyet_tap_hop:tien_de:quan_he:dieu_kien_thuoc_tich}
+   \label{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dieu_kien_thuoc_tich}
 \end{equation}
 Ngoài ra, chúng ta đã sử dụng khá nhiều ``$\forall a \in x, \forall b \in y,\dots$'' trong phần này và các phần trước đó. Sử dụng tích Đề-các, chúng ta cũng có thể kí hiệu một cách tương đương là $$\defMath{\forall (a; b) \in x \times y},\dots.$$ Tương tự với lượng từ tồn tại. Thêm vào đó, nếu hai tập cấu thành lên tích Đề-các là bằng nhau như $x \times x$, có thể kí hiệu nó lại là $x^2$. Nhìn về phía trước, giả sử gọi $a$ và $b$ là hai số thực, người ta có thể kí hiệu là ``$\forall (a; b) \in \mathbb{R}^2, \dots$'', nhưng thông thường, họ thường viết là ``$\forall a, b \in \mathbb{R},\dots$''.
 
@@ -37,7 +37,7 @@ Ngoài ra, chúng ta đã sử dụng khá nhiều ``$\forall a \in x, \forall b
 
 \solution
 
-Từ \eqref{eq:li_thuyet_tap_hop:tien_de:quan_he:dieu_kien_thuoc_tich}, có ngay $(x; x) \in A^2$ và $\{(x; x)\} \subseteq A^2$. Ngược lại, gọi $a$ là một phần tử tùy ý của $A^2$. Theo định nghĩa tích Đề-các, tồn tại $b$ và $c$ thuộc $A$ sao cho $a = (b; c)$. Phần tử duy nhất thuộc $A$ là $x$, cho nên $b = c = x$ và $a = (x; x)$. Do đó, $$\forall a \in A^2, a \in \{(x; x)\}$$
+Từ \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dieu_kien_thuoc_tich}, có ngay $(x; x) \in A^2$ và $\{(x; x)\} \subseteq A^2$. Ngược lại, gọi $a$ là một phần tử tùy ý của $A^2$. Theo định nghĩa tích Đề-các, tồn tại $b$ và $c$ thuộc $A$ sao cho $a = (b; c)$. Phần tử duy nhất thuộc $A$ là $x$, cho nên $b = c = x$ và $a = (x; x)$. Do đó, $$\forall a \in A^2, a \in \{(x; x)\}$$
 và qua kết quả này, $A^2 \subseteq \{(x; x)\}$. Vậy, chúng ta chứng minh được mệnh đề đầu tiên: $A^2 = \{(x; x)\}$.
 
 Vì $y$ và $z$ thuộc $B$ nên $\begin{cases}
@@ -148,7 +148,7 @@ Kết hợp các lập luận, chúng ta có điều phải chứng minh.
 \setcounter{subexercise}{1}
 \arabic{subexercise}. Giả sử $A = \varnothing$ hoặc $B = \varnothing$. Để $z$ có thể thuộc $A \times B$, theo định nghĩa tích Đề-các, $z$ cần phải có dạng $(x; y)$ với $x \in A$ và $y \in B$, nhưng không thể tồn tại phần tử $z$ này do tối thiểu một trong hai tập $A$ và $B$ rỗng. Do đó, $A \times B = \varnothing$.
 
-Ngoài ra, nếu $A$ và $B$ đều không phải là tập rỗng. Khi đó, gọi $a$ và $b$ là hai phần tử nằm trong lần lượt tập hợp $A$ và $B$. Chúng ta có thể xây dựng $(a; b)$ và do \eqref{eq:li_thuyet_tap_hop:tien_de:quan_he:dieu_kien_thuoc_tich}, $A \times B$ tồn tại một phần tử và cho nên khác rỗng.
+Ngoài ra, nếu $A$ và $B$ đều không phải là tập rỗng. Khi đó, gọi $a$ và $b$ là hai phần tử nằm trong lần lượt tập hợp $A$ và $B$. Chúng ta có thể xây dựng $(a; b)$ và do \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dieu_kien_thuoc_tich}, $A \times B$ tồn tại một phần tử và cho nên khác rỗng.
 
 $\begin{cases}
    \left[\begin{array}{l}
@@ -548,6 +548,18 @@ Nếu $u$ là một tập con của $x$ và $v$ là tập con của $y$, một q
 \end{equation*}
 có tên là \defText{quan hệ cảm sinh} (hay \defText{quan hệ sinh}, \defText{quan hệ thu hẹp}) bởi $R$ từ $x \times y$ xuống $u \times v$. Ngược lại, $R$ được gọi là \defText{quan hệ thác triển} (hay \defText{quan hệ mở rộng}) của $R|_{u \times v}$ từ $u \times v$ lên $x \times y$.
 
+Từ quan hệ cảm sinh, chúng ta xây dựng hai kí hiệu sẽ được sử dụng thường xuyên ở các phần về sau. Với mọi quan hệ $R$ từ $x$ sang $y$, mọi tập con $A$ của $x$ và mọi tập con $B$ của $y$, \defText{ảnh thuận} (hay \defText{ảnh trực tiếp}) của $A$ qua $R$ là tập hợp
+\begin{equation*}
+   \defMath{R[A] = \Imf\left(R|_{A \times y}\right) = \{b \in y \mid \exists a \in A, a\;R\;b\}},
+\end{equation*}
+còn \defText{tạo ảnh} (hay \defText{ảnh ngược}, \defText{nghịch ảnh}) của $B$ qua $R$ là ảnh thuận của $B$ qua quan hệ ngược $R^{-1}$:
+\begin{equation*}
+   \defMath{R^{-1}[B] = \Imf\left(R^{-1}|_{B \times x}\right) = \{a \in x \mid \exists b \in B, a\;R\;b\}}.
+\end{equation*}
+Hai tập hợp này tồn tại và duy nhất theo tiên đề tách. Đặc biệt, quan hệ ngược $R^{-1}$ luôn tồn tại với mọi quan hệ $R$, nên $R^{-1}[B]$ luôn xác định, không đòi hỏi bất cứ điều kiện nào lên $R$. Khi lấy $A = x$ và $B = y$, chúng ta có $R[x] = \Imf(R)$ và $R^{-1}[y] = \Dom(R)$, cho nên $\Imf(R)$ và $\Dom(R)$ vẫn là kí hiệu được dùng khi bạn đọc nói đến cả quan hệ mà không chỉ định tập con nào.
+
+Tác giả dùng ngoặc vuông thay vì ngoặc tròn là có chủ đích. Trong lí thuyết tập hợp, mọi phần tử của $x$ cũng là một tập hợp, nên có thể xảy ra đồng thời $A \in x$ và $A \subseteq x$. Khi đó, kí hiệu $R[A]$ cho biết $A$ đang được xem là một tập con của $x$ để lấy ảnh của cả tập, chứ không phải là một phần tử đơn lẻ của $x$.
+
 Vì nhiều lí do mà trong đó một sẽ được trình bày, \defText{đồ thị} của $R$ chính là tập $R$ (nhưng thông thường, đồ thị sẽ được kí hiệu là $\defMath{\Gamma_R}$ hoặc $\defMath{\mathcal{G}(f)}$). Bạn đọc chắc sẽ không tin tác giả rằng định nghĩa này là đúng (đến tác giả nhiều lúc còn không tin), nhưng thực chất người ta đã định nghĩa đồ thị là như vậy. Lời giải thích thường được đưa ra nhất thường là: hình học được định nghĩa dựa trên đại số. Cụ thể trong đó, đồ thị hình học của $R$ chính là tập hợp các điểm $(a; b)$ thuộc $R$, hay hiểu theo cách khác, các phần tử của $R$. Vì vậy, đồ thị của $R$ là $R$.
 
 Các quan hệ có thể lồng lên nhau, tạo thành \defText{quan hệ hợp} hoặc \defText{quan hệ tích}, thỏa mãn:
@@ -696,26 +708,26 @@ Từ đó, $R|_{u \times v} = R \cap (u \times v).$ Đây chính là điều ph�
 \begin{enumerate}
    \item $A \subseteq B \implies \begin{cases}
       \Dom\left(R|_{A \times y}\right) \subseteq \Dom\left(R|_{B \times y}\right) \\
-      \Imf\left(R|_{A \times y}\right) \subseteq \Imf\left(R|_{B \times y}\right) 
+      R[A] \subseteq R[B] 
    \end{cases}$;
    \item $C \subseteq D \implies \begin{cases}
       \Dom\left(R|_{x \times C}\right) \subseteq \Dom\left(R|_{x \times D}\right) \\
       \Imf\left(R|_{x \times C}\right) \subseteq \Imf\left(R|_{x \times D}\right) 
    \end{cases}$;
    \item $\Dom\left(R|_{(A\cup B) \times y}\right) = \Dom\left(R|_{A \times y}\right) \cup \Dom\left(R|_{B \times y}\right)$;
-   \item $\Imf\left(R|_{(A\cup B) \times y}\right) = \Imf\left(R|_{A \times y}\right) \cup \Imf\left(R|_{B \times y}\right)$;
+   \item $R[A\cup B] = R[A] \cup R[B]$;
    \item $\Dom\left(R|_{x \times (C \cup D)}\right) = \Dom\left(R|_{x \times C}\right) \cup \Dom\left(R|_{x \times D}\right)$;
    \item $\Imf\left(R|_{x \times (C \cup D)}\right) = \Imf\left(R|_{x \times C}\right) \cup \Imf\left(R|_{x \times D}\right)$;
    \item $\Dom\left(R|_{(A\cap B) \times y}\right) = \Dom\left(R|_{A \times y}\right) \cap \Dom\left(R|_{B \times y}\right)$;
-   \item $\Imf\left(R|_{(A\cap B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right)$;
+   \item $R[A\cap B] \subseteq R[A] \cap R[B]$;
    \item $\Dom\left(R|_{x \times (C \cap D)}\right) \subseteq \Dom\left(R|_{x \times C}\right) \cap \Dom\left(R|_{x \times D}\right)$;
    \item $\Imf\left(R|_{x \times (C \cap D)}\right) = \Imf\left(R|_{x \times C}\right) \cap \Imf\left(R|_{x \times D}\right)$;
    \item $\Dom\left(R|_{(A\setminus B) \times y}\right) = \Dom\left(R|_{A \times y}\right) \setminus \Dom\left(R|_{B \times y}\right)$;
-   \item $\Imf\left(R|_{(A\setminus B) \times y}\right) \supseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$;
+   \item $R[A\setminus B] \supseteq R[A] \setminus R[B]$;
    \item $\Dom\left(R|_{x \times (C \setminus D)}\right) \supseteq \Dom\left(R|_{x \times C}\right) \setminus \Dom\left(R|_{x \times D}\right)$;
    \item $\Imf\left(R|_{x \times (C \setminus D)}\right) = \Imf\left(R|_{x \times C}\right) \setminus \Imf\left(R|_{x \times D}\right)$;
    \item $\Dom\left(R|_{(A\vartriangle B) \times y}\right) = \Dom\left(R|_{A \times y}\right) \vartriangle \Dom\left(R|_{B \times y}\right)$;
-   \item $\Imf\left(R|_{(A\vartriangle B) \times y}\right) \supseteq \Imf\left(R|_{A \times y}\right) \vartriangle \Imf\left(R|_{B \times y}\right)$;
+   \item $R[A\vartriangle B] \supseteq R[A] \vartriangle R[B]$;
    \item $\Dom\left(R|_{x \times (C \vartriangle D)}\right) \supseteq \Dom\left(R|_{x \times C}\right) \vartriangle \Dom\left(R|_{x \times D}\right)$;
    \item $\Imf\left(R|_{x \times (C \vartriangle D)}\right) = \Imf\left(R|_{x \times C}\right) \vartriangle \Imf\left(R|_{x \times D}\right)$.
 \end{enumerate}
@@ -728,7 +740,7 @@ Từ đó, $R|_{u \times v} = R \cap (u \times v).$ Đây chính là điều ph�
 \end{equation*}
 hay $a\;R|_{B \times y}\;b$. Bởi vì tồn tại $b \in y$ sao cho $(a; b) \in R|_{B \times y}$, chúng ta suy ra $a \in \Dom\left(R|_{B \times y}\right)$. Vì vậy, $\Dom\left(R|_{A \times y}\right) \subseteq \Dom\left(R|_{B \times y}\right)$.
 
-Tiếp theo, xét phần tử $d \in \Imf\left(R|_{A \times y}\right)$, theo định nghĩa của tập giá trị, tồn tại phần tử $c \in x$ để $(c; d) \in R|_{A \times y}$. Điều này kéo theo $(c; d) \in R$ và $c \in A$, dẫn đến $c \in B$ và $(c; d) \in B \times y$. Từ đó, chúng ta có $c\;R|_{B \times y}\;d$. Suy ra $d \in \Imf\left(R|_{B \times y}\right)$. Vì vậy, $\Imf\left(R|_{A \times y}\right) \subseteq \Imf\left(R|_{B \times y}\right)$.
+Tiếp theo, xét phần tử $d \in R[A]$, theo định nghĩa của tập giá trị, tồn tại phần tử $c \in x$ để $(c; d) \in R|_{A \times y}$. Điều này kéo theo $(c; d) \in R$ và $c \in A$, dẫn đến $c \in B$ và $(c; d) \in B \times y$. Từ đó, chúng ta có $c\;R|_{B \times y}\;d$. Suy ra $d \in R[B]$. Vì vậy, $R[A] \subseteq R[B]$.
 
 Kết hợp hai lập luận, chúng ta có điều phải chứng minh.
 
@@ -772,26 +784,26 @@ Vì vậy, $\Dom\left(R|_{(A \cup B) \times y}\right) = \Dom\left(R|_{A \times y
    A \subseteq A \cup B \\
    B \subseteq A \cup B
 \end{cases}$ nên $\begin{cases}
-   \Imf\left(R|_{A \times y}\right) \subseteq \Imf\left(R|_{(A \cup B) \times y}\right) \\
-   \Imf\left(R|_{B \times y}\right) \subseteq \Imf\left(R|_{(A \cup B) \times y}\right)
+   R[A] \subseteq R[A \cup B] \\
+   R[B] \subseteq R[A \cup B]
 \end{cases}$. Dẫn đến \begin{equation*}
-   \Imf\left(R|_{A \times y}\right) \cup \Imf\left(R|_{B \times y}\right) \subseteq \Imf\left(R|_{(A \cup B) \times y}\right).
+   R[A] \cup R[B] \subseteq R[A \cup B].
 \end{equation*}
 
 Ngoài ra, lập luận tương tự như trước, với mọi $a$, 
 \begin{align*}
-   a \in \Imf\left(R|_{(A \cup B) \times y}\right) &\implies \exists b, (b; a) \in R \cap ((A \cup B) \times y); \\
-   a \in \Imf\left(R|_{(A \cup B) \times y}\right) &\implies \left[ \begin{aligned}
+   a \in R[A \cup B] &\implies \exists b, (b; a) \in R \cap ((A \cup B) \times y); \\
+   a \in R[A \cup B] &\implies \left[ \begin{aligned}
       \exists b, (b; a) \in R \cap (A \times y) \\ 
       \exists b, (b; a) \in R \cap (B \times y) 
    \end{aligned}\right.; \\
-   a \in \Imf\left(R|_{(A \cup B) \times y}\right) &\implies \left[ \begin{aligned}
-      a \in \Imf\left(R|_{A \times y}\right) \\
-      a \in \Imf\left(R|_{B \times y}\right)
+   a \in R[A \cup B] &\implies \left[ \begin{aligned}
+      a \in R[A] \\
+      a \in R[B]
    \end{aligned}\right.; \\
-   a \in \Imf\left(R|_{(A \cup B) \times y}\right) &\implies a \in \Imf\left(R|_{A \times y}\right) \cup \Imf\left(R|_{B \times y}\right).
+   a \in R[A \cup B] &\implies a \in R[A] \cup R[B].
 \end{align*}
-Qua đó, $\Imf\left(R|_{(A \cup B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \cup \Imf\left(R|_{B \times y}\right)$. 
+Qua đó, $R[A \cup B] \subseteq R[A] \cup R[B]$. 
 
 Kết hợp và kết luận, dễ dàng có được điều phải chứng minh.
 
@@ -826,8 +838,8 @@ Do đó, $\Dom\left(R^{-1}\middle|_{w \times v}\right) = \Imf\left(R|_{v \times 
 \end{align*}
 Chúng ta đã chứng minh được hệ quả đã được đưa ra. Sử dụng kết quả này, chúng ta có
 \begin{align*}
-   \Dom\left(R|_{x \times (C \cup D)}\right) &= \Imf\left(R^{-1}\middle|_{(C \cup D) \times x}\right) \\
-   &= \Imf\left(R^{-1}\middle|_{C \times x}\right) \cup \Imf\left(R^{-1}\middle|_{D \times x}\right) \\
+   \Dom\left(R|_{x \times (C \cup D)}\right) &= R^{-1}[C \cup D] \\
+   &= R^{-1}[C] \cup R^{-1}[D] \\
    &= \Dom\left(R|_{x \times C}\right) \cup \Dom\left(R|_{x \times D}\right).
 \end{align*}
 Điều phải chứng minh.
@@ -894,17 +906,17 @@ Do đó, \begin{align*}
 Điều phải chứng minh.
 
 \stepSubexercise Với mọi $a$, chúng ta có \begin{align*}
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies \exists b, (b; a) \in R \cap ((A \cap B) \times y); \\
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies \exists b, \begin{cases}
+   a \in R[A \cap B] &\implies \exists b, (b; a) \in R \cap ((A \cap B) \times y); \\
+   a \in R[A \cap B] &\implies \exists b, \begin{cases}
       (b; a) \in R \\
       (b; a) \in (A \cap B) \times y
    \end{cases}; \\
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies \exists b, \begin{cases}
+   a \in R[A \cap B] &\implies \exists b, \begin{cases}
       b\;R\;a \\
       b \in A \cap B \\
       a \in y
    \end{cases}; \\
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies \exists b, \left(\begin{cases}
+   a \in R[A \cap B] &\implies \exists b, \left(\begin{cases}
       b\;R\;a \\
       b \in A \\
       a \in y
@@ -913,7 +925,7 @@ Do đó, \begin{align*}
       b \in B \\ 
       a \in y
    \end{cases}\right); \\
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies \exists b, \begin{cases}
+   a \in R[A \cap B] &\implies \exists b, \begin{cases}
       b\;R\;a \\
       b \in A \\
       a \in y
@@ -922,18 +934,18 @@ Do đó, \begin{align*}
       b \in B \\ 
       a \in y
    \end{cases}; \\
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies \exists b \in A, (b; a) \in R \cap (A \times y) \land \exists b \in B, (b; a) \in R \cap (B \times y); \\
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies a \in \Imf\left(R|_{A \times y}\right) \land a \in \Imf\left(R|_{B \times y}\right); \\
-   a \in \Imf\left(R|_{(A \cap B) \times y}\right) &\implies a \in \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right).
+   a \in R[A \cap B] &\implies \exists b \in A, (b; a) \in R \cap (A \times y) \land \exists b \in B, (b; a) \in R \cap (B \times y); \\
+   a \in R[A \cap B] &\implies a \in R[A] \land a \in R[B]; \\
+   a \in R[A \cap B] &\implies a \in R[A] \cap R[B].
 \end{align*}
 Từ đó, dễ thấy điều phải chứng minh.
 
 \stepSubexercise Từ những kết quả trước đó, chúng ta có
 \begin{align*}
-   \Dom\left(R|_{x \times C}\right) &= \Imf\left(R^{-1}\middle|_{C \times x} \right), \\
-   \Dom\left(R|_{x \times D}\right) &= \Imf\left(R^{-1}\middle|_{D \times x} \right), \\
-   \Dom\left(R|_{x \times (C \cap D)}\right) &= \Imf\left(R^{-1}\middle|_{(C \cap D) \times x} \right)
-\end{align*} và $\Imf\left(R^{-1}\middle|_{(C \cap D) \times x} \right) \subseteq \Imf\left(R^{-1}\middle|_{C \times x} \right) \cap \Imf\left(R^{-1}\middle|_{D \times x} \right)$. Hiển nhiên rằng, \begin{equation*}
+   \Dom\left(R|_{x \times C}\right) &= R^{-1}[C], \\
+   \Dom\left(R|_{x \times D}\right) &= R^{-1}[D], \\
+   \Dom\left(R|_{x \times (C \cap D)}\right) &= R^{-1}[C \cap D]
+\end{align*} và $R^{-1}[C \cap D] \subseteq R^{-1}[C] \cap R^{-1}[D]$. Hiển nhiên rằng, \begin{equation*}
    \Dom\left(R|_{x \times (C \cap D)}\right) \subseteq \Dom\left(R|_{x \times C}\right) \cap \Dom\left(R|_{x \times D}\right).
 \end{equation*}
 Điều phải chứng minh.
@@ -968,30 +980,30 @@ Với mọi $c$, giả thiết rằng $c \in \Dom\left(R|_{A \times y}\right) \s
 
 Từ hai kết quả đã có, dễ thấy điều phải chứng minh.
 
-\stepSubexercise Xét phần tử $b \in \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$. Theo định nghĩa của phép hiệu hai tập hợp, chúng ta có
+\stepSubexercise Xét phần tử $b \in R[A] \setminus R[B]$. Theo định nghĩa của phép hiệu hai tập hợp, chúng ta có
 \begin{equation*}
-   b \in \Imf\left(R|_{A \times y}\right) \land b \notin \Imf\left(R|_{B \times y}\right).
+   b \in R[A] \land b \notin R[B].
 \end{equation*}
-Vì $b \in \Imf\left(R|_{A \times y}\right)$, tồn tại $a \in x$ sao cho bộ $(a; b) \in R|_{A \times y}$, kéo theo $(a; b) \in R \land a \in A$. Bây giờ, chúng ta chứng minh phần tử $a$ này không thuộc vào tập hợp $B$ bằng phương pháp phản chứng. Bởi, giả sử ngược lại rằng $a \in B$, có ngay được $(a; b) \in R \cap (B \times y)$, dẫn đến $b \in \Imf\left(R|_{B \times y}\right)$, mâu thuẫn. Vì thế, điều giả sử ở trên là sai, nghĩa là $a \notin B$. Dẫn đến, $a \in A \setminus B$, và khi đó, $(a; b) \in R \cap \left((A \setminus B) \times y\right)$.
+Vì $b \in R[A]$, tồn tại $a \in x$ sao cho bộ $(a; b) \in R|_{A \times y}$, kéo theo $(a; b) \in R \land a \in A$. Bây giờ, chúng ta chứng minh phần tử $a$ này không thuộc vào tập hợp $B$ bằng phương pháp phản chứng. Bởi, giả sử ngược lại rằng $a \in B$, có ngay được $(a; b) \in R \cap (B \times y)$, dẫn đến $b \in R[B]$, mâu thuẫn. Vì thế, điều giả sử ở trên là sai, nghĩa là $a \notin B$. Dẫn đến, $a \in A \setminus B$, và khi đó, $(a; b) \in R \cap \left((A \setminus B) \times y\right)$.
 
-Kết luận lại, $$\forall b, b \in \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right) \implies b \in \Imf\left(R|_{(A \setminus B) \times y}\right).$$
+Kết luận lại, $$\forall b, b \in R[A] \setminus R[B] \implies b \in R[A \setminus B].$$
 Và vì vậy, hiển nhiên có được điều phải chứng minh.
 
 \stepSubexercise Tương tự như một số phần trước đó, chúng ta có 
 \begin{align*}
-   \Dom\left(R|_{x \times (C \setminus D)} \right) &= \Imf\left(R^{-1}\middle|_{(C \setminus D) \times x}\right),\text{~và}\\
-   \Dom\left(R|_{x \times C} \right) \setminus \Dom\left(R|_{x \times D} \right) &= \Imf\left(R^{-1} \middle|_{C \times x}\right) \setminus \Imf\left(R^{-1} \middle|_{D \times x}\right).
+   \Dom\left(R|_{x \times (C \setminus D)} \right) &= R^{-1}[C \setminus D],\text{~và}\\
+   \Dom\left(R|_{x \times C} \right) \setminus \Dom\left(R|_{x \times D} \right) &= R^{-1}[C] \setminus R^{-1}[D].
 \end{align*}
-Ngoài ra, do $\Imf\left(R^{-1}\middle|_{(C \setminus D) \times x}\right) \supseteq \Imf\left(R^{-1} \middle|_{C \times x}\right) \setminus \Imf\left(R^{-1} \middle|_{D \times x}\right)$ nên \begin{equation*}
+Ngoài ra, do $R^{-1}[C \setminus D] \supseteq R^{-1}[C] \setminus R^{-1}[D]$ nên \begin{equation*}
    \Dom\left(R|_{x \times (C \setminus D)} \right) \supseteq \Dom\left(R|_{x \times C} \right) \setminus \Dom\left(R|_{x \times D} \right).
 \end{equation*}
 Điều phải chứng minh.
 
 \stepSubexercise 
 \begin{align*}
-   \Imf\left(R|_{x \times (C \setminus D)} \right) &= \Dom\left(R^{-1}\middle|_{(C \setminus D) \times x}\right) \\
+   \Imf\left(R|_{x \times (C \setminus D)}\right) &= \Dom\left(R^{-1}\middle|_{(C \setminus D) \times x}\right) \\
    &= \Dom\left(R^{-1} \middle|_{C \times x}\right) \setminus \Dom\left(R^{-1} \middle|_{D \times x}\right) \\
-   &= \Imf\left(R|_{x \times C} \right) \setminus \Imf\left(R|_{x \times D} \right).
+   &= \Imf\left(R|_{x \times C}\right) \setminus \Imf\left(R|_{x \times D}\right).
 \end{align*}
 Điều phải chứng minh.
 
@@ -1005,29 +1017,29 @@ Ngoài ra, do $\Imf\left(R^{-1}\middle|_{(C \setminus D) \times x}\right) \supse
 Điều phải chứng minh.
 
 \stepSubexercise Từ định nghĩa hiệu đối xứng, chúng ta có \begin{equation*}
-   \Imf\left(R|_{(A \vartriangle B) \times y}\right) = \Imf\left(R|_{((A \setminus B) \cup (B \setminus A)) \times y}\right),\end{equation*} 
+   R[A \vartriangle B] = R[(A \setminus B) \cup (B \setminus A)],\end{equation*} 
    và 
-   $$\Imf\left(R|_{A \times y}\right) \vartriangle \Imf\left(R|_{B \times y}\right) = \left( \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)\right) \cup \left( \Imf\left(R|_{B \times y}\right) \setminus \Imf\left(R|_{A \times y}\right)\right).$$
+   $$R[A] \vartriangle R[B] = \left( R[A] \setminus R[B]\right) \cup \left( R[B] \setminus R[A]\right).$$
 Thêm vào đó, chúng ta đã có những quan hệ 
 \begin{align*}
-   \Imf\left(R|_{((A \setminus B) \cup (B \setminus A)) \times y}\right) &= \Imf\left(R|_{(A \setminus B) \times y}\right) \cup \Imf\left(R|_{(B \setminus A) \times y}\right), \\
-   \Imf\left(R|_{(A \setminus B) \times y}\right) &\supseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right), \\
-   \Imf\left(R|_{(B \setminus A) \times y}\right) &\supseteq \Imf\left(R|_{B \times y}\right) \setminus \Imf\left(R|_{A \times y}\right).
+   R[(A \setminus B) \cup (B \setminus A)] &= R[A \setminus B] \cup R[B \setminus A], \\
+   R[A \setminus B] &\supseteq R[A] \setminus R[B], \\
+   R[B \setminus A] &\supseteq R[B] \setminus R[A].
 \end{align*}
 Qua đó, \begin{align*}
-   \Imf\left(R|_{(A \vartriangle B) \times y}\right) &= \Imf\left(R|_{(A \setminus B) \times y}\right) \cup \Imf\left(R|_{(B \setminus A) \times y}\right); \\
-   \Imf\left(R|_{(A \vartriangle B) \times y}\right) &\supseteq \left( \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)\right) \cup \left( \Imf\left(R|_{B \times y}\right) \setminus \Imf\left(R|_{A \times y}\right)\right); \\
-   \Imf\left(R|_{(A \vartriangle B) \times y}\right) &\supseteq \Imf\left(R|_{A \times y}\right) \vartriangle \Imf\left(R|_{B \times y}\right).
+   R[A \vartriangle B] &= R[A \setminus B] \cup R[B \setminus A]; \\
+   R[A \vartriangle B] &\supseteq \left( R[A] \setminus R[B]\right) \cup \left( R[B] \setminus R[A]\right); \\
+   R[A \vartriangle B] &\supseteq R[A] \vartriangle R[B].
 \end{align*}
 Điều phải chứng minh.
 
 \stepSubexercise Đã khẳng định:
 \begin{align*}
-   \Dom\left(R|_{x \times (C \vartriangle D)}\right) &= \Imf\left(R^{-1}\middle|_{(C \vartriangle D) \times x}\right), \\
-   \Dom\left(R|_{x \times C}\right) &= \Imf\left(R^{-1}\middle|_{C \times x}\right),\text{~và} \\
-   \Dom\left(R|_{x \times D}\right) &= \Imf\left(R^{-1}\middle|_{D \times x}\right).
+   \Dom\left(R|_{x \times (C \vartriangle D)}\right) &= R^{-1}[C \vartriangle D], \\
+   \Dom\left(R|_{x \times C}\right) &= R^{-1}[C],\text{~và} \\
+   \Dom\left(R|_{x \times D}\right) &= R^{-1}[D].
 \end{align*}
-Ngoài ra, bởi vì $\Imf\left(R^{-1}\middle|_{(C \vartriangle D) \times x}\right) \supseteq \Imf\left(R^{-1}\middle|_{C \times x}\right) \vartriangle \Imf\left(R^{-1}\middle|_{D \times x}\right)$ nên dễ thấy \begin{equation*}
+Ngoài ra, bởi vì $R^{-1}[C \vartriangle D] \supseteq R^{-1}[C] \vartriangle R^{-1}[D]$ nên dễ thấy \begin{equation*}
    \Dom\left(R|_{x \times (C \vartriangle D)}\right) \supseteq \Dom\left(R|_{x \times C}\right) \vartriangle \Dom\left(R|_{x \times D}\right).
 \end{equation*}
 Điều phải chứng minh.
@@ -1039,70 +1051,70 @@ Ngoài ra, bởi vì $\Imf\left(R^{-1}\middle|_{(C \vartriangle D) \times x}\rig
 \end{align*}
 Điều phải chứng minh.
 
-\exercise[ex:li_thuyet_tap_hop:tien_de:quan_he:bt_qhaxn] Cho $x$ và $y$ là các tập hợp và $R$ là quan hệ từ $x$ sang $y$. Chứng minh rằng 
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:bt_qhaxn] Cho $x$ và $y$ là các tập hợp và $R$ là quan hệ từ $x$ sang $y$. Chứng minh rằng 
 \begin{enumerate}
    \item $\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \left(\begin{aligned}
       &\forall a \in x, \forall b \in x, \forall c \in y, \left(a\;R\;c \land b\;R\;c \implies a = b\right) \\
       &\qquad\implies \begin{cases}
-         \Imf\left(R\middle|_{(A \cap B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \cap \Imf\left(R\middle|_{B \times y}\right) \\
-         \Imf\left(R\middle|_{(A \setminus B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right) \\
-         \Imf\left(R\middle|_{(A \vartriangle B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \vartriangle \Imf\left(R\middle|_{B \times y}\right)
+         R[A \cap B] = R[A] \cap R[B] \\
+         R[A \setminus B] = R[A] \setminus R[B] \\
+         R[A \vartriangle B] = R[A] \vartriangle R[B]
       \end{cases}
    \end{aligned}\right)$; 
    \item $\begin{aligned}[t]
       &\left[\begin{aligned}
-         &\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \Imf\left(R\middle|_{(A \cap B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \cap \Imf\left(R\middle|_{B \times y}\right) \\
-         &\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \Imf\left(R\middle|_{(A \setminus B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right) \\
-         &\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \Imf\left(R\middle|_{(A \vartriangle B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \vartriangle \Imf\left(R\middle|_{B \times y}\right)
+         &\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), R[A \cap B] = R[A] \cap R[B] \\
+         &\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), R[A \setminus B] = R[A] \setminus R[B] \\
+         &\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), R[A \vartriangle B] = R[A] \vartriangle R[B]
       \end{aligned}\right. \\
       &\qquad \implies \forall a \in x, \forall b \in x, \forall c \in y, \left(a\;R\;c \land b\;R\;c \implies a = b\right).
    \end{aligned}$
 \end{enumerate}
 
-\solution[ex:li_thuyet_tap_hop:tien_de:quan_he:bt_qhaxn]
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:bt_qhaxn]
 
 \resetSubexercise Với mọi $A$ và $B$ cùng thuộc $\mathfrak{P}(x)$, giả thiết rằng $\forall a \in x, \forall b \in x, \forall c \in y, \left(a\;R\;c \land b\;R\;c \implies a = b\right)$.
 
-Xét một $d$ tùy ý. Nếu $d \in \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R\middle|_{B \times y}\right)$. Khi đó, 
+Xét một $d$ tùy ý. Nếu $d \in R[A] \cap R[B]$. Khi đó, 
 \begin{itemize}
-   \item $d \in \Imf\left(R\middle|_{A \times y}\right)$, nên tồn tại $e \in A$ để $e\;R\;d$; và
-   \item $d \in \Imf\left(R\middle|_{B \times y}\right)$, dẫn đến tồn tại $f \in B$ sao cho $f\;R\;d$. 
+   \item $d \in R[A]$, nên tồn tại $e \in A$ để $e\;R\;d$; và
+   \item $d \in R[B]$, dẫn đến tồn tại $f \in B$ sao cho $f\;R\;d$. 
 \end{itemize}
 Ngoài ra, dễ thấy $d \in y$. Bởi vì $A$ và $B$ đều thuộc $\mathfrak{P}(x)$ nên $e$ và $f$ đều thuộc $x$. Có hai phần tử $e$ và $f$ thuộc $x$, $d$ thuộc $y$ sao cho $\begin{cases}
    e\;R\;d \\
    f\;R\;d
-\end{cases}$ nên $e = f$. Suy ra $e \in B$, dẫn đến $e \in A \cap B$. Qua đó, có được $(e; d) \in R \cap ((A \cap B) \times y)$ hay $d \in \Imf\left(R\middle|_{(A \cap B) \times y}\right)$. Vì vậy, \begin{equation*}
-   \Imf\left(R\middle|_{A \times y}\right) \cap \Imf\left(R\middle|_{B \times y}\right) \subseteq \Imf\left(R\middle|_{(A \cap B) \times y}\right).
+\end{cases}$ nên $e = f$. Suy ra $e \in B$, dẫn đến $e \in A \cap B$. Qua đó, có được $(e; d) \in R \cap ((A \cap B) \times y)$ hay $d \in R[A \cap B]$. Vì vậy, \begin{equation*}
+   R[A] \cap R[B] \subseteq R[A \cap B].
 \end{equation*}
-Kết hợp với $\Imf\left(R\middle|_{(A \cap B) \times y}\right) \subseteq \Imf\left(R\middle|_{A \times y}\right) \cap \Imf\left(R\middle|_{B \times y}\right)$, chúng ta kết luận được \begin{equation*}
-   \Imf\left(R\middle|_{(A \cap B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \cap \Imf\left(R\middle|_{B \times y}\right).
+Kết hợp với $R[A \cap B] \subseteq R[A] \cap R[B]$, chúng ta kết luận được \begin{equation*}
+   R[A \cap B] = R[A] \cap R[B].
 \end{equation*}
 
-Nếu $d \in \Imf\left(R\middle|_{(A \setminus B) \times y}\right)$, tồn tại $g \in A \setminus B$ sao cho $g\;R\;d$. Vì $g \in A$ và $g\;R\;d$, có được $d \in \Imf\left(R\middle|_{A \times y}\right)$.
+Nếu $d \in R[A \setminus B]$, tồn tại $g \in A \setminus B$ sao cho $g\;R\;d$. Vì $g \in A$ và $g\;R\;d$, có được $d \in R[A]$.
 
-Giả sử rằng $d \in \Imf\left(R\middle|_{B \times y}\right)$. Tồn tại $h \in B$ sao cho $h\;R\;d$. Do $g\;R\;d$ và $h\;R\;d$ nên $g = h$, dẫn đến việc $g \in B$, mâu thuẫn với $g \in A \setminus B$. Sử dụng chứng minh bằng phản chứng, chúng ta có $d \notin \Imf\left(R\middle|_{B \times y}\right)$, và vì vậy, \begin{equation*}
-   d \in \Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right).
+Giả sử rằng $d \in R[B]$. Tồn tại $h \in B$ sao cho $h\;R\;d$. Do $g\;R\;d$ và $h\;R\;d$ nên $g = h$, dẫn đến việc $g \in B$, mâu thuẫn với $g \in A \setminus B$. Sử dụng chứng minh bằng phản chứng, chúng ta có $d \notin R[B]$, và vì vậy, \begin{equation*}
+   d \in R[A] \setminus R[B].
 \end{equation*}
-Do đó, $\Imf\left(R\middle|_{(A \setminus B) \times y}\right) \subseteq \Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right)$. Thêm vào đó, do đã có $\Imf\left(R\middle|_{(A \setminus B) \times y}\right) \supseteq \Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right)$, \begin{equation*}
-   \Imf\left(R\middle|_{(A \setminus B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right).
+Do đó, $R[A \setminus B] \subseteq R[A] \setminus R[B]$. Thêm vào đó, do đã có $R[A \setminus B] \supseteq R[A] \setminus R[B]$, \begin{equation*}
+   R[A \setminus B] = R[A] \setminus R[B].
 \end{equation*}
 
 Mệnh đề còn lại không cần chứng minh phức tạp như vậy. Dựa vào những kết quả trước, kết hợp với giả thiết, chúng ta có thể biến đổi như sau:
 \begin{align*}
-   \Imf\left(R\middle|_{(A \vartriangle B) \times y}\right) &= \Imf\left(R\middle|_{((A \setminus B) \cup (B \setminus A)) \times y}\right) \\
-      &= \Imf\left(R\middle|_{(A \setminus B) \times y}\right) \cup \Imf\left(R\middle|_{(B \setminus A) \times y}\right) \\
-      &= \left(\Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right)\right) \cup \left(\Imf\left(R\middle|_{B \times y}\right) \setminus \Imf\left(R\middle|_{A \times y}\right)\right) \\
-      &= \Imf\left(R\middle|_{A \times y}\right) \vartriangle \Imf\left(R\middle|_{B \times y}\right).
+   R[A \vartriangle B] &= R[(A \setminus B) \cup (B \setminus A)] \\
+      &= R[A \setminus B] \cup R[B \setminus A] \\
+      &= \left(R[A] \setminus R[B]\right) \cup \left(R[B] \setminus R[A]\right) \\
+      &= R[A] \vartriangle R[B].
 \end{align*}
 
 Từ đó, dễ thấy điều phải chứng minh.
 
 \stepSubexercise Một cách tự nhiên để chứng minh là chia làm các trường hợp:
 
-Trường hợp đầu tiên, xét \coloringCrimson{$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \Imf\left(R\middle|_{(A \cap B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \cap \Imf\left(R\middle|_{B \times y}\right)$}. Nếu như tồn tại $a$ và $b$ thuộc $x$ và $c$ thuộc $y$ sao cho $\begin{cases}
+Trường hợp đầu tiên, xét \coloringCrimson{$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), R[A \cap B] = R[A] \cap R[B]$}. Nếu như tồn tại $a$ và $b$ thuộc $x$ và $c$ thuộc $y$ sao cho $\begin{cases}
    a\;R\;c \\
    b\;R\;c
-\end{cases}$ nhưng $a \neq b$, thay $A$ và $B$ lần lượt bởi $\{a\}$ và $\{b\}$, dễ thấy $c \in \Imf\left(R\middle|_{\{a\} \times y}\right)$ và $c \in \Imf\left(R\middle|_{\{b\} \times y}\right)$. Do $\Imf\left(R\middle|_{(\{a\} \cap \{b\}) \times y}\right) = \Imf\left(R\middle|_{\{a\} \times y}\right) \cap \Imf\left(R\middle|_{\{b\} \times y}\right)$, chúng ta có $c \in \Imf\left(R\middle|_{(\{a\} \cap \{b\}) \times y}\right)$. Tuy nhiên, nhìn một hướng khác, nếu có phần tử $d \in \{a\} \cap \{b\}$ thì $d \in \{a\}$ và $d \in \{b\}$, dẫn đến $d = a$ và $d = b$. Nhưng, $a \neq b$, nên không tồn tại $d$, suy ra $\{a\} \cap \{b\} = \varnothing$. Vì thế, $R \cap ((\{a\} \cap \{b\}) \times y) = \varnothing$, và hiển nhiên kéo theo $\Imf\left(R\middle|_{(\{a\} \cap \{b\}) \times y}\right) = \varnothing$, mâu thuẫn với $c \in \Imf\left(R\middle|_{(\{a\} \cap \{b\}) \times y}\right)$ đã có từ trước.
+\end{cases}$ nhưng $a \neq b$, thay $A$ và $B$ lần lượt bởi $\{a\}$ và $\{b\}$, dễ thấy $c \in R[\{a\}]$ và $c \in R[\{b\}]$. Do $R[\{a\} \cap \{b\}] = R[\{a\}] \cap R[\{b\}]$, chúng ta có $c \in R[\{a\} \cap \{b\}]$. Tuy nhiên, nhìn một hướng khác, nếu có phần tử $d \in \{a\} \cap \{b\}$ thì $d \in \{a\}$ và $d \in \{b\}$, dẫn đến $d = a$ và $d = b$. Nhưng, $a \neq b$, nên không tồn tại $d$, suy ra $\{a\} \cap \{b\} = \varnothing$. Vì thế, $R \cap ((\{a\} \cap \{b\}) \times y) = \varnothing$, và hiển nhiên kéo theo $R[\{a\} \cap \{b\}] = \varnothing$, mâu thuẫn với $c \in R[\{a\} \cap \{b\}]$ đã có từ trước.
 
 Do đó, $\overline{\exists a \in x, \exists b \in x, \exists c \in y, \left(\begin{cases}
    a\;R\;c \\
@@ -1139,7 +1151,7 @@ Do đó, $\overline{\exists a \in x, \exists b \in x, \exists c \in y, \left(\be
    \end{cases} \implies a = b\right).
 \end{align*}
 
-Tiếp theo, giả sử rằng \coloringDodgerblue{$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \Imf\left(R\middle|_{(A \setminus B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \setminus \Imf\left(R\middle|_{B \times y}\right)$}. Xét khả năng tồn tại $a \in x$, $b \in x$, $c \in y$ để $a\;R\;c$ và $b\;R\;c$ nhưng $a \neq b$. Thay $A$ và $B$ lần lượt bởi $\{a; b\}$ và $\{b\}$. Tính toán $A \setminus B$, với mọi $d$, có được rằng:
+Tiếp theo, giả sử rằng \coloringDodgerblue{$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), R[A \setminus B] = R[A] \setminus R[B]$}. Xét khả năng tồn tại $a \in x$, $b \in x$, $c \in y$ để $a\;R\;c$ và $b\;R\;c$ nhưng $a \neq b$. Thay $A$ và $B$ lần lượt bởi $\{a; b\}$ và $\{b\}$. Tính toán $A \setminus B$, với mọi $d$, có được rằng:
 \begin{align*}
    d \in \{a; b\} \setminus \{b\} &\iff d \in \{a; b\} \land d \notin \{b\}; \\
    d \in \{a; b\} \setminus \{b\} &\iff \left[\begin{aligned}
@@ -1150,16 +1162,16 @@ Tiếp theo, giả sử rằng \coloringDodgerblue{$\forall A \in \mathfrak{P}(x
 \end{align*}
 Vì lí do đó, $\{a; b\} \setminus \{b\} = \{a\}$.
 
-Vì $a\;R\;c$ và $b\;R\;c$, $c$ thuộc đồng thời các tập hợp $\Imf\left(R\middle|_{(\{a; b\} \setminus \{b\}) \times y}\right)$, $\Imf\left(R\middle|_{\{a; b\} \times y}\right)$, và $\Imf\left(R\middle|_{\{b\} \times y}\right)$. Qua đó, $c \in \Imf\left(R\middle|_{(\{a; b\} \setminus \{b\}) \times y}\right)$ và $c \notin \Imf\left(R\middle|_{\{a; b\} \times y}\right) \setminus \Imf\left(R\middle|_{\{b\} \times y}\right)$, mâu thuẫn với giả thiết ban đầu. Cho nên, khả năng đang xét không thể xảy ra.
+Vì $a\;R\;c$ và $b\;R\;c$, $c$ thuộc đồng thời các tập hợp $R[\{a; b\} \setminus \{b\}]$, $R[\{a; b\}]$, và $R[\{b\}]$. Qua đó, $c \in R[\{a; b\} \setminus \{b\}]$ và $c \notin R[\{a; b\}] \setminus R[\{b\}]$, mâu thuẫn với giả thiết ban đầu. Cho nên, khả năng đang xét không thể xảy ra.
 
-Cuối cùng, xét trường hợp \coloringJade{$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \Imf\left(R\middle|_{(A \vartriangle B) \times y}\right) = \Imf\left(R\middle|_{A \times y}\right) \vartriangle \Imf\left(R\middle|_{B \times y}\right)$}. Chứng minh bằng phản chứng, xét giả thiết tồn tại $a$, $b$, $c$ theo cách tương tự, thay $A$ và $B$ lần lượt bởi $\{a; b\}$ và $\{b\}$. Với một chút quan sát, có: 
+Cuối cùng, xét trường hợp \coloringJade{$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), R[A \vartriangle B] = R[A] \vartriangle R[B]$}. Chứng minh bằng phản chứng, xét giả thiết tồn tại $a$, $b$, $c$ theo cách tương tự, thay $A$ và $B$ lần lượt bởi $\{a; b\}$ và $\{b\}$. Với một chút quan sát, có: 
 \begin{align*}
    \{a; b\} \vartriangle \{b\} &= \left(\{a; b\} \setminus \{b\}\right) \cup \left(\{b\} \setminus \{a; b\}\right) \\
       &= \{a\} \cup \varnothing = \{a\}.
 \end{align*}
 Từ đây, suy luận được $\begin{cases}
-   c \in \Imf\left(R\middle|_{(A \vartriangle B) \times y}\right) \\
-   c \notin \Imf\left(R\middle|_{A \times y}\right) \vartriangle \Imf\left(R\middle|_{B \times y}\right) 
+   c \in R[A \vartriangle B] \\
+   c \notin R[A] \vartriangle R[B] 
 \end{cases}$, mâu thuẫn.
 
 Tổng kết các phần, có ngay được điều phải chứng minh.
@@ -1294,7 +1306,7 @@ Chứng minh rằng $R$ là một quan hệ tương đương.
 Chúng ta được cho quan hệ $R$ thỏa mãn
 \begin{equation}
    \forall x \in \mathcal{U}, \forall y \in \mathcal{U}, \forall z \in \mathcal{U}, \left(x\;R\;y \land y\;R\;z \implies z\;R\;x\right).
-   \label{eq:li_thuyet_tap_hop:tien_de:quan_he:qhbc}
+   \label{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:qhbc}
 \end{equation}
 Cụ thể hóa hạng thức $z$ bởi $y$, để có
 \begin{equation*}
@@ -1307,7 +1319,7 @@ Và vì vậy, $R$ có tính đối xứng. Sử dụng tính chất này của 
 \begin{equation*}
    \forall x \in \mathcal{U}, \forall z \in \mathcal{U}, (z\; R\;x\implies x\;R\;z).
 \end{equation*}
-Do đó, kết hợp với \eqref{eq:li_thuyet_tap_hop:tien_de:quan_he:qhbc},
+Do đó, kết hợp với \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:qhbc},
 \begin{equation*}
    \forall x \in \mathcal{U}, \forall y \in \mathcal{U}, \forall z \in \mathcal{U}, \left(x\;R\;y \land y\;R\;z \implies x\;R\;z\right),
 \end{equation*}
@@ -1389,9 +1401,9 @@ Bây giờ, chúng ta chứng minh điều kiện cần và đủ để $D$ bắ
 
 Qua đó, dễ thấy điều phải chứng minh.
 
-\exercise[ex:li_thuyet_tap_hop:tien_de:quan_he:phan_hoach_tuong_duong] Chứng minh rằng với mọi quan hệ tương đương $\sim$ trên $\mathscr{E}$, tập thương $\frac{\mathscr{E}}{\sim}$ là một phân hoạch của $\mathscr{E}$.
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong] Chứng minh rằng với mọi quan hệ tương đương $\sim$ trên $\mathscr{E}$, tập thương $\frac{\mathscr{E}}{\sim}$ là một phân hoạch của $\mathscr{E}$.
 
-\solution[ex:li_thuyet_tap_hop:tien_de:quan_he:phan_hoach_tuong_duong]
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong]
 
 Nhắc lại về định nghĩa, $\frac{\mathscr{E}}{\sim} = \left\{x \in \mathfrak{P}(\mathscr{E}) \mid \exists y \in \mathscr{E}, x = [y]_\sim\right\}$. Do mọi phần tử trong $\frac{\mathscr{E}}{\sim}$ đều thuộc $\mathfrak{P}(\mathscr{E})$ nên $\frac{\mathscr{E}}{\sim} \subseteq \mathfrak{P}(\mathscr{E})$. Trước hết, có thể thấy rằng mọi phần tử trong $\frac{\mathscr{E}}{\sim}$ thì không rỗng, bởi vì, xét một phần tử $a$ ngẫu nhiên thuộc $\frac{\mathscr{E}}{\sim}$. Theo định nghĩa, tồn tại $b$ để $a = [b]_\sim$, và $[b]_\sim$ không thể rỗng do $b \sim b$, dẫn đến $b \in [b]_\sim$.
 
@@ -1593,11 +1605,11 @@ Xét $\mathscr{E} = 3 \cup \{3\}$. Khi này, dễ thấy các phần tử $0$, $
    \preccurlyeq\;= \left\{(0; 0); (1; 1); (2; 2); (3; 3); (0; 2); (0; 3); (1; 2); (1; 3)\right\}.
 \end{equation*}
 
-Để kiểm tra tính phản xạ của $\preccurlyeq$, chúng ta cần xem xét rằng liệu $\forall a \in \mathscr{E}, a \preccurlyeq a$ có đúng không. Do $\mathscr{E} = \{0; 1; 2; 3\}$ nên $a \in \mathscr{E} \implies a = 0 \lor a = 1 \lor a = 2 \lor a = 3$. Từ bảng \ref{tab:li_thuyet_tap_hop:tien_de:quan_he:kt_phan_xa}, chúng ta chứng minh được tính phản xạ của $\preccurlyeq$.
+Để kiểm tra tính phản xạ của $\preccurlyeq$, chúng ta cần xem xét rằng liệu $\forall a \in \mathscr{E}, a \preccurlyeq a$ có đúng không. Do $\mathscr{E} = \{0; 1; 2; 3\}$ nên $a \in \mathscr{E} \implies a = 0 \lor a = 1 \lor a = 2 \lor a = 3$. Từ bảng \ref{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:kt_phan_xa}, chúng ta chứng minh được tính phản xạ của $\preccurlyeq$.
 \begin{table}[H]
    \centering
    \caption{Kiểm tra tính phản xạ của quan hệ $\preccurlyeq$.}
-   \label{tab:li_thuyet_tap_hop:tien_de:quan_he:kt_phan_xa}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:kt_phan_xa}
    \begin{tblr}{
       colspec = {Q[c,m,1cm] Q[c,m,1cm] Q[c,m,2cm]},
       rows = {m},
@@ -1613,12 +1625,12 @@ Xét $\mathscr{E} = 3 \cup \{3\}$. Khi này, dễ thấy các phần tử $0$, $
    \end{tblr}
 \end{table}
 
-Chúng ta cũng sẽ tạo một bảng tương tự để chứng minh tính phản đối xứng của $\preccurlyeq$. Với mọi $b \in\;\preccurlyeq$, tồn tại $c \in \mathscr{E}$ và $d \in \mathscr{E}$ sao cho $b = (c; d)$; còn về cụ thể giá trị của $c$ và $d$ là gì, và liệu nó có khẳng định tính phản đối xứng không, bảng \ref{tab:li_thuyet_tap_hop:tien_de:quan_he:kt_pdx} sẽ thể hiện rõ. 
+Chúng ta cũng sẽ tạo một bảng tương tự để chứng minh tính phản đối xứng của $\preccurlyeq$. Với mọi $b \in\;\preccurlyeq$, tồn tại $c \in \mathscr{E}$ và $d \in \mathscr{E}$ sao cho $b = (c; d)$; còn về cụ thể giá trị của $c$ và $d$ là gì, và liệu nó có khẳng định tính phản đối xứng không, bảng \ref{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:kt_pdx} sẽ thể hiện rõ. 
 
 \begin{table}[H]
    \centering
    \caption{Kiểm tra tính phản đối xứng của $\preccurlyeq$.}
-   \label{tab:li_thuyet_tap_hop:tien_de:quan_he:kt_pdx}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:kt_pdx}
    \begin{tblr}{
       colspec = {Q[c,m,1.8cm] Q[c,m,0.8cm] Q[c,m,0.8cm] Q[c,m,1.6cm] Q[c,m,0.8cm] Q[c,m,1.6cm] Q[c,m,1cm] Q[c,m,1.2cm]},
       rows = {m},
@@ -1641,7 +1653,7 @@ Chúng ta cũng sẽ tạo một bảng tương tự để chứng minh tính ph
 Xét $e$, $f$, $g$ cùng thuộc $\mathscr{E}$ và giả thiết rằng $\begin{cases}
    e \preccurlyeq f \\
    f \preccurlyeq g
-\end{cases}$. Xem xét các trường hợp có thể của $(e; f)$ và $(f; g)$, chúng ta có bảng \ref{tab:li_thuyet_tap_hop:tien_de:quan_he:xtt_efg}.
+\end{cases}$. Xem xét các trường hợp có thể của $(e; f)$ và $(f; g)$, chúng ta có bảng \ref{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:xtt_efg}.
 
 \begin{table}[H]
    \centering
@@ -1649,7 +1661,7 @@ Xét $e$, $f$, $g$ cùng thuộc $\mathscr{E}$ và giả thiết rằng $\begin{
       e \preccurlyeq f \\
       f \preccurlyeq g
    \end{cases}$ khả thi.}
-   \label{tab:li_thuyet_tap_hop:tien_de:quan_he:xtt_efg}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:xtt_efg}
    \begin{tblr}{
       colspec = {*{10}{Q[c,m,1.1cm]}},
       rows = {m},
@@ -1671,12 +1683,12 @@ Xét $e$, $f$, $g$ cùng thuộc $\mathscr{E}$ và giả thiết rằng $\begin{
    \end{tblr}
 \end{table}
 
-Từ đó, chúng ta có thể kiểm tra tính bắc cầu của $\preccurlyeq$ qua bảng \ref{tab:li_thuyet_tap_hop:tien_de:quan_he:kt_bac_cau_triples}.
+Từ đó, chúng ta có thể kiểm tra tính bắc cầu của $\preccurlyeq$ qua bảng \ref{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:kt_bac_cau_triples}.
 
 \begin{table}[H]
    \centering
    \caption{Kiểm tra tính bắc cầu của $\preccurlyeq$ trên những giá trị khả thi của $e$, $f$, $g$.}
-   \label{tab:li_thuyet_tap_hop:tien_de:quan_he:kt_bac_cau_triples}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:kt_bac_cau_triples}
    \begin{tblr} {
       colspec = {Q[c,m,2cm] Q[c,m,2cm] Q[c,m,1cm] Q[c,m,1cm] Q[c,m,1cm] Q[c,m,2.5cm]},
       rows = {m},
@@ -1847,7 +1859,7 @@ Do đó, giả sử phản chứng là sai. Không thể đồng thời tồn t�
       &x \prec x \\
       &x = x \land y \preccurlyeq y
    \end{aligned}\right.\right).
-   \label{eq:li_thuyet_tap_hop:tien_de:quan_he:22.1}
+   \label{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:22.1}
 \end{equation}
 Do $X$ và $Y$ cùng là tập con của $A$ nên có được
 \begin{equation*}
@@ -1859,10 +1871,10 @@ Do $X$ và $Y$ cùng là tập con của $A$ nên có được
 Do $\preccurlyeq$ là một thứ tự nên $y \preccurlyeq y$. Thêm vào đó, $x = x$ là hiển nhiên. Vì vậy, 
 \begin{equation}
    \forall (x; y) \in X \times Y, (x = x \land y \preccurlyeq y).
-   \label{eq:li_thuyet_tap_hop:tien_de:quan_he:22.2}
+   \label{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:22.2}
 \end{equation}
 
-Từ \eqref{eq:li_thuyet_tap_hop:tien_de:quan_he:22.1} và \eqref{eq:li_thuyet_tap_hop:tien_de:quan_he:22.2}, 
+Từ \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:22.1} và \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:22.2}, 
 $$\forall (x; y) \in X \times Y, (x; y)\,L\,(x; y).$$
 Một $u$ trong $X \times Y$ luôn có thể được viết lại thành $(v; w)$ sao cho $v \in X$ và $w \in Y$, do đó,
 $$\forall u \in X \times Y, u\;L\;u.$$

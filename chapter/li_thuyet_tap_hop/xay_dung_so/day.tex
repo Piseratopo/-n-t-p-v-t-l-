@@ -2,29 +2,30 @@
 
 Thông thường, tập $\mathbb{N}$ sẽ được viết dưới dạng $\{0; 1; 2; \dots\}$. Nếu tương ứng, một số hoặc tất cả, các phần tử theo thứ tự của $\mathbb{N}$ vào các phần tử bên trong $x$, chúng ta sẽ tạo ra một \defText{dãy}. Chính xác hơn, nếu $f$ là một ánh xạ nối từ $\mathbb{N}$ vào $x$, định nghĩa họ $(f(i))_{i \in \mathbb{N}}$ là \defText{dãy vô hạn} (trong $x$). 
 
-Tiên đề quy nạp cho phép chúng ta chứng minh nhiều kết quả hữu ích liên quan đến dãy, trong đó là khả năng xác định chuỗi bằng phương pháp \defText{truy hồi}.
+Tiên đề quy nạp cho phép chúng ta chứng minh nhiều kết quả hữu ích liên quan đến dãy, trong đó là khả năng xác định chuỗi bằng phương pháp \defText{đệ quy} (hoặc phương pháp \defText{truy hồi}).
 
 \begin{quotation}
-    Cho $x$ là một tập khác rỗng và $f: x \to x$ là một ánh xạ. Lấy $\bar{a} \in x$. Khi đó, tồn tại duy nhất một dãy vô hạn $(t(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
-        \begin{cases}
-            f(0) = \bar{a}\\
-            \forall i \in \mathbb{N}, t(s(i)) = f(t(i))
-        \end{cases}.
-    \end{equation*}
+   Cho $x$ là một tập khác rỗng và $f: x \to x$ là một ánh xạ. Lấy $\bar{a} \in x$. Khi đó, tồn tại duy nhất một dãy vô hạn $(t(i))_{i \in \mathbb{N}}$ trong $x$ sao cho \begin{equation*}
+      \begin{cases}
+         f(0) = \bar{a}\\
+         \forall i \in \mathbb{N}, t(s(i)) = f(t(i))
+      \end{cases}.
+   \end{equation*}
+   Định lí này có tên là \defText{định lí đệ quy} (hoặc \defText{định lí truy hồi}). Dãy vô hạn này được sinh ra bởi định có tên là \defText{dãy đệ quy} (hoặc \defText{dãy truy hồi}).
 \end{quotation}
 
-Để chứng minh tính chất này, chúng ta cần nhắc lại rằng một dãy vô hạn chính là một họ, một họ thì là một ánh xạ, một ánh xạ là một quan hệ, và quan hệ đang xét là một tập con của $\mathbb{N} \times x$. Do đó, xét tập hợp tất cả các quan hệ trên $\mathbb{N} \times x$ --- chính là tập $\mathfrak{P}(\mathbb{N} \times x)$ ---, gọi $R$ trong tập hợp đó có \defText{tính chất truy hồi} nếu và chỉ nếu $R$ thỏa mãn:
+Để chứng minh tính chất này, chúng ta cần nhắc lại rằng một dãy vô hạn chính là một họ, một họ thì là một ánh xạ, một ánh xạ là một quan hệ, và quan hệ đang xét là một tập con của $\mathbb{N} \times x$. Do đó, xét tập hợp tất cả các quan hệ trên $\mathbb{N} \times x$ --- chính là tập $\mathfrak{P}(\mathbb{N} \times x)$ ---, gọi $R$ trong tập hợp đó có \defText{tính chất đệ quy} nếu và chỉ nếu $R$ thỏa mãn:
 \begin{itemize}
    \item $0\;R\;\bar{a}$;
    \item $\forall i \in \mathbb{N}, \forall a \in A, \left(i\;R\;a \implies s(i)\;R\;f(a)\right)$.
 \end{itemize}
 
-Gọi $\mathcal{R}$ là tập hợp tất cả các quan hệ trong $\mathfrak{P}(\mathbb{N} \times x)$ có tính chất truy hồi. $\mathcal{R}$ không rỗng vì $\mathbb{N} \times x \in \mathcal{R}$ (kiểm chứng được do $\forall i \in \mathbb{N}, \forall a \in x, (i; a) \in \mathbb{N} \times x$). Đặt $g = \bigcap \mathcal{R}$. Trước hết, chúng ta sẽ khẳng định $g$ là một ánh xạ, bằng phương pháp chứng minh bằng quy nạp. Đặt 
+Gọi $\mathcal{R}$ là tập hợp tất cả các quan hệ trong $\mathfrak{P}(\mathbb{N} \times x)$ có tính chất đệ quy. $\mathcal{R}$ không rỗng vì $\mathbb{N} \times x \in \mathcal{R}$ (kiểm chứng được do $\forall i \in \mathbb{N}, \forall a \in x, (i; a) \in \mathbb{N} \times x$). Đặt $g = \bigcap \mathcal{R}$. Trước hết, chúng ta sẽ khẳng định $g$ là một ánh xạ, bằng phương pháp chứng minh bằng quy nạp. Đặt 
 $$T = \{i \in \mathbb{N} \mid \exists ! a \in x, (i; a) \in g\}.$$
 
-Chúng ta có $\forall R \in \mathcal{R}, \left(0; \bar{a}\right) \in R$ do mọi $R$ trong $\mathcal{R}$ đều có tính chất truy hồi. Ngoài ra, do $\mathcal{R} \neq \varnothing$ nên $\exists R \in \mathcal{R}, \left(0; \bar{a}\right) \in R$, có nghĩa là $\left(0; \bar{a}\right) \in \bigcup \mathcal{R}$. Từ định nghĩa của $\bigcap$, mệnh đề ``$\left(0; \bar{a}\right) \in g$'' được khẳng định là đúng. Giả sử tồn tại $\aNom$ sao cho $\left(0; \aNom\right) \in g$ và $\aNom \neq a$. Đặt $\gNom = g \setminus \left\{\left(0; \aNom\right)\right\}$. Có $\left(0; \bar{a}\right) \in \gNom$ là hiển nhiên. Nếu $(i; c) \in \gNom$ thì $(i; c) \in g$ do $\gNom \subseteq g$. Từ tính chất truy hồi của $g$, chúng ta có $(s(i); f(c)) \in g$. $(s(i); f(c)) \neq \left(0; \aNom\right)$ vì $s(i) \neq 0$ từ tính chất của số tự nhiên. Do đó $(s(i); f(c)) \notin \left\{\left(0; \aNom\right)\right\}$, dẫn đến $(s(i); f(c)) \in \gNom$. $\gNom$ đã thỏa mãn tính chất truy hồi, cho nên $\gNom \in \mathcal{R}$. Để ý thấy được $\gNom \subsetneq g$, nhưng $g$ lại được đặt là $\bigcap \mathcal{R}$. Chúng ta dễ dàng nhận ra được mâu thuẫn. Do đó, sử dụng chứng minh bằng phản chứng, $\aNom = \bar{a}$. Vậy, $0 \in T$.
+Chúng ta có $\forall R \in \mathcal{R}, \left(0; \bar{a}\right) \in R$ do mọi $R$ trong $\mathcal{R}$ đều có tính chất đệ quy. Ngoài ra, do $\mathcal{R} \neq \varnothing$ nên $\exists R \in \mathcal{R}, \left(0; \bar{a}\right) \in R$, có nghĩa là $\left(0; \bar{a}\right) \in \bigcup \mathcal{R}$. Từ định nghĩa của $\bigcap$, mệnh đề ``$\left(0; \bar{a}\right) \in g$'' được khẳng định là đúng. Giả sử tồn tại $\aNom$ sao cho $\left(0; \aNom\right) \in g$ và $\aNom \neq a$. Đặt $\gNom = g \setminus \left\{\left(0; \aNom\right)\right\}$. Có $\left(0; \bar{a}\right) \in \gNom$ là hiển nhiên. Nếu $(i; c) \in \gNom$ thì $(i; c) \in g$ do $\gNom \subseteq g$. Từ tính chất đệ quy của $g$, chúng ta có $(s(i); f(c)) \in g$. $(s(i); f(c)) \neq \left(0; \aNom\right)$ vì $s(i) \neq 0$ từ tính chất của số tự nhiên. Do đó $(s(i); f(c)) \notin \left\{\left(0; \aNom\right)\right\}$, dẫn đến $(s(i); f(c)) \in \gNom$. $\gNom$ đã thỏa mãn tính chất đệ quy, cho nên $\gNom \in \mathcal{R}$. Để ý thấy được $\gNom \subsetneq g$, nhưng $g$ lại được đặt là $\bigcap \mathcal{R}$. Chúng ta dễ dàng nhận ra được mâu thuẫn. Do đó, sử dụng chứng minh bằng phản chứng, $\aNom = \bar{a}$. Vậy, $0 \in T$.
 
-Tiếp theo, chúng ta cần khẳng định $s(n) \in T$ khi $n \in T$. Chứng minh bằng phản chứng giống như trước, giả sử có $n \in T$ sao cho $s(n) \notin T$. Do $n \in T$ nên tồn tại duy nhất $o \in x$ sao cho $(n; o) \in g$. Vì $g$ truy hồi nên $(s(n); f(o)) \in g$. Để $s(n) \notin T$, phải có $p$ khác $f(o)$ sao cho $(s(n); p) \in g$. Đặt $\gNomMo = g \setminus \left\{(s(n); p)\right\}$. Chắc chắn rằng $\left(0; \bar{a}\right) \in \gNomMo$. Xét, với mọi $i$ thuộc $\mathbb{N}$ và với mọi $c \in A$, trường hợp $i\;\gNomMo\;c$. Vì $\gNomMo \subseteq g$ nên $i\;g\;c$, khi đó, $s(i)\;g\;f(c)$. Giả dụ $s(i)\centernot{\gNomMo}f(c)$, điều đó chỉ xảy ra khi và chỉ khi $\left(s(i); f(c)\right) = (s(n); p)$. Do $s$ đơn ánh, $s(i) = s(n)$ sẽ kèm theo $i = n$. Để có duy nhất $o \in x$ sao cho $n\;g\;o$ thì $c = o$, phát sinh $f(c) = f(o)$. Tuy nhiên, cũng cần phải có $p = f(c)$ (từ $\left(s(i); f(c)\right) = (s(n); p)$) nhưng $p \neq f(o)$, mâu thuẫn. Vì thế, $s(i)\;\gNomMo\;f(c)$. $\gNomMo$ đã đảm bảo các điều kiện để có tính chất truy hồi, tức là, $\gNomMo \in \mathcal{R}$. Với một lập luận tương tự như đoạn văn trước đó, có được $\begin{cases}
+Tiếp theo, chúng ta cần khẳng định $s(n) \in T$ khi $n \in T$. Chứng minh bằng phản chứng giống như trước, giả sử có $n \in T$ sao cho $s(n) \notin T$. Do $n \in T$ nên tồn tại duy nhất $o \in x$ sao cho $(n; o) \in g$. Vì $g$ đệ quy nên $(s(n); f(o)) \in g$. Để $s(n) \notin T$, phải có $p$ khác $f(o)$ sao cho $(s(n); p) \in g$. Đặt $\gNomMo = g \setminus \left\{(s(n); p)\right\}$. Chắc chắn rằng $\left(0; \bar{a}\right) \in \gNomMo$. Xét, với mọi $i$ thuộc $\mathbb{N}$ và với mọi $c \in A$, trường hợp $i\;\gNomMo\;c$. Vì $\gNomMo \subseteq g$ nên $i\;g\;c$, khi đó, $s(i)\;g\;f(c)$. Giả dụ $s(i)\centernot{\gNomMo}f(c)$, điều đó chỉ xảy ra khi và chỉ khi $\left(s(i); f(c)\right) = (s(n); p)$. Do $s$ đơn ánh, $s(i) = s(n)$ sẽ kèm theo $i = n$. Để có duy nhất $o \in x$ sao cho $n\;g\;o$ thì $c = o$, phát sinh $f(c) = f(o)$. Tuy nhiên, cũng cần phải có $p = f(c)$ (từ $\left(s(i); f(c)\right) = (s(n); p)$) nhưng $p \neq f(o)$, mâu thuẫn. Vì thế, $s(i)\;\gNomMo\;f(c)$. $\gNomMo$ đã đảm bảo các điều kiện để có tính chất đệ quy, tức là, $\gNomMo \in \mathcal{R}$. Với một lập luận tương tự như đoạn văn trước đó, có được $\begin{cases}
    \gNomMo \subsetneq g \\
    g \subseteq \gNomMo
 \end{cases}$, không thể xảy ra. Qua đó, phải có $\forall n \in T, s(n) \in T$.
@@ -40,12 +41,12 @@ Bây giờ, chúng ta sẽ chứng minh dãy vô hạn tạo ra bởi $g$ là du
       \forall i \in \mathbb{N}, h(s(i)) = f(h(i)).
    \end{cases}
 \end{equation*}
-Đặt $U = \{i \in \mathbb{N} \mid h(i) = g(i)\}$. Trước hết, $U \subseteq \mathbb{N}$ theo cách đặt. Sau đó, có $0 \in U$ do $h(0) = g(0) = \bar{a}$. Cuối cùng, với mọi $i \in \mathbb{N}$, nếu $i \in U$ thì $h(i) = g(i)$, dẫn đến. Do tính chất truy hồi có được ở cả $h$ và $g$, chúng ta có $h(s(i)) = f(h(i)) = f(g(i)) = g(s(i))$, dẫn đến $s(i)$ cũng thuộc $U$. Vì vậy, sử dụng tính chất quy nạp của số tự nhiên, có $U = \mathbb{N}$, tức là, \begin{equation*}
+Đặt $U = \{i \in \mathbb{N} \mid h(i) = g(i)\}$. Trước hết, $U \subseteq \mathbb{N}$ theo cách đặt. Sau đó, có $0 \in U$ do $h(0) = g(0) = \bar{a}$. Cuối cùng, với mọi $i \in \mathbb{N}$, nếu $i \in U$ thì $h(i) = g(i)$, dẫn đến. Do tính chất đệ quy có được ở cả $h$ và $g$, chúng ta có $h(s(i)) = f(h(i)) = f(g(i)) = g(s(i))$, dẫn đến $s(i)$ cũng thuộc $U$. Vì vậy, sử dụng tính chất quy nạp của số tự nhiên, có $U = \mathbb{N}$, tức là, \begin{equation*}
    \forall i \in \mathbb{N}, h(i) = g(i).
 \end{equation*}
 Từ đó, có $h = g$. Chúng ta đã đạt được tất cả những điều phải chứng minh.
 
-Sử dụng tính chất truy hồi đó, chúng ta có một khẳng định mở rộng sau:
+Sử dụng định lí đệ quy, chúng ta có một khẳng định mở rộng sau:
 
 \begin{quotation}
    Cho $x$ là một tập hợp và $R \subseteq x \times x$ là một quan hệ hai ngôi trên $x$. Tồn tại duy nhất một dãy vô hạn $(R^n)_{n \in \mathbb{N}}$ trong $\mathfrak{P}(x \times x)$ sao cho:
@@ -70,8 +71,51 @@ Sử dụng tính chất truy hồi đó, chúng ta có một khẳng định m�
 \solution 
 
 Gọi $h$ là quan hệ trong $X \times Y$ thỏa mãn mệnh đề:
-$\forall d \in X \times Y, \forall e \in X \times Y, ()$
+$$\forall d \in X \times Y, \forall e \in X \times Y, (d\;h\;e \iff e = (f(d); g(d))).$$
+Với mọi $d \in X \times Y$, sử dụng giả thiết $f : X \times Y \to X$ và $g: X \times Y \to Y$ đều là ánh xạ, dễ thấy rằng $(f(d); g(d))$ là xác định duy nhất. Vì vậy, tồn tại duy nhất một $e$ ứng với mỗi $d$ để $d\;h\;e$. Do đó, $h$ là ánh xạ. Sử dụng định lí đệ quy, tồn tại duy nhất một dãy vô hạn $(c(n))_{n \in \mathbb{N}}$ trong $X \times Y$ sao cho $c(0) = \left(\bar{a}; \bar{b}\right)$ và $\forall n \in \mathbb{N}, c(s(n)) = h(c(n))$.
 
+Gọ $a$ và $b$ là quan hệ từ $\mathbb{N}$ lần lượt đến $X$ và $Y$ thỏa mãn:
+\[
+   \begin{cases}
+      \forall n \in \mathbb{N}, \forall x \in X, \big(n\;a\;x \iff \exists y \in Y, c(n) = (x; y)\big) \\
+      \forall n \in \mathbb{N}, \forall y \in Y, \big(n\;b\;y \iff \exists x \in X, c(n) = (x; y)\big)
+   \end{cases}.
+\]
+Thêm vào đó, với mọi $n$ thuộc tập các số tự nhiên, vì $c(n) \in X \times Y$ nên tồn tại $v \in X$ và $w \in Y$ sao cho $c(n) = (v; w)$. Do tính chất của cặp có thứ tự, mọi giá trị $x \in X$ và $y \in Y$ nếu thỏa mãn $c(n) = (x; y)$ thì phải thỏa mãn $v = x$ và $w = y$. Điều đó có nghĩa là \begin{equation*}
+   \forall n \in \mathbb{N}, \left( \exists ! x \in X, n\;a\;x \land \exists ! y \in Y, n\;b\;y \right),
+\end{equation*}
+và chúng ta có được các ánh xạ $a: \mathbb{N} \to X$ và $b: \mathbb{N} \to Y$. Kiểm tra trực tiếp các điều kiện:
+\begin{itemize}
+   \item Với $n = 0$, có $(a(0); b(0)) = c(0) = \left(\bar{a}; \bar{b}\right)$, suy ra $\begin{cases}
+      a(0) = \bar{a} \\
+      b(0) = \bar{b}
+   \end{cases}$.
+   \item Với mọi $n$ tự nhiên, $$(a(s(n)); b(s(n))) = c(s(n)) = h(c(n)) = h((a(n); b(n))) =  \big(f((a(n); b(n))); g((a(n); b(n)))\big).$$
+   Kéo theo \[
+      \begin{cases}
+         a(s(n)) = f((a(n); b(n))) \\
+         b(s(n)) = g((a(n); b(n)))
+      \end{cases}
+   \]   
+\end{itemize}
+đúng với mọi $n$. Vậy, tồn tại hai dãy vô hạn $(a(n))_{n \in \mathbb{N}}$ và $(b(n))_{n \in \mathbb{N}}$ thỏa mãn điều kiện đã cho.
+
+Cuối cùng, chúng ta sẽ chứng tỏ rằng chỉ tồn tại hai dãy này là thỏa mãn. Giả sử cũng có $(\mathfrak{a}(n))_{n \in \mathbb{N}}$ và $(\mathfrak{b}(n))_{n \in \mathbb{N}}$ hợp lệ. Gọi tập \[
+   T = \left\{n \in \mathbb{N} \mid a(n) = \mathfrak{a}(n) \land b(n) = \mathfrak{b}(n)\right\}.
+\]
+Chúng ta có $0 \in T$ do $a(0) = \mathfrak{a}(0) = \bar{a}$ và $b(0) = \mathfrak{b}(0) = \bar{b}$ (cùng thỏa mãn điều kiện đã cho). Với mọi $n \in \mathbb{N}$, nếu $a(n) = \mathfrak{a}(n) \land b(n) = \mathfrak{b}(n)$. Từ đó, có $(a(n); b(n)) = (\mathfrak{a}(n); \mathfrak{b}(n))$, cho chúng ta $$
+   \begin{cases}
+      f(a(n); b(n)) = f(\mathfrak{a}(n); \mathfrak{b}(n)) \\
+      g(a(n); b(n)) = g(\mathfrak{a}(n); \mathfrak{b}(n))
+   \end{cases}.
+$$
+Từ điều kiện ban đầu, có thể viết lại hệ này là $\begin{cases}
+   a(s(n)) = \mathfrak{a}(s(n)) \\
+   b(s(n)) = \mathfrak{b}(s(n))
+\end{cases}$. Có nghĩa, $\forall n \in \mathbb{N}, \left(n \in T \implies s(n) \in T\right)$. Cuối cùng, do $T$ là một tập con của tập số tự nhiên theo cách đặt nên, theo nguyên lí quy nạp, $T = \mathbb{N}$. Bởi vậy, \begin{equation*}
+   \forall n \in \mathbb{N}, \left(a(n) = \mathfrak{a}(n) \land b(n) = \mathfrak{b}(n)\right),
+\end{equation*}
+có nghĩa là $a = \mathfrak{a}$ và $b = \mathfrak{b}$. Chúng ta xác nhận được tính duy nhất của $a$ và $b$. Điều phải chứng minh.
 
 \exercise Giả sử rằng tồn tại $(A(n))_{n \in \mathbb{N}}$ là dãy các tập con không rỗng của $\mathcal{A}$ và tồn tại $(f(n))_{n \in \mathbb{N}}$ là dãy các ánh xạ thỏa mãn với mọi $n \in \mathbb{N}$, $f(n)$ là ánh xạ từ $A(n)$ đến $A(s(n))$. Gọi $\bar{a} \in A(0)$. Chứng minh rằng tồn tại duy nhất một dãy vô hạn $(a(n))_{n \in \mathbb{N}}$ trong $\mathcal{A}$ sao cho
 \[
@@ -82,6 +126,15 @@ $\forall d \in X \times Y, \forall e \in X \times Y, ()$
 \]
 
 \solution
+
+Gọi $g$ là quan hệ từ $\mathcal{A} \times \mathbb{N} \to A$ với định nghĩa
+\begin{equation*}
+   \forall d \in \mathcal{A} \times \mathbb{N}, \forall z \in \mathcal{A}, \left(d\;g\;z \iff \exists x \in \mathcal{A}, \exists n \in \mathbb{N}, \left(d = (x; n) \land \left[\begin{array}{l}
+      x \in A(n) \land z = (f(n))(x) \\
+      x \notin A(n) \land z = \bar{a}
+   \end{array}\right.\right)\right).
+\end{equation*}
+Với mọi $d \in \mathcal{A} \times \mathbb{N}$, tồn tại duy nhất $x \in \mathcal{A}$ và chỉ một $n \in \mathbb{N}$ sao cho $d = (x; n)$. Khi đó, có hai trường hợp có thể xảy ra: $x$ thuộc $A(n)$ hoặc $x$ không thuộc $A(n)$. Trong mọi trường hợp, chúng ta chỉ có thể xác định được một $z$ tương ứng $x$ cho trước (lập luận tương tự với một bài tập trước đó). Suy ra, $$\forall d \in \mathcal{A} \times \mathbb{N}$$ 
 
 \exercise Gọi $A$ là một tập khác rỗng. Quan hệ $\preccurlyeq$ là một quan hệ thứ tự trong $\mathfrak{P}(A)$ được định nghĩa là \[
    \forall B \in \mathfrak{P}(A), C \in \mathfrak{P}(A), \left(B \preccurlyeq C \iff B \subseteq C\right).

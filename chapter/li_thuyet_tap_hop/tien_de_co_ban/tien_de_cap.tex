@@ -27,7 +27,10 @@ Ku-ra-tốp-xki không phải là người đầu tiên đưa định nghĩa v�
 \begin{quotation}
     Với mọi tập hợp $x$, $y$, $u$, $v$, có $(x; y) = (u; v)$ nếu và chỉ nếu $x = u$ và $y = v$.
 \end{quotation}
-Để chứng minh điều này, chúng ta chia làm ba trường hợp:
+
+Chiều thuận dễ thấy: nếu $x = u$ và $y = v$ thì $(x; y) = \{\{x; y\}; \{x\}\} = \{\{u; v\}; \{u\}\} = (u; v)$.
+
+Để chứng minh chiều đảo, chúng ta chia làm ba trường hợp:
 
 \textcolor{colorEmphasisCyan}{Trường hợp 1 --- $x = y$}: Khi này, $$(x; y) = (x; x) = \{\{x; x\}; \{x\}\} = \{\{x\}; \{x\}\} = \{\{x\}\}.$$
 Ngoài ra, còn có $(x; y) = (u; v)$ và định nghĩa $(u; v) = \{\{u; v\}; \{u\}\}$. Điều này dẫn đến 
@@ -62,7 +65,7 @@ Kết hợp ba trường hợp, chúng ta có điều phải chứng minh.
 Do đó, với mọi $x$ và $y$, $x = \{y\} \implies x \ni y$. Điều phải chứng minh.
 
 \stepcounter{subexercise}
-\arabic{subexercise}. Trước hết, coi $x = y$ là đúng. Với mọi $z$, theo định nghĩa và tiên đề hợp thì
+\arabic{subexercise}. Trước hết, coi $x = y$ là đúng. Với mọi $z$, theo định nghĩa và tiên đề cặp thì
 \begin{equation*}
    z \in \{x\} \iff z = x.
 \end{equation*}
@@ -104,3 +107,24 @@ Thứ hai, xét khi chúng ta có $x \in y$. Xét một phần tử $v$ thuộc 
 Dẫn đến, $\{x\} \subseteq y$.
 
 Chúng ta đã chứng minh hai chiều --- $x \in y \impliedby \{x\} \subseteq y$ và $x \in y \implies \{x\} \subseteq y$ --- với mọi $x$ và $y$. Từ định nghĩa phép đẳng giá, chúng ta có điều phải chứng minh.
+
+\stepcounter{subexercise}
+\arabic{subexercise}. Trước hết, giả sử $\{x; y\} = \{x\}$. Theo tiên đề cặp, với mọi $z$, chúng ta có
+\begin{equation*}
+   \begin{cases}
+      z \in \{x; y\} \iff z = x \lor z = y \\
+      z \in \{x\} \iff z = x
+   \end{cases}.
+\end{equation*}
+Thay $z$ bởi $y$ vào khẳng định thứ nhất, kết hợp với $y = y$ theo tính phản xạ của phép bằng nhau, chúng ta suy ra $y \in \{x; y\}$. Từ giả thiết $\{x; y\} = \{x\}$ và tiên đề ngoại diên, $\forall z, (z \in \{x; y\} \iff z \in \{x\})$, nên $y \in \{x\}$. Khẳng định thứ hai khi $z = y$ cho ta $y \in \{x\} \iff y = x$. Do đó, $y = x$, hay $x = y$ theo tính đối xứng.
+
+Ngược lại, giả sử $x = y$. Với mọi $z$, theo tiên đề cặp,
+\begin{align*}
+   z \in \{x; y\} &\iff z = x \lor z = y; \\
+   z \in \{x; y\} &\iff z = x \lor z = x \equationexplanation{thay $y$ bởi $x$ do $x = y$}; \\
+   z \in \{x; y\} &\iff z = x; \\
+   z \in \{x; y\} &\iff z \in \{x\}.
+\end{align*}
+Vì đẳng giá này đúng với mọi $z$, tiên đề ngoại diên cho $\{x; y\} = \{x\}$.
+
+Kết hợp hai chiều, chúng ta có $\forall x, \forall y, (\{x; y\} = \{x\} \iff x = y)$. Điều phải chứng minh.

@@ -6,9 +6,9 @@
 
 Một \defText{ánh xạ} hay \defText{hàm số}\footnote{Cũng có thể gọi là \defText{hàm}, nhưng để tránh bị lặp với khái niệm hàm tử giải tích vị từ, tác giả sẽ không sử dụng tên ``hàm''.} $f$ từ $x$ đến $y$ là một quan hệ $f$ từ $x$ đến $y$ thỏa mãn \begin{equation}
    \defMath{\forall a \in x, \exists ! b \in y, a\;f\;b }.
-   \label{eq:li_thuyet_tap_hop:tien_de:anh_xa:dinh_nghia}
+   \label{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dinh_nghia}
 \end{equation}
-Kí hiệu thường xuyên sử dụng thay vì $a\;f\;b$ là $\defMath{b = f(a)}$. $b$ khi này được gọi là \defText{ảnh} của $a$ qua $f$ và $a$ được gọi là \defText{tạo ảnh} của $b$ bởi $f$. Có một điểm cần lưu ý, đó là từ định nghĩa ánh xạ, chúng ta cần phải có tập xác định của $f$ thì phải bằng tập nguồn $x$. Ngoài ra, nếu chiếu theo định nghĩa này thì tập nguồn $x$ có thể rỗng, bởi khi đó $\forall a, \neg a \in x$ khiến cho \eqref{eq:li_thuyet_tap_hop:tien_de:anh_xa:dinh_nghia} luôn đúng. Tác giả sẽ chấp nhận tập nguồn rỗng, nhưng không phải tài liệu nào cũng sẽ đồng tình với tác giả.
+Kí hiệu thường xuyên sử dụng thay vì $a\;f\;b$ là $\defMath{b = f(a)}$. $b$ khi này được gọi là \defText{ảnh} của $a$ qua $f$ và $a$ được gọi là \defText{tạo ảnh} của $b$ bởi $f$. Có một điểm cần lưu ý, đó là từ định nghĩa ánh xạ, chúng ta cần phải có tập xác định của $f$ thì phải bằng tập nguồn $x$. Ngoài ra, nếu chiếu theo định nghĩa này thì tập nguồn $x$ có thể rỗng, bởi khi đó $\forall a, \neg a \in x$ khiến cho \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dinh_nghia} luôn đúng. Tác giả sẽ chấp nhận tập nguồn rỗng, nhưng không phải tài liệu nào cũng sẽ đồng tình với tác giả.
 
 Chúng ta sẽ khẳng định với nhau một tính chất cơ bản của ánh xạ. Cho $f$ từ $x$ đến $y$. Nếu như có $a$ và $b$ thuộc $x$ sao cho $a = b$, chúng ta có $\begin{cases}
    a\;f\;f(a) \\
@@ -86,9 +86,17 @@ Do đó,
 
 Vậy, $g$ xác định một ánh xạ, thường được kí hiệu là $\defMath{f|_A}$ và được gọi là \defText{ánh xạ cảm sinh} (hay \defText{ánh xạ thu hẹp}) từ $x$ xuống $A$, và ngược lại, $f$ là một \defText{ánh xạ thác triển} (hay \defText{ánh xạ mở rộng}) của $f|_A$ từ $A$ ra $x$.
 
+Vì ánh xạ $f: x \to y$ cũng là một quan hệ từ $x$ sang $y$, kí hiệu ảnh thuận và tạo ảnh của quan hệ được áp dụng nguyên vẹn. Với $A$ là tập con của $x$ và $B$ là tập con của $y$,
+\begin{align*}
+   \defMath{f[A]} \;&\defMath{= \Imf\left(f|_{A \times y}\right) = \Imf\left(f|_A\right) = \{b \in y \mid \exists a \in A, b = f(a)\}}, \\
+   \defMath{f^{-1}[B]} \;&\defMath{= \Imf\left(f^{-1}|_{B \times x}\right) = \{a \in x \mid f(a) \in B\}}.
+\end{align*}
+Chúng ta có $f[\{a\}] = \{f(a)\}$ với mọi $a \in x$, và $f[x] = \Imf(f)$. Để ý rằng $f(A)$ chỉ có nghĩa khi $A$ là một phần tử của $x$, còn $f[A]$ là tập ảnh của cả tập con $A$. Hơn nữa, cần phải phân biệt $f^{-1}[B]$ với giá trị $f^{-1}(b)$: tập $f^{-1}[B]$ luôn xác định, kể cả khi $f$ không song ánh, vì quan hệ ngược $f^{-1}$ luôn tồn tại; trong khi đó, $f^{-1}$ chỉ là một ánh xạ (để có thể viết $f^{-1}(b)$) khi $f$ song ánh.
+
 Cuối cùng, xét $y$ là một tập con của $x$ và một ánh xạ $f: x \to x$. $y$ được gọi là \defText{ổn định} đối với $f$ khi và chỉ khi \begin{equation*}
    \defMath{\forall z \in y, f(z) \in y}.
 \end{equation*}
+Với kí hiệu ảnh thuận, điều kiện này tương đương với $f[y] \subseteq y$.
 Tính chất ổn định có thể được mở rộng ra thành các khái niệm đối xứng, thể hiện tập hợp các điểm trong $y$ vẫn giữ nguyên tính chất vật lí khi thực hiện phép biến đổi này.
 
 \exercise Cho $A$ và $B$ là hai tập hợp sao cho tồn tại ánh xạ $f: A \to B$.
@@ -137,36 +145,36 @@ Kết hợp lại, $R = i \circ R$. Chúng ta có điều phải chứng minh.
 
 \exercise Cho tập hợp $E$, $F$ và ánh xạ $f: E \to F$. Chứng minh rằng
 \begin{enumerate}
-   \item $\forall A \in \mathfrak{P}(E), A \subseteq \Imf\left(f^{-1}\middle|_{\Imf(f|_A) \times E}\right)$;
-   \item $\forall A \in \mathfrak{P}(F), \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{A \times E}\right)}\right) = \Imf(f) \cap A$.
+   \item $\forall A \in \mathfrak{P}(E), A \subseteq f^{-1}\big[f[A]\big]$;
+   \item $\forall A \in \mathfrak{P}(F), f\big[f^{-1}[A]\big] = \Imf(f) \cap A$.
 \end{enumerate}
 
 \solution
 
-\resetSubexercise Xét trong giới hạn của $\forall A \in \mathfrak{P}(E)$, với mọi $x$ thuộc $A$, tồn tại $y \in F$ sao cho $y = f(x)$. Qua đó, $y \in \Imf(f|_A)$ và $y\;f^{-1}\;x$. Kết hợp với $x = A$, chúng ta có \begin{equation*}
-   (y; x) \in \left.f^{-1}\middle|_{\Imf(f|_A) \times E}\right.,
+\resetSubexercise Xét trong giới hạn của $\forall A \in \mathfrak{P}(E)$, với mọi $x$ thuộc $A$, tồn tại $y \in F$ sao cho $y = f(x)$. Qua đó, $y \in f[A]$ và $y\;f^{-1}\;x$. Kết hợp với $x = A$, chúng ta có \begin{equation*}
+   (y; x) \in \left.f^{-1}\middle|_{f[A] \times E}\right.,
 \end{equation*} 
-và do đó $x \in \Imf\left(f^{-1}\middle|_{\Imf(f|_A) \times E}\right)$. Vì vậy, $$
-\forall A \in \mathfrak{P}(E), \forall x \in A, x \in \Imf\left(f^{-1}\middle|_{\Imf(f|_A) \times E}\right).$$
+và do đó $x \in f^{-1}\big[f[A]\big]$. Vì vậy, $$
+\forall A \in \mathfrak{P}(E), \forall x \in A, x \in f^{-1}\big[f[A]\big].$$
 Điều phải chứng minh.
 
-\stepSubexercise Với mọi $A \in \mathfrak{P}(F)$, xét $y \in \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{A \times E}\right)}\right)$. Từ cách đặt đó, phải tồn tại $x \in \Imf\left(f^{-1}\middle|_{A \times E}\right)$ để $y = f(x)$. Với $x \in \Imf\left(f^{-1}\middle|_{A \times E}\right)$, có $w \in A$ để $w\;f^{-1}\;x$, hay $w = f(x)$. Dẫn đến $w = y$. Qua đó, \begin{equation*}
+\stepSubexercise Với mọi $A \in \mathfrak{P}(F)$, xét $y \in f\big[f^{-1}[A]\big]$. Từ cách đặt đó, phải tồn tại $x \in f^{-1}[A]$ để $y = f(x)$. Với $x \in f^{-1}[A]$, có $w \in A$ để $w\;f^{-1}\;x$, hay $w = f(x)$. Dẫn đến $w = y$. Qua đó, \begin{equation*}
    \begin{cases}
       y \in A \\
       y \in \Imf(f)
    \end{cases},
 \end{equation*}
 dẫn ra $
-   \forall A \in \mathfrak{P}(F), \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{A \times E}\right)}\right) \subseteq  \Imf(f) \cap A.
+   \forall A \in \mathfrak{P}(F), f\big[f^{-1}[A]\big] \subseteq  \Imf(f) \cap A.
 $
 
 Xét $b \in \Imf(f) \cap A$. Tồn tại $a \in E$ sao cho $b = f(a)$, có nghĩa là $b\;f^{-1}\;a$. Kéo theo, \begin{equation*}
    (b; a) \in \left.f^{-1}\middle|_{A \times E}\right..
 \end{equation*}  
-Vì vậy, $a \in \Imf\left(f^{-1}\middle|_{A \times E}\right)$. Thêm vào đó, kết hợp $a\;f\;b$, có được \begin{equation*}
-   (a; b) \in \left.f\middle|_{\Imf\left(f^{-1}\middle|_{A \times E}\right)}\right.,
+Vì vậy, $a \in f^{-1}[A]$. Thêm vào đó, kết hợp $a\;f\;b$, có được \begin{equation*}
+   (a; b) \in \left.f\middle|_{f^{-1}[A]}\right.,
 \end{equation*}
-dẫn đến $b \in \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{A \times E}\right)}\right)$. Qua đó, có thể khẳng định $\forall A \in \mathfrak{P}(F), \Imf(f) \cap A \subseteq \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{A \times E}\right)}\right)$.
+dẫn đến $b \in f\big[f^{-1}[A]\big]$. Qua đó, có thể khẳng định $\forall A \in \mathfrak{P}(F), \Imf(f) \cap A \subseteq f\big[f^{-1}[A]\big]$.
 
 Tổng hợp các kết quả, dễ dàng nhận thấy điều phải chứng minh.
 
@@ -328,9 +336,9 @@ Vì vậy, $M_{al}$ chỉ nhận $(\varnothing; \varnothing)$ làm phần tử. 
    \end{cases}.
 \end{equation*}
 
-\exercise[ex:li_thuyet_tap_hop:tien_de:anh_xa:bst] Xét một tập hợp $x$ và $f: \mathfrak{P}(x) \to \mathfrak{P}(x)$ là một ánh xạ thỏa mãn nếu $$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \left(A \subseteq B \implies f(A) \subseteq f(B)\right).$$ Chứng minh rằng tồn tại $G \in \mathfrak{P}(x)$ sao cho $f(G) = G$.
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:bst] Xét một tập hợp $x$ và $f: \mathfrak{P}(x) \to \mathfrak{P}(x)$ là một ánh xạ thỏa mãn nếu $$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \left(A \subseteq B \implies f(A) \subseteq f(B)\right).$$ Chứng minh rằng tồn tại $G \in \mathfrak{P}(x)$ sao cho $f(G) = G$.
 
-\solution[ex:li_thuyet_tap_hop:tien_de:anh_xa:bst]
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:bst]
 
 Gọi $C = \{A \in \mathfrak{P}(x) \mid A \subseteq f(A)\}$ và $D = \bigcup C$. Xét $E \in C$ tùy ý. Với phần tử $a$ bất kì thuộc $E$, từ tiên đề hợp, do $a \in E$ và $E \in C$ nên $a \in \bigcup C$ hay $a \in D$. Do đó, $E \subseteq D$. Từ giả thiết của đề, có được $f(E) \subseteq f(D)$. Ngoài ra, từ cách xét $E$, $E \subseteq f(E)$. Sử dụng tính chất bắc cầu của $\subseteq$, \begin{equation*}
    \forall E \in C, E \subseteq f(D).
@@ -614,7 +622,7 @@ Không xét đơn ánh nữa, chúng ta hãy thử xem xét một điều kiện
    \caption{Minh họa ánh xạ \coloringDodgerblue{$f$} là toàn ánh và ánh xạ \coloringCrimson{$g$} không phải là toàn ánh.}
 \end{figure}
 
-Trong khi tác giả đưa ra ví dụ cho ánh xạ toàn ánh, tác giả sẽ dẫn nhiều kết quả có được từ \refex{ex:li_thuyet_tap_hop:tien_de:quan_he:phan_hoach_tuong_duong}. Nếu bạn đọc cảm thấy lạ lẫm với một số lập luận, bạn đọc nên dành thời gian đọc lại bài tập đó. Cho $x$ là một tập hợp được trang bị quan hệ tương đương $\sim$. Xây dựng quan hệ $q$ từ $x$ đến tập thương $\frac{x}{\sim}$ thỏa mãn
+Trong khi tác giả đưa ra ví dụ cho ánh xạ toàn ánh, tác giả sẽ dẫn nhiều kết quả có được từ \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong}. Nếu bạn đọc cảm thấy lạ lẫm với một số lập luận, bạn đọc nên dành thời gian đọc lại bài tập đó. Cho $x$ là một tập hợp được trang bị quan hệ tương đương $\sim$. Xây dựng quan hệ $q$ từ $x$ đến tập thương $\frac{x}{\sim}$ thỏa mãn
 \begin{equation*}
    \defMath{\forall y \in x, \forall z \in \frac{x}{\sim}, \big(y\;q\;z \iff z = [y]_\sim\big)}.
 \end{equation*}
@@ -702,7 +710,7 @@ Thay $d$ và $e$ lần lượt bởi $a_y$ và $c$, có được $f(a_y) = f(c) 
 
 Vậy, $\forall b \in y, \exists a_y \in x, \left(b = f(a_y) \land \forall c \in x, (b = f(c) \implies c = a_y)\right)$, hay $\forall b \in y, \exists! a_y \in x, b = f(a_y)$. Qua định nghĩa, chúng ta có $f$ là một song ánh. Điều phải chứng minh.
 
-\exercise[ex:li_thuyet_tap_hop:tien_de:anh_xa:dtst] Cho các tập hợp $A$, $B$, $C$, và các ánh xạ $f: A \to B$, $g: B \to C$. Chứng minh rằng
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dtst] Cho các tập hợp $A$, $B$, $C$, và các ánh xạ $f: A \to B$, $g: B \to C$. Chứng minh rằng
 \begin{enumerate}
    \item nếu $f$ và $g$ đơn ánh thì $g \circ f$ là một đơn ánh,
    \item nếu $f$ và $g$ toàn ánh thì $g \circ f$ là một toàn ánh,
@@ -712,7 +720,7 @@ Vậy, $\forall b \in y, \exists a_y \in x, \left(b = f(a_y) \land \forall c \in
    \item nếu $g \circ f$ song ánh và $f$ toàn ánh thì $f$ và $g$ đều là song ánh.
 \end{enumerate}
 
-\solution[ex:li_thuyet_tap_hop:tien_de:anh_xa:dtst]
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dtst]
 
 \resetSubexercise Hãy cho rằng $f$ và $g$ đều đơn ánh. Từ quy tắc phủ định ($(P \implies Q) \iff (\neg Q \implies \neg P)$), định nghĩa đơn ánh $f:A \to B$ có thể được viết tương đương là 
 \begin{equation*}
@@ -801,7 +809,7 @@ Cho nên, với mọi ánh xạ $e$ từ $B$ đến $A$, $e = e \circ \mathds{1}
 
 \solution
 
-Dễ thấy $f \circ g \circ f$ là ánh xạ từ $A$ đến $B$. Sử dụng kết quả của \refex{ex:li_thuyet_tap_hop:tien_de:anh_xa:dtst}, có $f \circ (g \circ f)$ toàn ánh nên $f$ là toàn ánh, và có $(f \circ g) \circ f$ song ánh với $f$ toàn ánh nên $f$ và $f \circ g$ đều là song ánh. Suy ra, $f^{-1}$ là một song ánh và có $f^{-1} \circ (f \circ g)$ cũng là song ánh. Chúng ta có \begin{equation*}
+Dễ thấy $f \circ g \circ f$ là ánh xạ từ $A$ đến $B$. Sử dụng kết quả của \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dtst}, có $f \circ (g \circ f)$ toàn ánh nên $f$ là toàn ánh, và có $(f \circ g) \circ f$ song ánh với $f$ toàn ánh nên $f$ và $f \circ g$ đều là song ánh. Suy ra, $f^{-1}$ là một song ánh và có $f^{-1} \circ (f \circ g)$ cũng là song ánh. Chúng ta có \begin{equation*}
    f^{-1} \circ (f \circ g) = (f^{-1} \circ f) \circ g = \mathds{1}_A \circ g = g
 \end{equation*}
 nên $g$ là song ánh. Điều phải chứng minh.
@@ -925,72 +933,72 @@ Do $c$ và $d$ song ánh, $d \circ c$ cũng là một song ánh, dẫn đến $f
 
 Vì $R$ có tính phản xạ, đối xứng, và bắc cầu, $R$ là một quan hệ tương đương. Điều phải chứng minh.
 
-\exercise Cho tập hợp $\xNom$ và $\yNom$, ánh xạ $f: \xNom \to \yNom$. Chứng minh rằng $f$ song ánh nếu và chỉ nếu $\forall A \in \mathfrak{P}\left(\xNom\right), \Imf\left(f|_{\xNom \setminus A}\right) = \yNom \setminus \Imf(f|_A)$.
+\exercise Cho tập hợp $\xNom$ và $\yNom$, ánh xạ $f: \xNom \to \yNom$. Chứng minh rằng $f$ song ánh nếu và chỉ nếu $\forall A \in \mathfrak{P}\left(\xNom\right), f\left[\xNom \setminus A\right] = \yNom \setminus f[A]$.
 
 \solution
 
-Xét chiều thuận, giả sử \coloringCrimson{$f$ song ánh}. Với mọi $A \in \mathfrak{P}\left(\xNom\right)$ và $b$ tùy ý, nếu $b \in \Imf\left(f|_{\xNom \setminus A}\right)$, tồn tại $a \in \xNom \setminus A$ để $b = f(a)$. $b \in \yNom$ là hiển nhiên, nhưng $b$ lại không thuộc $\Imf(f|_A)$, do nếu điều đó xảy ra, có nghĩa là có $c \in A$ để $b = f(c)$. Vì $f$ song ánh và $f(a) = f(c) = b$, $a = c$, mặc dù $a \notin A$, mâu thuẫn. Vì thế, 
+Xét chiều thuận, giả sử \coloringCrimson{$f$ song ánh}. Với mọi $A \in \mathfrak{P}\left(\xNom\right)$ và $b$ tùy ý, nếu $b \in f\left[\xNom \setminus A\right]$, tồn tại $a \in \xNom \setminus A$ để $b = f(a)$. $b \in \yNom$ là hiển nhiên, nhưng $b$ lại không thuộc $f[A]$, do nếu điều đó xảy ra, có nghĩa là có $c \in A$ để $b = f(c)$. Vì $f$ song ánh và $f(a) = f(c) = b$, $a = c$, mặc dù $a \notin A$, mâu thuẫn. Vì thế, 
 \begin{equation*}
-   \forall A \in \mathfrak{P}\left(\xNom\right), \forall b, \left(b \in \Imf\left(f|_{\xNom \setminus A}\right) \implies b \in \yNom \setminus \Imf(f|_A)\right).
+   \forall A \in \mathfrak{P}\left(\xNom\right), \forall b, \left(b \in f\left[\xNom \setminus A\right] \implies b \in \yNom \setminus f[A]\right).
 \end{equation*}
 
-Nếu $b \in \yNom \setminus \Imf(f|_A)$, tồn tại $d \in \xNom$ để $b = f(d)$ do tính song ánh của $f$. Khẳng định $d \in A \implies b \in \Imf(f|_A)$ là đúng, cho nên từ $b \notin \Imf(f|_A)$, chúng ta suy ra $d \notin A$. Và vì vậy, $d \in \xNom \setminus A$, dẫn đến $b \in \Imf\left(f|_{\xNom \setminus A}\right)$. Do đó, 
+Nếu $b \in \yNom \setminus f[A]$, tồn tại $d \in \xNom$ để $b = f(d)$ do tính song ánh của $f$. Khẳng định $d \in A \implies b \in f[A]$ là đúng, cho nên từ $b \notin f[A]$, chúng ta suy ra $d \notin A$. Và vì vậy, $d \in \xNom \setminus A$, dẫn đến $b \in f\left[\xNom \setminus A\right]$. Do đó, 
 \begin{equation*}
-   \forall A \in \mathfrak{P}\left(\xNom\right), \forall b, \left(b \in \Imf\left(f|_{\xNom \setminus A}\right) \impliedby b \in \yNom \setminus \Imf(f|_A)\right).
+   \forall A \in \mathfrak{P}\left(\xNom\right), \forall b, \left(b \in f\left[\xNom \setminus A\right] \impliedby b \in \yNom \setminus f[A]\right).
 \end{equation*}
 
 Từ hai mệnh đề đã chứng minh, từ $f$ song ánh, kết luận được $
-   \forall A \in \mathfrak{P}\left(\xNom\right), \Imf\left(f|_{\xNom \setminus A}\right) = \yNom \setminus \Imf(f|_A).$
+   \forall A \in \mathfrak{P}\left(\xNom\right), f\left[\xNom \setminus A\right] = \yNom \setminus f[A].$
 
-Ngược lại, chúng ta giả thiết ban đầu có \coloringDodgerblue{$\forall A \in \mathfrak{P}\left(\xNom\right), \Imf\left(f|_{\xNom \setminus A}\right) = \yNom \setminus \Imf(f|_A)$}. Nếu như $f$ không toàn ánh, dễ thấy tồn tại $y \in \yNom$ sao cho $y \notin \Imf(f)$, dẫn đến $\yNom \setminus \Imf(f) \neq \varnothing$ bởi nó nhận $y$ làm phần tử. Ngoài ra, bởi vì $f|_\varnothing$ có tập xác định rỗng, $\Imf(f|_\varnothing) = \varnothing$. Tuy nhiên, từ giả thiết ban đầu, cụ thể hóa $A$ bởi $\xNom$, chúng ta có \begin{equation*}
-   \Imf\left(f|_{\xNom \setminus \xNom}\right) = \yNom \setminus \Imf(f|_{\xNom}),
+Ngược lại, chúng ta giả thiết ban đầu có \coloringDodgerblue{$\forall A \in \mathfrak{P}\left(\xNom\right), f\left[\xNom \setminus A\right] = \yNom \setminus f[A]$}. Nếu như $f$ không toàn ánh, dễ thấy tồn tại $y \in \yNom$ sao cho $y \notin \Imf(f)$, dẫn đến $\yNom \setminus \Imf(f) \neq \varnothing$ bởi nó nhận $y$ làm phần tử. Ngoài ra, bởi vì $f|_\varnothing$ có tập xác định rỗng, $f[\varnothing] = \varnothing$. Tuy nhiên, từ giả thiết ban đầu, cụ thể hóa $A$ bởi $\xNom$, chúng ta có \begin{equation*}
+   f\left[\xNom \setminus \xNom\right] = \yNom \setminus f\left[\xNom\right],
 \end{equation*}
-tương đương với $\Imf(f|_\varnothing) = \yNom \setminus \Imf(f)$. Một tập hợp rỗng thì không thể bằng một tập hợp không rỗng, dẫn đến mâu thuẫn. Vì vậy, $f$ phải toàn ánh.
+tương đương với $f[\varnothing] = \yNom \setminus \Imf(f)$. Một tập hợp rỗng thì không thể bằng một tập hợp không rỗng, dẫn đến mâu thuẫn. Vì vậy, $f$ phải toàn ánh.
 
-Nếu $f$ không đơn ánh, khi đó, có $u$ và $v$ trong $\xNom$ sao cho $u \neq v$ nhưng $f(u) = f(v)$ --- đặt là $w$. Dễ thấy $w \in \Imf\left(f|_{\{u\}}\right)$, nên $w \notin \yNom \setminus \Imf\left(f|_{\{u\}}\right)$. Mặc dù vậy, có thể thấy $v \in \xNom \setminus \{u\}$, nên $w \in \Imf\left(f|_{\xNom \setminus \{u\}}\right)$. Dẫn đến $\Imf\left(f|_{\xNom \setminus \{u\}}\right) \neq \yNom \setminus \Imf\left(f|_{\{u\}}\right)$, mâu thuẫn với giả thiết ban đầu. Do đó, $f$ đơn ánh. Kết hợp với $f$ toàn ánh từ trước, chúng ta có tính song ánh của $f$.
+Nếu $f$ không đơn ánh, khi đó, có $u$ và $v$ trong $\xNom$ sao cho $u \neq v$ nhưng $f(u) = f(v)$ --- đặt là $w$. Dễ thấy $w \in f[\{u\}]$, nên $w \notin \yNom \setminus f[\{u\}]$. Mặc dù vậy, có thể thấy $v \in \xNom \setminus \{u\}$, nên $w \in f\left[\xNom \setminus \{u\}\right]$. Dẫn đến $f\left[\xNom \setminus \{u\}\right] \neq \yNom \setminus f[\{u\}]$, mâu thuẫn với giả thiết ban đầu. Do đó, $f$ đơn ánh. Kết hợp với $f$ toàn ánh từ trước, chúng ta có tính song ánh của $f$.
 
 Qua đó, điều phải chứng minh là hiển nhiên.
 
 \exercise Cho ánh xạ $f$ từ $X$ đến $Y$ là hai tập cho trước. Với mỗi phần, chứng minh mệnh đề được đưa ra đẳng giá với mệnh đề ``$f$ toàn ánh''.
 \begin{enumerate}
-   \item $\forall B \in \mathfrak{P}(Y), \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{B \times X}\right)}\right) = B$.
-   \item $\forall B \in \mathfrak{P}(Y), \left(\Imf\left(f^{-1}\middle|_{B \times X}\right) = \varnothing \implies B = \varnothing\right)$.
+   \item $\forall B \in \mathfrak{P}(Y), f\big[f^{-1}[B]\big] = B$.
+   \item $\forall B \in \mathfrak{P}(Y), \left(f^{-1}[B] = \varnothing \implies B = \varnothing\right)$.
 \end{enumerate}
 
 \solution
 
-\resetSubexercise Giả sử \coloringCrimson{$f$ toàn ánh}, với mọi phần tử $b$ trong $B \in \mathfrak{P}(Y)$ tùy ý, tồn tại $a \in X$ sao cho $f(a) = b$. Do đó, $a \in \Imf\left(f^{-1}\middle|_{B \times X}\right)$, dẫn đến $b \in \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{B \times X}\right)}\right)$. Chúng ta có \begin{equation*}
-   \forall B \in \mathfrak{P}(Y), B \subseteq \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{B \times X}\right)}\right).
+\resetSubexercise Giả sử \coloringCrimson{$f$ toàn ánh}, với mọi phần tử $b$ trong $B \in \mathfrak{P}(Y)$ tùy ý, tồn tại $a \in X$ sao cho $f(a) = b$. Do đó, $a \in f^{-1}[B]$, dẫn đến $b \in f\big[f^{-1}[B]\big]$. Chúng ta có \begin{equation*}
+   \forall B \in \mathfrak{P}(Y), B \subseteq f\big[f^{-1}[B]\big].
 \end{equation*}
-Ngược lại, lấy $d \in \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{B \times X}\right)}\right)$, có $c \in \Imf\left(f^{-1}\middle|_{B \times X}\right)$ để $d = f(c)$. Qua đó, tồn tại $e \in B$ sao cho $e\;f^{-1}\;c$, từ đó $d = e = f(c)$ và có $d \in B$. Chúng ta có \begin{equation*}
-   \forall B \in \mathfrak{P}(Y), \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{B \times X}\right)}\right) \subseteq B.
+Ngược lại, lấy $d \in f\big[f^{-1}[B]\big]$, có $c \in f^{-1}[B]$ để $d = f(c)$. Qua đó, tồn tại $e \in B$ sao cho $e\;f^{-1}\;c$, từ đó $d = e = f(c)$ và có $d \in B$. Chúng ta có \begin{equation*}
+   \forall B \in \mathfrak{P}(Y), f\big[f^{-1}[B]\big] \subseteq B.
 \end{equation*}
-Kết hợp lại, được $\forall B \in \mathfrak{P}(Y), \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{B \times X}\right)}\right) = B.$
+Kết hợp lại, được $\forall B \in \mathfrak{P}(Y), f\big[f^{-1}[B]\big] = B.$
 
-Tiếp theo, hãy giả thiết rằng \coloringDodgerblue{$\forall B \in \mathfrak{P}(Y), \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{B \times X}\right)}\right) = B$}. Có $Y \in \mathfrak{P}(Y)$ nên cụ thể hóa $B$ thành $Y$, chúng ta có \begin{equation*}
-   \Imf\left(f\middle|_{\Imf\left(f^{-1}\middle|_{Y \times X}\right)}\right) = Y.
+Tiếp theo, hãy giả thiết rằng \coloringDodgerblue{$\forall B \in \mathfrak{P}(Y), f\big[f^{-1}[B]\big] = B$}. Có $Y \in \mathfrak{P}(Y)$ nên cụ thể hóa $B$ thành $Y$, chúng ta có \begin{equation*}
+   f\big[f^{-1}[Y]\big] = Y.
 \end{equation*}
-Với mọi $h \in Y$, tồn tại $g \in X$ --- cụ thể, $g \in \Imf\left(f^{-1}\middle|_{Y \times X}\right)$ --- sao cho $g\;f\;h$. Do vậy, $f$ toàn ánh.
+Với mọi $h \in Y$, tồn tại $g \in X$ --- cụ thể, $g \in f^{-1}[Y]$ --- sao cho $g\;f\;h$. Do vậy, $f$ toàn ánh.
 
 Chúng ta đã khẳng định hai mệnh đề là đẳng giá với nhau. Điều phải chứng minh.
 
-\stepSubexercise Giả sử \coloringCrimson{$f$ toàn ánh}. Với mọi tập hợp $B \in \mathfrak{P}(Y)$, nếu như $B \neq \varnothing$ thì tồn tại $j \in B$. Vì $f$ toàn ánh, tồn tại $i \in X$ để $j = f(i)$. Có ngay $(j; i) \in f^{-1} \cap (B \times X)$ nên $(j; i) \in \left.f^{-1}\middle|_{B \times X}\right.$, dẫn đến $i \in \Imf\left(f^{-1}\middle|_{B \times X}\right)$. Khi này, $\Imf\left(f^{-1}\middle|_{B \times X}\right)$ khác rỗng. Tiểu kết, chúng ta đã lập luận rằng $$B \neq \varnothing \implies \Imf\left(f^{-1}\middle|_{B \times X}\right) \neq \varnothing$$ với mọi $B$ đang được quan tâm. Điều này khẳng định được $\forall B \in \mathfrak{P}(Y), \left(\Imf\left(f^{-1}\middle|_{B \times X}\right) = \varnothing \implies B = \varnothing\right)$.
+\stepSubexercise Giả sử \coloringCrimson{$f$ toàn ánh}. Với mọi tập hợp $B \in \mathfrak{P}(Y)$, nếu như $B \neq \varnothing$ thì tồn tại $j \in B$. Vì $f$ toàn ánh, tồn tại $i \in X$ để $j = f(i)$. Có ngay $(j; i) \in f^{-1} \cap (B \times X)$ nên $(j; i) \in \left.f^{-1}\middle|_{B \times X}\right.$, dẫn đến $i \in f^{-1}[B]$. Khi này, $f^{-1}[B]$ khác rỗng. Tiểu kết, chúng ta đã lập luận rằng $$B \neq \varnothing \implies f^{-1}[B] \neq \varnothing$$ với mọi $B$ đang được quan tâm. Điều này khẳng định được $\forall B \in \mathfrak{P}(Y), \left(f^{-1}[B] = \varnothing \implies B = \varnothing\right)$.
 
-Ngược lại, giả thiết \coloringDodgerblue{$\forall B \in \mathfrak{P}(Y), \left(\Imf\left(f^{-1}\middle|_{B \times X}\right) = \varnothing \implies B = \varnothing\right)$}. Nếu như $f$ không phải là một toàn ánh, tồn tại $l \in Y$ sao cho với mọi $k \in X$, $f(k) \neq l$. Từ đó, $\forall k \in X, (l; k) \notin f^{-1}$, suy ra $\Imf\left(f^{-1}\middle|_{B \times \{l\}}\right) = \varnothing$. Thêm vào đó, từ giả thiết, thay $B$ bởi $\{l\}$, có khẳng định \begin{equation*}
-   \left(\Imf\left(f^{-1}\middle|_{\{l\} \times X}\right) = \varnothing \implies \{l\} = \varnothing\right)
+Ngược lại, giả thiết \coloringDodgerblue{$\forall B \in \mathfrak{P}(Y), \left(f^{-1}[B] = \varnothing \implies B = \varnothing\right)$}. Nếu như $f$ không phải là một toàn ánh, tồn tại $l \in Y$ sao cho với mọi $k \in X$, $f(k) \neq l$. Từ đó, $\forall k \in X, (l; k) \notin f^{-1}$, suy ra $f^{-1}[\{l\}] = \varnothing$. Thêm vào đó, từ giả thiết, thay $B$ bởi $\{l\}$, có khẳng định \begin{equation*}
+   \left(f^{-1}[\{l\}] = \varnothing \implies \{l\} = \varnothing\right)
 \end{equation*} cho nên $\{l\} = \varnothing$. Nhưng, điều này hiển nhiên sai, sinh ra mâu thuẫn. Theo chứng minh bằng phản chứng, từ giả thiết, chúng ta phải có $f$ toàn ánh.
 
 Từ những suy luận vừa rồi, chúng ta dễ dàng có được điều phải chứng minh.
 
 \exercise Cho ánh xạ $f$ từ $A$ sang $B$. Gọi $C$ và $D$ lần lượt là tập con của $A$ và $B$. Chứng minh rằng \begin{equation*}
-   \Imf\left(f|_{C \cap \Imf\left(f^{-1}\middle|_{D \times A}\right)}\right) = \Imf(f|_C) \cap D.
+   f\big[C \cap f^{-1}[D]\big] = f[C] \cap D.
 \end{equation*}
 
 \solution
 
-Gọi $x$ là một phần tử tùy ý thuộc $\Imf\left(f|_{C \cap \Imf\left(f^{-1}\middle|_{D \times A}\right)}\right)$. Tồn tại $y \in C \cap \Imf\left(f^{-1}\middle|_{D \times A}\right)$ sao cho $f(y) = x$. Vì $y \in \Imf\left(f^{-1}\middle|_{D \times A}\right)$, tồn tại $z \in D$ sao cho $(z; y) \in f^{-1}$, tức là $f(y) = z$. Do đó, $x = z \in D$. Mặt khác, vì $y \in C$, chúng ta có $x = f(y) \in \Imf(f|_C)$. Vậy $x \in \Imf(f|_C) \cap D$.
+Gọi $x$ là một phần tử tùy ý thuộc $f\big[C \cap f^{-1}[D]\big]$. Tồn tại $y \in C \cap f^{-1}[D]$ sao cho $f(y) = x$. Vì $y \in f^{-1}[D]$, tồn tại $z \in D$ sao cho $(z; y) \in f^{-1}$, tức là $f(y) = z$. Do đó, $x = z \in D$. Mặt khác, vì $y \in C$, chúng ta có $x = f(y) \in f[C]$. Vậy $x \in f[C] \cap D$.
 
-Ngược lại, nếu $x \in \Imf(f|_C) \cap D$, tồn tại $y \in C$ sao cho $f(y) = x$. Vì $x \in D$, có $(x; y) \in f^{-1}$, dẫn đến $y \in \Imf\left(f^{-1}\middle|_{D \times A}\right)$. Suy ra, $y \in C \cap \Imf\left(f^{-1}\middle|_{D \times A}\right)$, và vì vậy $x \in \Imf\left(f|_{C \cap \Imf\left(f^{-1}\middle|_{D \times A}\right)}\right)$.
+Ngược lại, nếu $x \in f[C] \cap D$, tồn tại $y \in C$ sao cho $f(y) = x$. Vì $x \in D$, có $(x; y) \in f^{-1}$, dẫn đến $y \in f^{-1}[D]$. Suy ra, $y \in C \cap f^{-1}[D]$, và vì vậy $x \in f\big[C \cap f^{-1}[D]\big]$.
 
 Từ lập luận hai chiều, chúng ta có điều phải chứng minh.
 
@@ -1291,7 +1299,7 @@ Kết luận:
    \item Khi $A \cap B = \varnothing$, mọi $x$ thỏa mãn là các tập có dạng $B \cup C$ với $C \in \mathfrak{P}(E \setminus A)$.
 \end{itemize}
 
-\exercise Gọi $\sigma$ là một hoán vị của tập $A$ khác rỗng. Một tập con $B$ của $A$ được gọi là $\defMath{\sigma}$\defText{-bất biến} nếu và chỉ nếu $\Imf(\sigma|_B) = B$. Với $a \in A$, đặt \begin{equation*}
+\exercise Gọi $\sigma$ là một hoán vị của tập $A$ khác rỗng. Một tập con $B$ của $A$ được gọi là $\defMath{\sigma}$\defText{-bất biến} nếu và chỉ nếu $\sigma[B] = B$. Với $a \in A$, đặt \begin{equation*}
    O_a = \bigcap\left\{b \in \mathfrak{P}(A) \mid a \in b \land b \text{~là $\sigma$-bất biến}\right\}.
 \end{equation*}
 \begin{enumerate}
@@ -1304,30 +1312,30 @@ Kết luận:
 
 \solution 
 
-\resetSubexercise Từ định nghĩa, với mọi $B$ là $\sigma$-bất biến, $\Imf(\sigma|_B) = B$. Hơn nữa, có $\sigma$ là một hoán vị nên $\sigma^{-1}$ cũng là một hoán vị, do đó, 
+\resetSubexercise Từ định nghĩa, với mọi $B$ là $\sigma$-bất biến, $\sigma[B] = B$. Hơn nữa, có $\sigma$ là một hoán vị nên $\sigma^{-1}$ cũng là một hoán vị, do đó, 
 \begin{align*}
-   \Imf\left(\sigma^{-1}\middle|_B\right) &= \Imf\left(\sigma^{-1}\middle|_{\Imf(\sigma|_B)}\right) \\
-   &= \Imf\left(\sigma^{-1}\middle|_{\Imf\left((\sigma^{-1})^{-1}\middle|_B\right)}\right) \\
+   \sigma^{-1}[B] &= \sigma^{-1}\big[\sigma[B]\big] \\
+   &= \sigma^{-1}\big[(\sigma^{-1})^{-1}[B]\big] \\
    &= B \equationexplanation{sử dụng kết quả từ $\sigma^{-1}$ toàn ánh}.
 \end{align*} 
 
 Vì $\begin{cases}
-  \Imf(\sigma|_B) = B \\
-   \Imf\left(\sigma^{-1}\middle|_B\right) = B
+  \sigma[B] = B \\
+   \sigma^{-1}[B] = B
 \end{cases}$ với $B$ là $\sigma$-bất biến, nên 
 \begin{equation}
    \forall B, \left(B \text{~là $\sigma$-bất biến} \implies \forall p \in B, \begin{cases}
       \sigma(p) \in B \\
       \sigma^{-1}(p) \in B
    \end{cases}\right).
-   \label{eq:li_thuyet_tap_hop:tien_de:anh_xa:tinh_chat_bat_bien}
+   \label{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tinh_chat_bat_bien}
 \end{equation}
 
 Đặt $\beNom = \left\{b \in \mathfrak{P}(A) \mid a \in b \land b \text{~là $\sigma$-bất biến}\right\}$. Khi đó, $O_a = \bigcap \beNom$. 
 
 Xét $x$ bất kì sao cho $x \in O_a$. Có $O_a \subseteq A$ nên $x \in A$. Vì $\sigma$ là một song ánh từ $A$ đến chính nó nên có $v \in A$ để $v = \sigma(x)$ và tồn tại $w \in A$ thỏa mãn $w = \sigma^{-1}(x)$.
 
-Bởi $x \in O_a$, $x \in y$ với mọi $y \in \beNom$. Theo cách đặt, các $y$ đó đều $\sigma$-bất biến. Sử dụng kết quả \eqref{eq:li_thuyet_tap_hop:tien_de:anh_xa:tinh_chat_bat_bien} vừa có, dễ thấy $v \in y$ và $w \in y$ với mọi $y \in \beNom$.
+Bởi $x \in O_a$, $x \in y$ với mọi $y \in \beNom$. Theo cách đặt, các $y$ đó đều $\sigma$-bất biến. Sử dụng kết quả \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tinh_chat_bat_bien} vừa có, dễ thấy $v \in y$ và $w \in y$ với mọi $y \in \beNom$.
 
 Hiển nhiên rằng $A$ là $\sigma$-bất biến, và $a \in A$, nên $A \in \beNom$. Điều đó kéo theo $A \subseteq \bigcup \beNom$, dẫn đến $v$ và $w$ đồng thời là phần tử của $\bigcup \beNom$. Từ định nghĩa của $\bigcap$,
 $\begin{cases}
@@ -1342,9 +1350,9 @@ hay $\sigma(x)$ và $\sigma^{-1}(x)$ đồng thời thuộc $O_a$. Tóm lại,
    \end{cases}.
 \end{equation*}
 
-Từ $\forall x \in O_a, \sigma^{-1}(x) \in O_a$, chúng ta có $\forall x \in O_a, x \in \Imf\left(\sigma\middle|_{O_a}\right)$, do $x$ là ảnh của $\sigma^{-1}(x)$. Do đó, $O_a \subseteq \Imf\left(\sigma\middle|_{O_a}\right)$. Chúng ta cũng bổ sung rằng, với mọi $z \in \Imf\left(\sigma\middle|_{O_a}\right)$, tồn tại $i$ trong $O_a$ để $\sigma(i) = z$. Từ kết quả vừa có --- $\forall x \in O_a, \sigma(x) \in O_a$ ---, $\sigma(i) \in O_a$, nên $z \in O_a$. Vì thế, $\Imf\left(\sigma\middle|_{O_a}\right) \subseteq O_a$.
+Từ $\forall x \in O_a, \sigma^{-1}(x) \in O_a$, chúng ta có $\forall x \in O_a, x \in \sigma[O_a]$, do $x$ là ảnh của $\sigma^{-1}(x)$. Do đó, $O_a \subseteq \sigma[O_a]$. Chúng ta cũng bổ sung rằng, với mọi $z \in \sigma[O_a]$, tồn tại $i$ trong $O_a$ để $\sigma(i) = z$. Từ kết quả vừa có --- $\forall x \in O_a, \sigma(x) \in O_a$ ---, $\sigma(i) \in O_a$, nên $z \in O_a$. Vì thế, $\sigma[O_a] \subseteq O_a$.
 
-Vậy, $O_a = \Imf\left(\sigma\middle|_{O_a}\right)$. Hiển nhiên $O_a$ là tập con của $A$, nên $O_a$ là $\sigma$-bất biến. Điều phải chứng minh.
+Vậy, $O_a = \sigma[O_a]$. Hiển nhiên $O_a$ là tập con của $A$, nên $O_a$ là $\sigma$-bất biến. Điều phải chứng minh.
 
 \stepSubexercise Đặt $Q = \{O \in \mathfrak{P}(A) \mid O \text{~là một quỹ đạo}\}$. Có ngay được $Q \subseteq \mathfrak{P}(A)$. Xét một phần tử $R$ tùy ý thuộc $Q$. Để $R$ là một quỹ đạo thì phải tồn tại để $r \in A$ để $R = O_r$. Gọi \begin{equation*}
    \mathfrak{R} = \{b \in \mathfrak{P}(A) \mid r \in b \land r \text{~là $\sigma$-bất biến}\}.
@@ -1354,9 +1362,9 @@ Vậy, $O_a = \Imf\left(\sigma\middle|_{O_a}\right)$. Hiển nhiên $O_a$ là t�
 
 Xét thêm $S$ cũng thuộc $Q$. Nếu như $R \cap S \neq \varnothing$, gọi $d$ là một trong các phần tử chung của $R$ và $S$. Có ngay được $\forall C \in \mathfrak{R}, d \in C$, sử dụng thêm đặc điểm của $\mathfrak{R}$, $\forall C \in \mathfrak{R}, (d \in C \land C \text{~là $\sigma$-bất biến})$. Nếu đặt $\mathfrak{D} = \{b \in \mathfrak{P}(A) \mid d \in b \land b\text{~là $\sigma$-bất biến}\}$, suy ra được $\forall C \in \mathfrak{R}, C \in \mathfrak{D}$, kéo theo $\mathfrak{R} \subseteq \mathfrak{D}$.
 
-Giả sử $\mathfrak{R} \subsetneq \mathfrak{D}$, tồn tại $D \in \mathfrak{D}$ sao cho $D \notin \mathfrak{R}$. Nhận thấy rằng $D$ thuộc $\mathfrak{P}(A)$ và $D$ là $\sigma$-bất biến, cho nên để $D$ không nằm trong $\mathfrak{R}$ thì $r \notin D$. Gọi $E$ là một phần tử của $\mathfrak{R}$, khi đó có $E$ cũng $\sigma$-bất biến và $r \in E$. Sử dụng kết quả đã có (từ \refex{ex:li_thuyet_tap_hop:tien_de:quan_he:bt_qhaxn}), do $\sigma$ là song ánh nên
+Giả sử $\mathfrak{R} \subsetneq \mathfrak{D}$, tồn tại $D \in \mathfrak{D}$ sao cho $D \notin \mathfrak{R}$. Nhận thấy rằng $D$ thuộc $\mathfrak{P}(A)$ và $D$ là $\sigma$-bất biến, cho nên để $D$ không nằm trong $\mathfrak{R}$ thì $r \notin D$. Gọi $E$ là một phần tử của $\mathfrak{R}$, khi đó có $E$ cũng $\sigma$-bất biến và $r \in E$. Sử dụng kết quả đã có (từ \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:bt_qhaxn}), do $\sigma$ là song ánh nên
 \begin{equation*}
-   \Imf\left(\sigma \middle|_{E\setminus D}\right) = \Imf(\sigma|_E) \setminus \Imf(\sigma|_D) = E \setminus D.
+   \sigma[E\setminus D] = \sigma[E] \setminus \sigma[D] = E \setminus D.
 \end{equation*}
 Do đó, $E \setminus D$ là $\sigma$-bất biến. Thêm vào đó, $r \in E\setminus D$ bởi $\begin{cases}
    r \in E \\
@@ -1377,15 +1385,15 @@ Qua đó, điều phải chứng minh.
 
 \solution
 
-Để ý rằng, với mọi $a \in \mathfrak{P}(A)$, $\Imf(f|_a)$ xác định, là tập con của $B$ và duy nhất (theo hệ quả của tiên đề tách). Do đó, chúng ta có thể xác định ánh xạ: \begin{equation*}
+Để ý rằng, với mọi $a \in \mathfrak{P}(A)$, $f[a]$ xác định, là tập con của $B$ và duy nhất (theo hệ quả của tiên đề tách). Do đó, chúng ta có thể xác định ánh xạ: \begin{equation*}
    \begin{array}[t]{rcl}
       F: \mathfrak{P}(A) & \to & \mathfrak{P}(B) \\
-      a & \mapsto & \Imf(f|_a)
+      a & \mapsto & f[a]
    \end{array}.
 \end{equation*}
 Tương tự, chúng ta cũng có ánh xạ $\begin{array}[t]{rcl}
    G: \mathfrak{P}(B) & \to & \mathfrak{P}(A) \\
-   b & \mapsto & \Imf(g|_b)
+   b & \mapsto & g[b]
 \end{array}$. Ngoài ra, $A \setminus a$ xác định duy nhất với mọi tập hợp $a$, cho nên có thể gọi ánh xạ \begin{equation*}
    \begin{array}[t]{rcl}
       A_{\complement}: \mathfrak{P}(A) & \to & \mathfrak{P}(A) \\
@@ -1399,22 +1407,22 @@ và tương tự là $\begin{array}[t]{rcl}
 
 Gọi $S = A_{\complement} \circ G \circ B_{\complement} \circ F$. Thứ nhất, đây là một ánh xạ từ $\mathfrak{P}(A)$ sang $\mathfrak{P}(A)$. Thứ hai, với mọi $x$ và $y$, nếu chúng đều thuộc $\mathfrak{P}(A)$, dựa vào các tính chất của quan hệ và phép tính trên tập hợp mà chúng ta đã chứng minh, thấy được:
 \begin{align*}
-   x \subseteq y &\implies \Imf(f|_x) \subseteq \Imf(f|_y); \\
+   x \subseteq y &\implies f[x] \subseteq f[y]; \\
    x \subseteq y &\implies F(x) \subseteq F(y); \\
    x \subseteq y &\implies B \setminus F(x) \supseteq B \setminus F(y); \\
    x \subseteq y &\implies (B_{\complement} \circ F)(x) \supseteq (B_{\complement} \circ F)(y); \\
-   x \subseteq y &\implies \Imf\left(g\middle|_{(B_{\complement} \circ F)(x)}\right) \supseteq \Imf\left(g\middle|_{(B_{\complement} \circ F)(y)}\right); \\
+   x \subseteq y &\implies g[(B_{\complement} \circ F)(x)] \supseteq g[(B_{\complement} \circ F)(y)]; \\
    x \subseteq y &\implies (G \circ B_{\complement} \circ F)(x) \supseteq (
       G \circ B_{\complement} \circ F)(y);\\
    x \subseteq y &\implies A \setminus (G \circ B_{\complement} \circ F)(x) \subseteq A \setminus (G \circ B_{\complement} \circ F)(y); \\
    x \subseteq y &\implies (A_{\complement} \circ G \circ B_{\complement} \circ F)(x) \subseteq (A_{\complement} \circ G \circ B_{\complement} \circ F)(y); \\
    x \subseteq y &\implies S(x) \subseteq S(y).
 \end{align*}
-Dựa vào \refex{ex:li_thuyet_tap_hop:tien_de:anh_xa:bst}, tồn tại $C \in \mathfrak{P}(A)$ để $S(C) = C$. Đặt $D = \Imf(f|_C) = F(C)$. Gọi $m = f|_{C \times D}$. Vì $f$ là ánh xạ đơn ánh nên dễ dàng thấy được $m$ cũng là đơn ánh. Ngoài ra, $m$ toàn ánh theo cách đặt $D$, nên $m$ song ánh. Thêm vào đó, có biến đổi 
+Dựa vào \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:bst}, tồn tại $C \in \mathfrak{P}(A)$ để $S(C) = C$. Đặt $D = f[C] = F(C)$. Gọi $m = f|_{C \times D}$. Vì $f$ là ánh xạ đơn ánh nên dễ dàng thấy được $m$ cũng là đơn ánh. Ngoài ra, $m$ toàn ánh theo cách đặt $D$, nên $m$ song ánh. Thêm vào đó, có biến đổi 
 \begin{align*}
    A \setminus C &= A \setminus (A_{\complement} \circ G \circ B_{\complement} \circ F)(C) = A \setminus (A \setminus (G \circ B_{\complement} \circ F)(C)); \\
    &= (G \circ B_{\complement} \circ F)(C) = (G \circ B_{\complement})(F(C)); \\
-   &= (G \circ B_{\complement})(D) = G(B \setminus D) = \Imf\left(g|_{B \setminus D}\right).
+   &= (G \circ B_{\complement})(D) = G(B \setminus D) = g[B \setminus D].
 \end{align*}
 Gọi $n = g|_{(B \setminus D) \times (A \setminus C)}$. Tương tự như $m$, chúng ta cũng có $n$ là một song ánh, kéo theo có song ánh $n^{-1}$
 
@@ -1580,12 +1588,12 @@ Nếu \coloringWisteria{$f$ và $g$ cùng giảm}, với mọi $a$ và $b$ thu�
 \end{align*}
 Cuối cùng, $g \circ f$ tăng.
 
-Vì vậy, chứng minh được $g \circ f$ luôn đơn điệu. Thêm vào đó, xu hướng tăng hay giảm cụ thể của $g \circ f$ được thể hiện ở bảng \ref{tab:li_thuyet_tap_hop:tien_de:anh_xa:dd_ax_t}.
+Vì vậy, chứng minh được $g \circ f$ luôn đơn điệu. Thêm vào đó, xu hướng tăng hay giảm cụ thể của $g \circ f$ được thể hiện ở bảng \ref{tab:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dd_ax_t}.
 
 \begin{table}[H]
    \centering
    \caption{Xu hướng của $g \circ f$ khi $f$ và $g$ cùng đơn điệu.}
-   \label{tab:li_thuyet_tap_hop:tien_de:anh_xa:dd_ax_t}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dd_ax_t}
    \begin{tblr}{
       colspec = {Q[c,m,1cm] Q[c,m,1cm] Q[c,m,1cm]},
       rows = {28pt, m},
@@ -1601,12 +1609,12 @@ Vì vậy, chứng minh được $g \circ f$ luôn đơn điệu. Thêm vào đ�
    \end{tblr}
 \end{table}
 
-\stepSubexercise Gọi quan hệ thứ tự nghiêm ngặt tương ứng với $\preccurlyeq_A$, $\preccurlyeq_B$, $\preccurlyeq_C$ là $\prec_A$, $\prec_B$, $\prec_C$. Lời giải của phần này là giống hệt so với phần vừa rồi, ngoại trừ việc phải thay thế các khái niệm tăng, giảm, đơn điệu thành các khái niệm nghiêm ngặt tương ứng và thay thế các quan hệ thứ tự thành các quan hệ thứ tự nghiêm ngặt $\prec_A$, $\prec_B$, $\prec_C$, và do đó, tác giả sẽ không lặp lại lập luận ở phần này. Tác giả hi vọng rằng, dựa vào phát hiện vừa rồi, bạn đọc có thể chứng minh được $g \circ f$ đơn điệu nghiêm ngặt và suy luận được xu hướng của $g \circ f$ như ở bảng \ref{tab:li_thuyet_tap_hop:tien_de:anh_xa:ddnn_ax_t}.
+\stepSubexercise Gọi quan hệ thứ tự nghiêm ngặt tương ứng với $\preccurlyeq_A$, $\preccurlyeq_B$, $\preccurlyeq_C$ là $\prec_A$, $\prec_B$, $\prec_C$. Lời giải của phần này là giống hệt so với phần vừa rồi, ngoại trừ việc phải thay thế các khái niệm tăng, giảm, đơn điệu thành các khái niệm nghiêm ngặt tương ứng và thay thế các quan hệ thứ tự thành các quan hệ thứ tự nghiêm ngặt $\prec_A$, $\prec_B$, $\prec_C$, và do đó, tác giả sẽ không lặp lại lập luận ở phần này. Tác giả hi vọng rằng, dựa vào phát hiện vừa rồi, bạn đọc có thể chứng minh được $g \circ f$ đơn điệu nghiêm ngặt và suy luận được xu hướng của $g \circ f$ như ở bảng \ref{tab:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:ddnn_ax_t}.
 
 \begin{table}[H]
    \centering
    \caption{Xu hướng của $g \circ f$ khi $f$ và $g$ cùng đơn điệu nghiêm ngặt.}
-   \label{tab:li_thuyet_tap_hop:tien_de:anh_xa:ddnn_ax_t}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:ddnn_ax_t}
    \begin{tblr}{
       colspec = {Q[c,m,3cm] Q[c,m,3cm] Q[c,m,3cm]},
       rows = {28pt, m},
@@ -1674,7 +1682,7 @@ Thêm vào đó, giả sử $x \leq y$ và $y \leq z$. Các giá trị mà $(x; 
 \begin{table}[H]
    \centering
    \caption{Bảng xét trường hợp của $(x; y)$ và $(y; z)$.}
-   \label{tab:li_thuyet_tap_hop:tien_de:anh_xa:xtt_xyz}
+   \label{tab:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:xtt_xyz}
    \begin{tblr}{
       colspec = {Q[c,m,2cm] Q[c,m,2cm] Q[c,m,2cm] Q[c,m,2cm]},
       rows = {28pt, m},
@@ -1939,9 +1947,9 @@ Hiển nhiên rằng $=^*$ là một quan hệ tương đương trong $\Imf(h)$.
 \end{equation*} 
 Vì lí do đó, $h$ tương thích với $R_h$ và $=^*$. Gọi $m: A \to \frac{A}{R_h}$ và $n: \Imf(h) \to \frac{\Imf(h)}{=^*}$ là toàn ánh chính tắc. Dễ thấy rằng $h$ xác định một ánh xạ từ $A$ đến $\Imf(h)$. Khi đó, $n \circ h$ có nghĩa và có \begin{equation}
    \tilde{h} \circ m = n \circ h\footnotemark.
-   \label{eq:li_thuyet_tap_hop:tien_de:anh_xa:tch1.7}
+   \label{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tch1.7}
 \end{equation}
-\footnotetext{Nhắc lại, $\tilde{h}: \frac{A}{R_h} \to \frac{\Imf(h)}{=^*}$ là $h$ chuyển sang tập thương.}Xét hai giá trị $a$ và $b$ cùng thuộc $\Imf(h)$ sao cho $n(a) = n(b)$. Từ định nghĩa của toàn ánh chính tắc, $a$ và $b$ thuộc cùng một lớp tương đương mô-đun $=^*$, dẫn đến $a =^* b$. Cách đặt $=^*$ cũng kéo theo $a = b$, dẫn đến sự khẳng định rằng $n$ đơn ánh. Vì vậy, $n$ là song ánh. Từ \eqref{eq:li_thuyet_tap_hop:tien_de:anh_xa:tch1.7}, có được: 
+\footnotetext{Nhắc lại, $\tilde{h}: \frac{A}{R_h} \to \frac{\Imf(h)}{=^*}$ là $h$ chuyển sang tập thương.}Xét hai giá trị $a$ và $b$ cùng thuộc $\Imf(h)$ sao cho $n(a) = n(b)$. Từ định nghĩa của toàn ánh chính tắc, $a$ và $b$ thuộc cùng một lớp tương đương mô-đun $=^*$, dẫn đến $a =^* b$. Cách đặt $=^*$ cũng kéo theo $a = b$, dẫn đến sự khẳng định rằng $n$ đơn ánh. Vì vậy, $n$ là song ánh. Từ \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tch1.7}, có được: 
 \begin{equation*}
    n^{-1} \circ \tilde{h} \circ m = n^{-1} \circ n \circ h = h.
 \end{equation*}
@@ -1959,7 +1967,7 @@ Vậy $\forall p \in \frac{A}{R_h}, H(p) = \hat{h}(p)$. Do đó, $H = \hat{h}$. 
 Hãy xem xét $\tilde{h}$ có tính chất đặc biệt nào không. Trước hết, từ những gì chúng ta đã nghiên cứu về tính tương thích, với mọi $X \in \frac A{R_h}$ và $Y \in \frac{\Imf(h)}{=^*}$, $Y = \tilde{h}(X)$ khi và chỉ khi tồn tại $x \in X$ và $y \in Y$ sao cho $X = m(x)$ và $Y = (n \circ h)(y)$. Với mọi $X_1$ và $X_2$, nếu chúng thoả mãn $\tilde{h}(X_1) = \tilde{h}(X_2)$, tồn tại $x_1$ và $x_2$ cùng thuộc $A$ để  $X_1 = m(x_1)$ và $X_2 = m(x_2)$. Khi đó, \begin{equation*}
    (h \circ m)(x_1) = (h \circ m)(x_2).
 \end{equation*}
-Do \eqref{eq:li_thuyet_tap_hop:tien_de:anh_xa:tch1.7}, $(n \circ h)(x_1) = (n \circ h)(x_2)$. Vì $n$ song ánh nên $h(x_1) = h(x_2)$. Theo định nghĩa của quan hệ $R_h$, điều này có nghĩa là $x_1\;R_h\;x_2$, kéo theo hai lớp tương đương của chúng trùng nhau:
+Do \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tch1.7}, $(n \circ h)(x_1) = (n \circ h)(x_2)$. Vì $n$ song ánh nên $h(x_1) = h(x_2)$. Theo định nghĩa của quan hệ $R_h$, điều này có nghĩa là $x_1\;R_h\;x_2$, kéo theo hai lớp tương đương của chúng trùng nhau:
 \begin{center}
    $m(x_1) = m(x_2)$ hay $X_1 = X_2$.
 \end{center}

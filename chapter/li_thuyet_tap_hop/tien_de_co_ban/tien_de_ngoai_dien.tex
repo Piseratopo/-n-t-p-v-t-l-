@@ -93,7 +93,7 @@ Nếu $x$ không phải là tập con của $y$ thì sao? Chúng ta có biến �
     x \not \subseteq y & \iff \exists z, \overline{\left( z \in x \implies z \in y \right)}; \\
     x \not \subseteq y & \iff \exists z, \left( z \in x \land z \notin y \right).
 \end{align*}
-Tương tự với định nghĩa $\supseteq$, chúng ta cũng có $\forall x, \forall y, (x \not \supseteq y \iff y \not \subseteq x)$. Hình \ref{fig:li_thuyet_tap_hop:tien_de:khong_la_tap_con} minh họa cho $x \not \subseteq y$.
+Tương tự với định nghĩa $\supseteq$, chúng ta cũng có $\forall x, \forall y, (x \not \supseteq y \iff y \not \subseteq x)$. Hình \ref{fig:li_thuyet_tap_hop:tien_de_co_ban:tien_de_ngoai_dien:khong_la_tap_con} minh họa cho $x \not \subseteq y$.
 
 \begin{figure}[H]
    \begin{center}
@@ -127,7 +127,7 @@ Tương tự với định nghĩa $\supseteq$, chúng ta cũng có $\forall x, \
       \end{tikzpicture}
    \end{center}
    \caption{Minh họa $x \not \subseteq y$ (tồn tại $z_3 \in x$ nhưng $z_3 \notin y$).}
-   \label{fig:li_thuyet_tap_hop:tien_de:khong_la_tap_con}
+   \label{fig:li_thuyet_tap_hop:tien_de_co_ban:tien_de_ngoai_dien:khong_la_tap_con}
 \end{figure}
 
 Trước khi đi đến với những tiên đề tiếp theo, chúng ta sẽ cùng tìm hiểu về các tính chất mới mà phép đồng nhất có được từ tiên đề ngoại diên. Thứ nhất, để ý rằng, do $A \iff A$ đúng với mọi $A$ từ giải tích vị từ cho nên, với
@@ -168,6 +168,57 @@ Và qua đó,
     \defMath{\forall w, \forall x, \forall y, \left( x = w \land w = y \implies x = y \right)}.
 \end{equation*}
 Đây là tính chất còn lại, \defText{tính bắc cầu}.
+
+Trước khi đi đến các bài tập và những tiên đề tiếp theo, chúng ta sẽ trình bày về một cách viết tắt các mệnh đề rất thông dụng trong giải tích vị từ khi làm việc với tập hợp. Bạn đọc có thể để ý, trong định nghĩa của tập con, chúng ta đã gặp mệnh đề có dạng
+$$
+   \forall z, \left(z \in x \implies V(z)\right).
+$$
+Dưới dạng ngôn ngữ, chúng ta sẽ nói:
+\begin{center}
+   ``Với mọi $z$, nếu $z$ thuộc $x$ thì $V(z)$.'',
+\end{center}
+nhưng một cách phát biểu tự nhiên hơn sẽ là:
+\begin{center}
+   ``Với mọi $z$ thuộc $x$, $V(z)$.''.
+\end{center}
+Từ cách nói đó, chúng ta có cách viết rút gọn với mọi tập hợp $x$ và vị từ $V$ như sau:
+\begin{equation*}
+   \defMath{\forall z \in x, V(z)} \iff \forall z, \left(z \in x \implies V(z)\right).
+\end{equation*}
+Với lượng từ tồn tại, chúng ta cũng có cách viết tắt:
+\begin{equation*}
+   \defMath{\exists z \in x, V(z)} \iff \exists z, \left(z \in x \land V(z)\right).
+\end{equation*}
+Tuy rằng định nghĩa này nhìn không giống so với định nghĩa đối với lượng từ phổ quát, cách hiểu này là hợp lí với cách dùng ngôn ngữ thông thường. Khi nói ``tồn tại'' thuộc đâu đó, chúng ta luôn mặc định rằng có một đối tượng nằm trong vị trí đó với tính chất đã có, ít khi hiểu theo hướng có một đối tượng \emph{nếu} nằm trong đó thì có tính chất đó. Nhờ hai cách viết tắt này, định nghĩa tập con và phủ định của nó có thể được viết gọn lại là $x \subseteq y \iff \forall z \in x, z \in y$ và $x \not\subseteq y \iff \exists z \in x, z \notin y$.
+
+Xét phủ định của $\forall z \in x, V(z)$, chúng ta có
+\begin{align*}
+   \overline{\forall z \in x, V(z)} &\iff \overline{\forall z, (z \in x \implies V(z))} \equationexplanation{định nghĩa}; \\
+   \overline{\forall z \in x, V(z)} &\iff \exists z, \overline{z \in x \implies V(z)} \equationexplanation{phủ định lượng từ phổ quát}; \\
+   \overline{\forall z \in x, V(z)} &\iff \exists z, (z \in x \land \neg V(z)) \equationexplanation{tính chất phủ định của phép kéo theo}; \\
+   \overline{\forall z \in x, V(z)} &\iff \exists z \in x, \neg V(z) \equationexplanation{định nghĩa}.
+\end{align*}
+Tương tự, chúng ta cũng có
+$$
+   \defMath{\nexists z \in x, V(z)} \iff \overline{\exists z \in x, V(z)} \iff \forall z \in x, \neg V(z).
+$$
+Bạn đọc có thể thấy được tính chất này giống hệt tính chất phủ định thông thường trên các lượng từ.
+
+Còn một lượng từ nữa mà chúng ta cần nhắc lại. Định nghĩa:
+\begin{equation*}
+   \defMath{\exists ! a \in x, V(a)} \iff \exists ! a, (a \in x \land V(a)).
+\end{equation*}
+Chúng ta có biến đổi
+\begin{align*}
+   \exists ! a \in x, V(a) &\iff \exists ! a, (a \in x \land V(a)); \\
+   \exists ! a \in x, V(a) &\iff \exists a, \left(a \in x \land V(a) \land \forall b, (b \in x \land V(b) \implies b = a)\right) \\
+   & \qquad \coloringCrimson{\text{(định nghĩa tồn tại duy nhất)}}; \\
+   \exists ! a \in x, V(a) &\iff \exists a, \left(a \in x \land V(a) \land \forall b, (b \in x \implies (V(b) \implies b = a)) \right) \\
+   & \qquad \coloringCrimson{(P \land Q \implies R) \iff (P \implies (Q \implies R))}; \\
+   \exists ! a \in x, V(a) &\iff \exists a \in x, \left(V(a) \land \forall b, (b \in x \implies (V(b) \implies b = a)) \right); \\
+   \exists ! a \in x, V(a) &\iff \exists a \in x, \left(V(a) \land \forall b \in x, (V(b) \implies b = a) \right).
+\end{align*}
+Cấu trúc này tương đồng với cấu trúc trong định nghĩa của $\exists ! a, V(a)$. Đây là kết quả mà sau này sẽ được sử dụng thường xuyên.
 
 \exercise Cho $A$, $B$ và $C$ là các tập hợp. Chứng minh rằng
 \begin{enumerate}
