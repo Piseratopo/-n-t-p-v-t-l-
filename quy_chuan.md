@@ -12,7 +12,7 @@ Tài liệu "PFÉIV" cần được viết theo quy chuẩn chính tả như sau
 - Chú thích tên bảng và tên hình cần phải có dấu chấm cuối câu.
 - Kích thước của một "Tab" bằng $3$ dấu cách.
 - Sử dụng quy tắc chính tả mới --- `i` sau một phụ âm ---. Ví dụ, `vật lí` chứ không phải `vật lý`, nhưng `quy tắc` chứ không phải `qui tắc` (vì `u` là nguyên âm).
-- Viết tên theo cách phiên âm, ngoại trừ duy nhất ở chú thích chân trang dành cho tên người xuất hiện lần đầu. Ví dụ: `lô-gích` chứ không phải `logic`, `véc-tơ` chứ không phải `vectơ` hay `vector`, `Anh-xtanh` chứ không phải `Einstein`. 
+- Viết tên người nước ngoài theo cách phiên âm tiếng Việt trong phần văn bản chính (ví dụ: `Ku-ra-tốp-xki`, `Lai-bơ-nít`, `Đờ Moóc-gan`), nhưng trong chú thích chân trang đầu tiên xuất hiện của tên đó, phải ghi nguyên bản tên nước ngoài (ví dụ: `Kuratowski`, `Leibniz`, `De Morgan`).
 
 ## Toán học
 

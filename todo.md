@@ -21,36 +21,10 @@
    - Bổ sung ví dụ liên hệ Vật lí (cân bằng nhiệt / Định luật 0 Nhiệt động lực học $\to$ nhiệt độ như lớp tương đương; đoạn thẳng định hướng $\to$ vectơ tự do; không gian cấu hình / không gian pha qua tích Đề-các).
 
 #### 2. Hoàn thiện các phần viết dở (bài tập & lời giải chưa trọn vẹn)
-- [ ] **`tien_de_cap.tex` (dòng 28--45)**: Bổ sung chứng minh chiều đảo $x = u \land y = v \implies (x; y) = (u; v)$ cho cặp có thứ tự Kuratowski, và giải thích tường minh bước $\{x\} = \{u; v\} \implies x = u = v$ ở dòng 37.
-- [ ] **`tien_de_cap.tex` (dòng 53--106)**: Viết bổ sung lời giải cho **ý 4** của bài tập ($\forall x, \forall y, (\{x; y\} = \{x\} \iff x = y)$).
 - [ ] **`day.tex` (dòng 120--142)**: Viết tiếp lời giải **Bài tập 2** đang ngắt ngang ở dòng 141 (dùng quy nạp chứng minh tọa độ thứ nhất của $c(n) \in Z$ bằng $n$, chiếu sang tọa độ thứ hai để thu được $a(n) \in A(n)$ thỏa hệ thức truy hồi, và chứng minh tính duy nhất).
 - [ ] **`day.tex` (dòng 145--163)**: Hoàn thiện đề bài ý 2 đang dừng ở chữ *"Chứng minh rằng"* (dòng 160) và viết lời giải đầy đủ cho **Bài tập 3** (tính đơn điệu của dãy $(D(n))$, $(T(n))$ và quan hệ $D(n) \subseteq T(n)$).
 
 #### 3. Chỉnh sửa lỗi toán học, lỗ hổng lập luận và nhầm kí hiệu theo từng tệp
-- [ ] **Liên kết phép `=`, Tiên đề ngoại diên và Luật Leibniz (`tien_de_ngoai_dien.tex` dòng 5--10, 133--170; `quan_he.tex` dòng 1432--1437; `bo_sung.tex` dòng 22)**:
-   - Làm rõ mối liên hệ với luật Leibniz bậc hai đã nêu ở `quy_tac_suy_luan.tex` dòng 726 (từ luật Leibniz đã suy ra ngay phản xạ, đối xứng, bắc cầu của `=` và chiều $\implies$ của ngoại diên; nội dung thực chất của Tiên đề ngoại diên là chiều $\impliedby$).
-   - Đính chính chú thích chân trang ở `quan_he.tex` dòng 1432--1437: mệnh đề $\forall x, \forall y, \forall a, (x = y \land a \in x \implies a \in y)$ (thay thế ở vế phải $\in$) thực ra suy ra ngay từ Tiên đề ngoại diên bằng cách cụ thể hóa $z$ bởi $a$; mệnh đề thực sự cần luật Leibniz (hoặc tiên đề ngoại diên vế trái nếu coi `=` là kí hiệu viết tắt) là thay thế ở **vế trái** $\in$: $\forall x, \forall y, \forall a, (x = y \land x \in a \implies y \in a)$.
-- [ ] **`tien_de.tex`**:
-   - Dòng 7: Bỏ kí tự thừa `` `' `` sau `\end{itemize}`.
-   - Dòng 10: Sửa *"theo đúng điều kiện xác định của tập con"* thành *"theo đúng điều kiện xác định của tập hợp $B$"* (lúc này chưa định nghĩa tập con).
-- [ ] **`tien_de_cap.tex`**:
-   - Dòng 41 & dòng 65: Sửa *"theo tiên đề hợp"* / *"và tiên đề hợp"* thành **tiên đề cặp** (lúc này chưa học tiên đề hợp và thực tế đang dùng tiên đề cặp).
-- [ ] **`tien_de_tach.tex`**:
-   - Dòng 3--6: Bổ sung điều kiện cốt tử của lược đồ Tiên đề tách: **biến $y$ không được xuất hiện tự do trong vị từ $\cauF(z)$** (tránh nghịch lí khi đặt $\cauF(z)$ là $z \notin y$).
-   - Dòng 128--129: Bổ sung bước trung gian $y \in \Omega$ (từ giả thiết phản chứng $\forall x, x \in \Omega$) trước khi kết hợp với $y \notin y$ để suy ra $y \in y$.
-   - Dòng 143: Sửa *"vị từ theo hạng thức $x$"* thành *"vị từ theo hạng thức $z$"*.
-   - **Dòng 277 & 510--519 (Lỗi mệnh đề sai khi rỗng)**: Bổ sung điều kiện **$A \neq \varnothing \land B \neq \varnothing$** cho đẳng thức $\left(\bigcap A\right) \cap \left(\bigcap B\right) = \bigcap (A \cup B)$ (phản ví dụ khi thiếu điều kiện: $A = \varnothing, B = \{\{\varnothing\}\}$ cho vế trái bằng $\varnothing$, vế phải bằng $\{\varnothing\}$), và sửa lời giải dòng 513 (không bỏ điều kiện $x \in \bigcup A$ nếu chưa có $A, B \neq \varnothing$).
-   - **Dòng 554 & 682--715 (Lỗi mệnh đề sai khi $A = \varnothing$)**: Bổ sung điều kiện **$A \neq \varnothing$** cho mệnh đề $\forall a, \left(a \in \mathfrak{P}\left(\bigcap A\right) \iff \forall y \in A, a \in \mathfrak{P}(y)\right)$ (khi $A = \varnothing, a = \{\varnothing\}$ thì vế trái sai còn vế phải đúng rỗng); sửa lời giải dòng 683 và lỗi gõ ở dòng 695 ($\neg x \in a \land \dots \to \neg x \in a \lor \dots$).
-   - Các lỗi gõ khác: dòng 1008 ($A \cap C \supseteq B \cap C \to A \cap C \subseteq B \cap C$); dòng 1080 (*"tiên đề hợp"* $\to$ *"tiên đề cặp"*); dòng 1255 ($x \in (P \setminus Q) \lor (Q \setminus P) \to x \in (P \setminus Q) \cup (Q \setminus P)$); dòng 1360 (tránh dùng $A^2$ trước khi định nghĩa tích Đề-các ở `quan_he.tex`); dòng 1370 ($r \in a \to r \in q$); dòng 1443 ($y \in \mathfrak{U} \to y \in \mathfrak{P}(U)$).
-- [ ] **`quan_he.tex`**:
-   - Dòng 477--534: Bổ sung lưu ý rằng vì quan hệ $R$ được định nghĩa là tập con $R \subseteq x \times y$ (không lưu kèm bộ ba $(x; y; R)$), nên các khái niệm tập nguồn, tập đích, toàn diện trái/phải, quan hệ phủ định $\overline{R}$, tính phản xạ trên $x$, và tính toàn ánh của ánh xạ $f: x \to y$ luôn được hiểu tương đối theo cặp tập nguồn $x$ -- tập đích $y$ đã chỉ định.
-   - Dòng 541--548: Viết tường minh định nghĩa $R^{-1} \subseteq y \times x$ và $R|_{u \times v} \subseteq u \times v$ bằng Tiên đề tách để đảm bảo tồn tại và duy nhất ngay từ định nghĩa.
-   - **Dòng 735--750 (Lỗi chứng minh sai)**: Dòng 738 & 744 dùng nhầm `\iff` thay vì `\implies`, dẫn tới kết luận sai dấu `=` ở dòng 748--749 $\to$ sửa lại thành `\implies` và `\subseteq`.
-   - Dòng 752: Sửa $R|_{(A \cup B) \times x}$ thành $R|_{(A \cup B) \times y}$.
-   - **Dòng 870--892 (Lỗi sai kiểu tập hợp)**: Đang viết $\Dom(R) \cap ((A \cap B) \times y)$ (giao tập con của $x$ với tập con của $x \times y$) $\to$ sửa theo đúng bổ đề dòng 843 thành $\Dom(R) \cap (A \cap B)$, $\Dom(R) \cap A$, $\Dom(R) \cap B$.
-   - Dòng 1379--1383: Trong chứng minh bao đóng bắc cầu $D_b = \bigcap \mathcal{B}$, bổ sung kiểm tra $\mathcal{B} \neq \varnothing$ (do $x \times x \in \mathcal{B}$).
-   - Dòng 1399: Sửa $c \cap d = \varnothing \implies c = d$ thành $c \cap d \neq \varnothing \implies c = d$. Dòng 1444: sửa `E/\duongNom` thành `\mathscr{E}/\duongNom`; dòng 1447: sửa `d \in s` thành `f \in s`.
-   - **Dòng 1520 (Lỗi định nghĩa $\succcurlyeq$)**: Sửa $y \succcurlyeq z \iff z \succcurlyeq y$ thành $y \succcurlyeq z \iff z \preccurlyeq y$, và bổ sung định nghĩa $y \succ z \iff z \prec y$.
 - [ ] **`anh_xa.tex`**:
    - Dòng 146: Sửa `x = A` thành `x \in A`.
    - **Dòng 213 (Lỗi sai kiểu tập hợp trong đề bài)**: Sửa $x \in \mathfrak{P}(A) \times (A \times B)$ thành $x \in \mathfrak{P}(A) \times \mathfrak{P}(A \times B)$ (vì $z \in B^y \subseteq \mathfrak{P}(A \times B)$). Trong lời giải bài này: dòng 242 sửa thành $a_g, a_h \in \mathfrak{P}(A)$ và $b_g \in B^{a_g}, b_h \in B^{a_h}$; dòng 288 bỏ lối viết vòng lặp giả sử $k \in P_{li}$ trước khi chứng minh $k$ cực đại; dòng 310--312 sửa nhầm tên ánh xạ $w$ thành $v$.

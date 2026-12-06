@@ -1,6 +1,6 @@
 \section{Tiên đề tách}
 
-Giả sử $x$ là một tập hợp và $\cauF$ có nghĩa với toàn bộ các phần tử của $x$. Khi đó, tiên đề tách khẳng định rằng tồn tại một tập hợp $y$ bao gồm tất cả các phần tử $z \in x$ thỏa mãn $\cauF(z)$ và chỉ những phần tử đó. Nói cách khác,
+Giả sử $x$ là một tập hợp và $\cauF$ là một vị từ có nghĩa với toàn bộ các phần tử của $x$, và biến $y$ không được xuất hiện tự do trong $\cauF(z)$ (tránh nghịch lí khi đặt $\cauF(z)$ là $z \notin y$). Khi đó, tiên đề tách khẳng định rằng tồn tại một tập hợp $y$ bao gồm tất cả các phần tử $z \in x$ thỏa mãn $\cauF(z)$ và chỉ những phần tử đó. Nói cách khác,
 $$
    \defMath{\forall x, \exists y, \forall z, \left( z \in y \iff z \in x \land \text{\textbf{\cauF}}(z) \right)}.
 $$
@@ -74,7 +74,7 @@ và hệ quả sẽ được kí hiệu là
    \label{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:he_qua_tap_con}
 \end{equation}
 
-Liệu bạn đọc còn nhớ về nghịch lí Rất-xen, liên quan đến một tập bao gồm tất cả các tập hợp không chứa chính nó. Có một cách đơn giản để đi vòng qua vấn đề này. Đó chính là không cho nó tồn tại. Để làm như vậy, chúng ta sẽ chứng minh không tồn tại tập hợp $\Omega$ sao cho $\forall x, x \in \Omega$. Thực vậy, giả sử tồn tại tập hợp $\Omega$ như vậy. Khi đó, theo tiên đề tách, tồn tại tập hợp $y = \{x \in \Omega \mid x \notin x \}$. Đặt câu hỏi, $y$ có thuộc $y$ không?
+Liệu bạn đọc còn nhớ về nghịch lí Rất-xen, liên quan đến một tập bao gồm tất cả các tập hợp không chứa chính nó. Có một cách đơn giản để đi vòng qua vấn đề này. Đó chính là không cho nó tồn tại. Để làm như vậy, chúng ta sẽ chứng minh không tồn tại tập hợp $\Omega$ sao cho $\forall x, x \in \Omega$. Thực vậy, giả sử tồn tại tập hợp $\Omega$ như vậy. Khi đó, theo tiên đề tách, tồn tại tập hợp $y = \{x \in \Omega \mid x \notin x \}$. Vì $\forall x, x \in \Omega$, nên $y \in \Omega$. Đặt câu hỏi, $y$ có thuộc $y$ không?
 \begin{itemize}
    \item Nếu $y \in y$, thì theo định nghĩa của $y$, chúng ta có $y \notin y$, do $y$ chỉ chứa các tập không chứa chính nó, một mâu thuẫn.
    \item Nếu $y \notin y$, thì tương tự, theo định nghĩa của $y$, chúng ta có $y \in y$, một mâu thuẫn.
@@ -91,12 +91,19 @@ Giờ là lúc để làm một số ví dụ. Giả sử $x$ và $y$ là hai t�
 \end{equation*}
 $x \setminus y$ còn được gọi là \defText{phần bù tương đối} của $y$ trong $x$. Thường xuyên, chúng ta sẽ chỉ quan tâm các tính chất giới hạn trong một tập cụ thể, hiểu theo nghĩa, chúng ta sẽ chỉ quan tâm đến tập con của một tập hợp $x$ nào đó. Với giả thiết rằng $y \subseteq x$, chúng ta định nghĩa và kí hiệu \defText{phần bù} của $y$ là $$\defMath{\complement_x(y) = \complement(y) = y^c = \overline{y} = x \setminus y}.$$
 
-Định nghĩa giao có thể được mở rộng lên nhóm nhiều tập hợp. Tiên đề hợp cho phép xây dựng tập $\bigcup x$, và ``$\forall a \in (x), z \in a$'' là một vị từ theo hạng thức $x$. Sử dụng tiên đề tách, chúng ta có tập
+Định nghĩa giao có thể được mở rộng lên nhóm nhiều tập hợp. Tiên đề hợp cho phép xây dựng tập $\bigcup x$, và ``$\forall a \in (x), z \in a$'' là một vị từ theo hạng thức $z$. Sử dụng tiên đề tách, chúng ta có tập
 {
    \boldmath 
    $$\bigcap x = \bigcap_{a\in x} a = \left\{z \in \bigcup x \;\middle|\; \forall a \in x, z \in a \right\}$$
 }%
 và gọi nó là giao của các phần tử trong $x$. Bạn đọc cần phải chú ý một điều, để không xảy ra mâu thuẫn, định nghĩa mới phải tương thích với định nghĩa cũ. May mắn thay, $\bigcap \{x; y\} = x \cap y$.
+
+Khi $x$ khác rỗng, phần tử của $\bigcap x$ còn được mô tả chỉ bằng điều kiện thứ hai trong định nghĩa trên:
+\begin{equation}
+   \forall z, \left(z \in \bigcap x \iff \forall a \in x, z \in a\right).
+   \label{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat}
+\end{equation}
+Chiều thuận là nội dung của định nghĩa. Ngược lại, nếu $\forall a \in x, z \in a$, vì $x \neq \varnothing$ nên tồn tại $a_0 \in x$; khi đó $z \in a_0$ nên $z \in \bigcup x$, và theo định nghĩa $z \in \bigcap x$.
 
 Một phép toán nữa, khá ít dùng, được gọi là \defText{hiệu đối xứng}. Với hai tập hợp $x$ và $y$, hiệu đối xứng của chúng được định nghĩa là
 \begin{equation*}
@@ -196,15 +203,7 @@ Thông thường, để dễ hình dung các phép toán trên tập hợp, tác
 
 \solution 
 
-Gọi $z$ là một phần tử trong $\bigcap \{x; y\}$. Khi đó, theo định nghĩa $$\forall a \in \{x; y\}, z \in a.$$
-Có $x \in \{x; y\}$ nên $z \in x$, $y \in \{x; y\}$ nên $z \in y$. Do đó, $z \in x \land z \in y$, dẫn đến $z \in x \cap y$. Vậy, $\bigcap \{x; y\} \subseteq x \cap y$.
-
-Ngược lại, giả sử $w \in x \cap y$. Khi này, $w \in x$ và $w \in y$. Nhắc lại rằng $\forall b, b \in \{x; y\} \iff \left[\begin{aligned}
-   b &= x \\
-   b &= y
-\end{aligned}\right.$. Trong cả hai trường hợp đó, $w \in b$. Do vậy, $\forall b \in \{x; y\}, w \in b$. Theo định nghĩa $w \in \bigcap \{x; y\}$. Vậy, $x \cap y \subseteq \bigcap \{x; y\}$.
-
-Kết hợp hai kết quả, chúng ta có $\bigcap \{x; y\} = x \cap y$, theo cách nói khác, điều phải chứng minh.
+Gọi $z$ bất kì. Vì $\{x; y\} \neq \varnothing$, theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} chúng ta có $z \in \bigcap \{x; y\} \iff \forall a \in \{x; y\}, z \in a$. Mệnh đề $\forall a \in \{x; y\}, z \in a$ tương đương với $z \in x \land z \in y$: chiều thuận vì $x, y \in \{x; y\}$; chiều ngược vì mỗi $a \in \{x; y\}$ đều bằng $x$ hoặc bằng $y$. Mà $z \in x \land z \in y \iff z \in x \cap y$ theo định nghĩa giao hai tập hợp. Vậy $z \in \bigcap \{x; y\} \iff z \in x \cap y$ với mọi $z$, nên $\bigcap \{x; y\} = x \cap y$. Điều phải chứng minh.
 
 \exercise Cho $A$, $B$, $C$ là các tập hợp. Chứng minh rằng
 \begin{multicols}{2}
@@ -225,34 +224,17 @@ Kết hợp hai kết quả, chúng ta có $\bigcap \{x; y\} = x \cap y$, theo c
                A \cap C = B \cap C
             \end{cases}$; 
       \item $(A \cap B) \cap C = A \cap (B \cap C) = \bigcap \{A; B; C\}$;
-      \item $\left(\bigcap A\right) \cap \left(\bigcap B\right) = \bigcap (A \cup B)$.
+      \item $\begin{cases}
+      A \neq \varnothing \\
+      B \neq \varnothing
+   \end{cases} \implies \left(\bigcap A\right) \cap \left(\bigcap B\right) = \bigcap (A \cup B)$.
    \end{enumerate} 
 \end{multicols}
 
 \solution
 
 \setcounter{subexercise}{1}
-\arabic{subexercise}. Từ định nghĩa,
-\begin{align*}
-   \bigcap \{A\} &= \left\{z \in \bigcup \{A\} \;\middle|\; \forall a \in \{A\}, z\in a\right\} \\
-      &= \left\{z \in A \mid \forall a \in \{A\}, z \in a\right\}.
-\end{align*}
-Để ý rằng, nếu giả sử $z \in A$, để $a \in \{A\}$ thì $a$ phải bằng $A$, và dẫn đến sự hiển nhiên $z \in a$. Do vậy,
-\begin{equation*}
-   \forall z, \left(z \in A \implies \forall a \in \{A\}, z \in a\right).
-\end{equation*}
-Ngoài ra, giả sử $\forall a \in \{A\}, z \in a$. Nhắc lại, $A \in \{A\}$, do đó $z \in A$. Điều này có nghĩa
-\begin{equation*}
-   \forall z, \left(\forall a \in \{A\}, (z \in a) \implies z \in A\right).
-\end{equation*}
-Dẫn đến $\forall z, \left(\forall a \in \{A\}, (z \in a) \iff z \in A\right)$ và qua đó $\bigcap \{A\} = \{z \in A \mid z \in A\}$. 
-
-Sử dụng ``$(z) \in A$'' là một vị từ theo hạng thức $z$, từ tiên đề tách, tồn tại tập $y$ để $\forall z, (z \in y \iff z \in y \land z \in A)$. Vậy $y$ có thể là tập nào? Tập $A$ là một ví dụ, do $\forall z, (z \in A \iff z \in A \land z \in A)$. Nhưng vì tính duy nhất của tập xác định từ tiên đề tách, dẫn đến
-\begin{equation*}
-   \{z \in A \mid z \in A\} = A.
-\end{equation*}
-
-Theo tính chất bắc cầu, chúng ta có $\bigcap \{A\} = A$, điều phải chứng minh.
+\arabic{subexercise}. Vì $\{A\} \neq \varnothing$, theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} chúng ta có $z \in \bigcap \{A\} \iff \forall a \in \{A\}, z \in a$ với mọi $z$. Mà $\forall a \in \{A\}, z \in a \iff z \in A$ vì $a \in \{A\}$ chỉ xảy ra khi $a = A$. Vậy $\bigcap \{A\} = A$. Điều phải chứng minh.
 
 \stepcounter{subexercise}
 \arabic{subexercise}. 
@@ -299,62 +281,7 @@ Nhận thấy rằng với mọi $w$, để $w$ thuộc $\bigcap (A; B)$ thì $w
 Như một kết quả của tiên đề cặp và tiên đề ngoại diên, chỉ tồn tại duy nhất một tập $z$ sao cho $\forall w, (w \in z \iff w = A)$. Do vậy, $\bigcap (A; B) = \{A\}$ và chúng ta có điều phải chứng minh.
 
 \stepcounter{subexercise}
-\arabic{subexercise}. Giả sử $A \subseteq B$ và $A \neq \varnothing$. Xét $z$ là một phần tử thuộc $\bigcap B$. Khi đó, $z \in b$ với mọi $b \in B$. Do $A \subseteq B$, mọi phần tử $x \in A$ cũng là một phần tử của $B$. Dẫn đến, viết lại các mệnh đề để có
-\begin{equation*}
-    \begin{cases}
-        \forall z \in \bigcap B, \forall b, (b \in B \implies z \in b) \\
-        \forall x, (x \in A \implies x \in B)
-    \end{cases}.
-\end{equation*}
-Kết hợp các tính chất của lượng từ rỗng, tính chất phân phối của lượng từ phổ quát với phép hội và tính cụ thể hóa,
-\begin{equation*}
-    \forall z \in \bigcap B, \forall x, (x \in A \implies z \in x)
-\end{equation*}
-hay $\forall z, \left(z \in \bigcap B \implies \forall x \in A, z \in x\right)$. 
-
-Ngoài ra, định nghĩa cho chúng ta
-$\bigcap A = \{z \in \bigcup A \mid \forall x \in A, z \in x\}$, suy ra \begin{equation*}
-    \forall z, \left(z \in \bigcap A \iff z \in \bigcup A \land \forall x \in A, z \in x\right).
-\end{equation*}
-Nhưng, nhận thấy rằng, $\forall x \in A, z \in x \implies z \in \bigcup A$ là đúng với mọi $z$. Thật vậy, do $A \neq \varnothing$, tồn tại $x^*$ để $x^* \in A$, dẫn đến $z \in x^*$. Từ tiên đề hợp, chúng ta có $z \in \bigcup A$ từ $x^* \in A \land z \in x^*$ hay $\exists x, x \in A \land z \in x$.
-
-Và vì vậy,
-\begin{equation}
-   \forall z, \begin{cases}
-      z \in \bigcap A \iff z \in \bigcup A \land \forall x \in A, z \in x \\
-      \forall x \in A, z \in x \implies z \in \bigcup A
-   \end{cases}.
-   \label{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:7}
-\end{equation}
-
-\begin{table}[H]
-	\centering
-	\caption{Bảng giá trị chân lí của $( P \iff Q \land R ) \land ( R \implies Q ) \implies ( P \iff R )$.}
-   \label{tab:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:7}
-	\begin{tblr}{
-		colspec = {|c|c|c|ccccccccccccc|}
-	}
-		\hline
-		$P$ & $Q$ & $R$ & $(P$ & $\iff$ & $Q$ & $\land$ & $R)$ & $\land$ & $(R$ & $\implies$ & $Q)$ & $\implies$ & $(P$ & $\iff$ & $R)$ \\
-		\hline[1.5pt]
-		Đ & Đ & Đ & Đ & Đ & Đ & Đ & Đ & Đ & Đ & Đ & Đ & \emphcolor{Đ} & Đ & Đ & Đ \\
-		Đ & Đ & S & Đ & S & Đ & S & S & S & S & Đ & Đ & \emphcolor{Đ} & Đ & S & S \\
-		Đ & S & Đ & Đ & S & S & S & Đ & S & Đ & S & S & \emphcolor{Đ} & Đ & Đ & Đ \\
-		Đ & S & S & Đ & S & S & S & S & S & S & Đ & S & \emphcolor{Đ} & Đ & S & S \\
-		S & Đ & Đ & S & S & Đ & Đ & Đ & S & Đ & Đ & Đ & \emphcolor{Đ} & S & S & Đ \\
-		S & Đ & S & S & Đ & Đ & S & S & Đ & S & Đ & Đ & \emphcolor{Đ} & S & Đ & S \\
-		S & S & Đ & S & Đ & S & S & Đ & S & Đ & S & S & \emphcolor{Đ} & S & S & Đ \\
-		S & S & S & S & Đ & S & S & S & Đ & S & Đ & S & \emphcolor{Đ} & S & Đ & S \\
-		\hline
-	\end{tblr}
-\end{table}
-
-Bảng giá trị chân lí \ref{tab:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:7} cho phép chúng ta suy ra từ \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:7}:
-\begin{equation*}
-   \forall z, \left(z \in \bigcap A \iff \forall x \in A, z\in x\right).
-\end{equation*}
-
-Sử dụng kết quả này để thay thế tương đương, có $\forall z, (z \in \bigcap B \implies z \in \bigcap A)$. Qua đó, $\bigcap B \subseteq \bigcap A$. Từ đây, chúng ta có thể dễ dàng nhìn ra được điều phải chứng minh.
+\arabic{subexercise}. Giả sử $A \subseteq B$ và $A \neq \varnothing$. Khi đó $B \neq \varnothing$ vì $A \subseteq B$. Lấy $z \in \bigcap B$. Theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} áp dụng cho $B$, chúng ta có $z \in b$ với mọi $b \in B$; hạn chế xuống các phần tử của $A \subseteq B$ được $z \in x$ với mọi $x \in A$. Theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} áp dụng cho $A$, suy ra $z \in \bigcap A$. Vậy $\bigcap B \subseteq \bigcap A$, tức $\bigcap A \supseteq \bigcap B$. Điều phải chứng minh.
 
 \stepcounter{subexercise}
 \arabic{subexercise}. Giả sử $A \subseteq B$. Gọi $x \in A \cap C$ bất kì. Chúng ta có đồng thời $x \in A$ và $x \in C$. Từ giả thiết ban đầu, $x \in A$ có được $x \in B$. Và khi chúng ta có cả $x \in B$ và $x \in C$, $x \in B \cap C$.
@@ -419,46 +346,16 @@ Từ hai trường hợp, có điều phải chứng minh.
    x \in (A \cap B) \cap C &\iff x \in A \cap (B \cap C).
 \end{align*}
 
-Tiếp theo, chúng ta sẽ cần phải khẳng định rằng $(A \cap B) \cap C = \bigcap \{A; B; C\}$. Lấy tùy ý $z \in \bigcap\{A; B; C\}$, điều này tương đương với $z \in \bigcup \{A; B; C\}$ và $\forall y \in \{A; B; C\}, z \in y$. Mà, dễ nhận thấy rằng $\forall y \in \{A; B; C\}, z \in y \implies z \in \bigcup \{A; B; C\}$, cho nên
-\begin{equation*}
-   z \in \bigcap\{A; B; C\} \iff \forall y \in \{A; B; C\}, z \in y.
-\end{equation*}
-
-$\{A; B; C\}$ là tập duy nhất thỏa mãn với mọi $y$, $\left[\begin{aligned}
-   y &= A \\
-   y &= B \\
-   y &= C   
-\end{aligned}\right.$. Do vậy, với mọi $z$,
+Tiếp theo, vì $\{A; B; C\} \neq \varnothing$, theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} chúng ta có với mọi $z$,
 \begin{align*}
-   \forall y \in \{A; B; C\}, z \in y &\iff \forall y, \left(\left[\begin{aligned}
-   y &= A \\
-   y &= B \\
-   y &= C   
-\end{aligned} \implies z\in y\right.\right); \\
-\forall y \in \{A; B; C\}, z \in y &\iff \forall y, \begin{cases}
-   y = A \implies z \in y \\
-   y = B \implies z \in y \\
-   y = C \implies z \in y 
-\end{cases} \equationexplanation{quy tắc chia trường hợp}; \\
-\forall y \in \{A; B; C\}, z \in y &\iff \forall y, \begin{cases}
-   z \in A \\
-   z \in B \\
-   z \in C
-\end{cases}.
+   z \in \bigcap\{A; B; C\} &\iff \forall y \in \{A; B; C\}, z \in y; \\
+   z \in \bigcap\{A; B; C\} &\iff z \in A \land z \in B \land z \in C \equationexplanation{mở lượng từ theo ba phần tử}; \\
+   z \in \bigcap\{A; B; C\} &\iff z \in (A \cap B) \cap C.
 \end{align*}
-Bỏ lượng từ rỗng $\forall y$ đi để được $\forall y \in \{A; B; C\}, z \in y \iff \begin{cases}
-   z \in A \\
-   z \in B \\
-   z \in C
-\end{cases}$. Đã có $z \in (A \cap B) \cap C \iff \begin{cases}
-   z \in A \\
-   z \in B \\
-   z \in C
-\end{cases}$, cho nên bắc cầu để có $$\forall z, z \in \bigcap\{A; B; C\} \iff z \in (A \cap B) \cap C.$$
-Do vậy $\bigcap\{A; B; C\} = (A \cap B) \cap C$. Từ đây, theo tính chất bắc cầu của \coloringCrimson{=}, dễ thấy điều phải chứng minh.
+Ở bước mở lượng từ, $\forall y \in \{A; B; C\}, z \in y$ tương đương với $z \in A \land z \in B \land z \in C$ vì mỗi $y \in \{A; B; C\}$ đều bằng $A$, $B$ hoặc $C$, và cả ba tập đó đều thuộc $\{A; B; C\}$. Ở bước cuối, $z \in A \land z \in B \land z \in C \iff z \in (A \cap B) \cap C$ theo định nghĩa giao hai tập hợp áp dụng hai lần. Vậy $\bigcap\{A; B; C\} = (A \cap B) \cap C$. Kết hợp với $(A \cap B) \cap C = A \cap (B \cap C)$ vừa chứng minh, chúng ta có điều phải chứng minh.
 
 \stepcounter{subexercise}
-\arabic{subexercise}. Với mọi $x$, 
+\arabic{subexercise}. Giả sử $A \neq \varnothing$ và $B \neq \varnothing$. Theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} áp dụng cho $A$ và $B$, với mọi $x$, 
 \begin{align*}
    x \in \left(\bigcap A\right) \cap \left(\bigcap B\right) &\iff x \in \bigcap A \land x \in \bigcap B; \\
    x \in \left(\bigcap A\right) \cap \left(\bigcap B\right) &\iff \forall y \in A, x \in y \land \forall y \in B, x \in y; \\
@@ -502,7 +399,7 @@ Dễ thấy điều phải chứng minh.
       D = B
    \end{cases}$;
    \item $\mathfrak{P}(A \cap B) = \mathfrak{P}(A) \cap \mathfrak{P}(B)$;
-   \item $\forall a, \left(a \in \mathfrak{P}\left(\bigcap A\right) \iff \forall y \in A, a \in \mathfrak{P}(y)\right)$.
+   \item $A \neq \varnothing \implies \forall a, \left(a \in \mathfrak{P}\left(\bigcap A\right) \iff \forall y \in A, a \in \mathfrak{P}(y)\right)$.
 \end{enumerate}
 
 \solution
@@ -630,8 +527,8 @@ Với lập luận tương đương, chúng ta cũng có thể suy ra $D = B$. K
 Và từ đó, $\mathfrak{P}(A \cap B) = \mathfrak{P}(A) \cap \mathfrak{P}(B)$. Điều phải chứng minh.
 
 \stepcounter{subexercise}
-\arabic{subexercise}. Lấy phần tử $a$ bất kì thuộc $\mathfrak{P}\left(\bigcap A\right)$. Theo định nghĩa tập lũy thừa, $$a \subseteq \bigcap A.$$
-Điều này tương đương với khẳng định với mọi $x \in a$, $x \in \bigcap A$. Theo định nghĩa của giao, $x$ khi này sẽ thỏa mãn hai mệnh đề --- $x \in \bigcup A$ và $\forall y \in A, x \in y$. Hai mệnh đề này có thể rút gọn thành một mệnh đề tương đương $\forall y \in A, x \in y$ do dễ thấy rằng $$\forall y \in A, \left(x \in y \implies x \in \bigcup A\right).$$ Như vậy,
+\arabic{subexercise}. Giả sử $A \neq \varnothing$. Lấy phần tử $a$ bất kì thuộc $\mathfrak{P}\left(\bigcap A\right)$. Theo định nghĩa tập lũy thừa, $$a \subseteq \bigcap A.$$
+Điều này tương đương với khẳng định với mọi $x \in a$, $x \in \bigcap A$. Theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat}, vì $A \neq \varnothing$, $x \in \bigcap A \iff \forall y \in A, x \in y$ với mỗi $x \in a$. Như vậy,
 \begin{equation*}
    \forall x \in a, \forall y \in A, x \in y.
 \end{equation*}
@@ -643,7 +540,7 @@ Biến đổi tương đương mệnh đề này sử dụng các tính chất c
    \forall x \in a, \forall y \in A, x \in y &\iff \forall x, \overline{x \in a \land \exists y, \overline{y \in A \implies x \in y}} \equationexplanation{phủ định lượng từ phổ quát}; \\
    \forall x \in a, \forall y \in A, x \in y &\iff \forall x, \overline{x \in a \land \overline{z \in A \implies x \in z}} \equationexplanation{cụ thể hóa $y$ bởi $z$}; \\
    \forall x \in a, \forall y \in A, x \in y &\iff \forall x, \overline{\exists y, \left(x \in a \land \overline{y \in A \implies x \in y}\right)} \equationexplanation{tồn tại hóa $z$ trở lại $y$}; \\
-   \forall x \in a, \forall y \in A, x \in y &\iff \forall x, \forall y, \left(\neg x \in a \land (y \in A \implies x \in y)\right); \\
+   \forall x \in a, \forall y \in A, x \in y &\iff \forall x, \forall y, \left(\neg x \in a \lor (y \in A \implies x \in y)\right); \\
    \forall x \in a, \forall y \in A, x \in y &\iff \forall x, \forall y, \left(x \in a \implies (y \in A \implies x \in y)\right).
 \end{align*}
 Tương đương, chúng ta cũng có
@@ -956,7 +853,7 @@ Từ đó, điều phải chứng minh là khá hiển nhiên.
          w \in A \cap C\\
          w \notin B \cap C
       \end{cases},
-   \end{equation*} nhưng giả thiết $A \cap C \supseteq B \cap C$ lại mâu thuẫn với điều này.
+   \end{equation*} nhưng giả thiết $A \cap C \subseteq B \cap C$ lại mâu thuẫn với điều này.
    \item Trường hợp \coloringDodgerblue{$w \notin C$}: Chúng ta cũng dễ dàng suy ra được $w \in A \setminus C$ và $w \notin B \setminus C$, nhưng $A \setminus C \subseteq B \setminus C$ cũng tạo ra mâu thuẫn.
 \end{itemize}
 Do mọi trường hợp đều ra mâu thuẫn, nên điều giả sử ban đầu là sai. Do đó, cần phải có $A \subseteq B$.
@@ -1028,7 +925,7 @@ Ngược lại, giả sử $\left[\begin{aligned}
 \end{aligned}\right.$ không xảy ra, hay hiểu theo cách khác, chúng ta cho rằng \coloringDodgerblue{$\begin{cases}
 A \cap B \neq \varnothing \\
 A \not\subseteq B
-\end{cases}$}. Điều này cho chúng ta rằng hai tập $A \cap B$ và $A \setminus B$ đều phải khác rỗng. Phải tồn tại hai phần tử $u \in A \cap B$ và $v \in A \setminus B$. Từ tiên đề hợp, được phép đặt $S = \{u; v\}$. Chúng ta tự đặt câu hỏi: ``$S$ có thuộc tập hợp nào trong $\vephai$ và $\vetrai$?''.
+\end{cases}$}. Điều này cho chúng ta rằng hai tập $A \cap B$ và $A \setminus B$ đều phải khác rỗng. Phải tồn tại hai phần tử $u \in A \cap B$ và $v \in A \setminus B$. Từ tiên đề cặp, được phép đặt $S = \{u; v\}$. Chúng ta tự đặt câu hỏi: ``$S$ có thuộc tập hợp nào trong $\vephai$ và $\vetrai$?''.
 
 Có $u \notin A \setminus B$ do $u \in B$, nên $S \not\subseteq A \setminus B$. Vì vậy, $S \notin \mathfrak{P}(A \setminus B)$. Cũng suy ra được $S \notin \mathfrak{P}(A \setminus B) \setminus \{\varnothing\}$ hay $S \notin \vetrai$. 
 
@@ -1203,7 +1100,7 @@ Từ đó, chúng ta có thể kết hợp hai chiều và suy ra điều phải
 
 Thật vậy, chúng ta có
 \begin{align*}
-   \forall x, &\left(x \in P \vartriangle Q \iff x \in (P \setminus Q) \lor (Q \setminus P)\right); \\
+   \forall x, &\left(x \in P \vartriangle Q \iff x \in (P \setminus Q) \cup (Q \setminus P)\right); \\
    \forall x, &\left(x \in P \vartriangle Q \iff x \in P \setminus Q \lor x \in Q \setminus P\right) ; \\
    \forall x, &\left(x \in P \vartriangle Q \iff x \in P \land x \notin Q \lor x \notin P \land x \in Q\right) ; \\
    \forall x, &\left(x \in P \vartriangle Q \iff x \in P \oplus x \in Q\right) \equationexplanation{$P \land \neg Q \lor \neg P \land Q \iff P \oplus Q$}.
@@ -1308,7 +1205,7 @@ Lập luận tương tự, chúng ta cũng có $\begin{cases}
 
 Gọi $b$ và $c$ cùng thuộc $A$ sao cho $b \neq c$. Thấy được rằng $b$ và $c$ là hai phần tử khác nhau đều nằm trong $P$, theo định nghĩa của phân hoạch $P$, $b \cap c = \varnothing$. Vì thế,
 \begin{equation}
-   \forall (b; c) \in A^2, (b \neq c \implies b \cap c = \varnothing).
+   \forall b \in A, \forall c \in A, (b \neq c \implies b \cap c = \varnothing).
    \label{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:dk_khong_giao}
 \end{equation}
 
@@ -1318,7 +1215,7 @@ Từ cách đặt của $\mathscr{F}$, chúng ta dễ thấy rằng
    \label{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:dk_thuoc}
 \end{equation}
 
-Ngoài ra, lấy $q \in A$ bất kì và $r \in a$ bất kì. Do $A \subseteq P$ nên $q \in P$. Thêm vào đó, $P$ là phân hoạch của $\mathscr{E}$, suy ra $q \subseteq \mathscr{E}$, dẫn đến $r \in \mathscr{E}$. Vì $r \in q$ và $q \in A$, theo định nghĩa của $\mathscr{F}$, có $r \in \mathscr{F}$. Do đó, $\forall r \in q, r \in \mathscr{F}$, hay $q \subseteq \mathscr{F}$, tức là $q \in \mathfrak{P}(\mathscr{F})$. Vì $q \in A$ được lấy tùy ý, chúng ta có
+Ngoài ra, lấy $q \in A$ bất kì và $r \in q$ bất kì. Do $A \subseteq P$ nên $q \in P$. Thêm vào đó, $P$ là phân hoạch của $\mathscr{E}$, suy ra $q \subseteq \mathscr{E}$, dẫn đến $r \in \mathscr{E}$. Vì $r \in q$ và $q \in A$, theo định nghĩa của $\mathscr{F}$, có $r \in \mathscr{F}$. Do đó, $\forall r \in q, r \in \mathscr{F}$, hay $q \subseteq \mathscr{F}$, tức là $q \in \mathfrak{P}(\mathscr{F})$. Vì $q \in A$ được lấy tùy ý, chúng ta có
 \begin{equation*}
    A \subseteq \mathfrak{P}(\mathscr{F}).
 \end{equation*} Kết hợp kết quả vừa có với \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:dk_khong_rong}, \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:dk_khong_giao} và \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:dk_thuoc}, chúng ta đã chứng minh được $A$ là một phân hoạch của $\mathscr{F}$. $B$ là một phân hoạch của $\mathscr{G}$ có thể được chứng minh theo một cách tương tự.
@@ -1391,7 +1288,7 @@ Kết luận lại,
 
 \stepSubexercise Do $B = x \cap A$ nên $B \subseteq A$, nên điều kiện để mệnh đề xảy ra là $B \subseteq A$. Nếu $B \nsubseteq A$ thì không tồn tại $x$ thỏa mãn.
 
-Khi $A \supseteq B$, vì $B = x \cap A$ nên $B \subseteq x$. Do đó, $x$ có thể được biểu diễn dưới dạng $x = B \cup y$ với $y \in \mathfrak{U}$ là một tập hợp nào đó.
+Khi $A \supseteq B$, vì $B = x \cap A$ nên $B \subseteq x$. Do đó, $x$ có thể được biểu diễn dưới dạng $x = B \cup y$ với $y \in \mathfrak{P}(U)$ là một tập hợp nào đó.
 
 Thay $x = B \cup y$ vào giả thiết $x \cap A = B$, có:
 \begin{align*}

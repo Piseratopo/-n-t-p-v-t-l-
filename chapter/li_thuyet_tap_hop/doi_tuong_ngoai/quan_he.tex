@@ -532,21 +532,21 @@ $$
    \defMath{\forall b \in y, \exists a \in x, a\;R\;b}.
 $$
 
-Hãy lấy một ví dụ. Nếu $A$ là tập hợp thì $\in_A = \{x \in A \times \mathfrak{P}(A) \mid \exists B\in \mathfrak{P}(A), \exists b\in B, x = (b; B)\}$ là một quan hệ trên $A \times \mathfrak{P}(A)$. Có thể nhìn ra được rằng $\in_A$ có giá trị tương đương với $\in$ trên một phạm vi bé hơn, nhưng $\in$ không được coi là một quan hệ còn $\in_A$ thì có. Vì sao? Bởi vì, để $\in$ có thể là một quan hệ, cần tồn tại một $A$ là tập chứa tất cả các tập hợp và từ đó $\in$ sẽ là một tập con của $A$, nhưng tập này không tồn tại.
+Hãy lấy một ví dụ của quan hệ. Nếu $A$ là tập hợp thì $\in_A = \{x \in A \times \mathfrak{P}(A) \mid \exists B\in \mathfrak{P}(A), \exists b\in B, x = (b; B)\}$ là một quan hệ trên $A \times \mathfrak{P}(A)$. Có thể nhìn ra được rằng $\in_A$ có giá trị tương đương với $\in$ trên một phạm vi bé hơn, nhưng $\in$ không được coi là một quan hệ còn $\in_A$ thì có. Vì sao? Bởi vì, để $\in$ có thể là một quan hệ, cần tồn tại một $A$ là tập chứa tất cả các tập hợp và từ đó $\in$ sẽ là một tập con của $A$, nhưng tập này không tồn tại.
 
 Với mọi tập $x$ và $y$, nếu $R$ là một quan hệ trên $x \times y$, thì định nghĩa \defText{quan hệ phủ định} của $R$ như sau:
 \begin{equation*}
    \defMath{\cancel{R} = \centernot{R} = \overline{R} = \{c \in x \times y \mid c \notin R\}}
 \end{equation*}
-và \defText{quan hệ ngược} (hay \defText{quan hệ nghịch}) $R^{-1}$ sao cho
+và \defText{quan hệ ngược} (hay \defText{quan hệ nghịch}) $R^{-1} \subseteq y \times x$ được định nghĩa bằng tiên đề tách như sau:
 \begin{equation*}
-   \defMath{\forall (a; b) \in x \times y, \big(b\;R^{-1}\;a \iff a\;R\;b\big)}.
+   \defMath{R^{-1} = \{(b; a) \in y \times x \mid a\;R\;b\}}.
 \end{equation*}
-Nếu $u$ là một tập con của $x$ và $v$ là tập con của $y$, một quan hệ $R|_{u \times v}$ được xác định bởi
+Nếu $u$ là một tập con của $x$ và $v$ là tập con của $y$, \defText{quan hệ cảm sinh} (hay \defText{quan hệ sinh}, \defText{quan hệ thu hẹp}) $R|_{u \times v} \subseteq u \times v$ bởi $R$ từ $x \times y$ xuống $u \times v$ được định nghĩa bằng tiên đề tách như sau:
 \begin{equation*}
-   \defMath{\forall (a; b) \in u \times v, \big(a\;R|_{u \times v}\;b \iff a\;R\;b\big)}  
+   \defMath{R|_{u \times v} = \{(a; b) \in u \times v \mid a\;R\;b\}}.
 \end{equation*}
-có tên là \defText{quan hệ cảm sinh} (hay \defText{quan hệ sinh}, \defText{quan hệ thu hẹp}) bởi $R$ từ $x \times y$ xuống $u \times v$. Ngược lại, $R$ được gọi là \defText{quan hệ thác triển} (hay \defText{quan hệ mở rộng}) của $R|_{u \times v}$ từ $u \times v$ lên $x \times y$.
+Hai tập con này tồn tại và duy nhất theo tiên đề tách. Đặc biệt, $R|_{u \times v} = R \cap (u \times v)$ theo định nghĩa vừa nêu. Ngược lại, $R$ được gọi là \defText{quan hệ thác triển} (hay \defText{quan hệ mở rộng}) của $R|_{u \times v}$ từ $u \times v$ lên $x \times y$.
 
 Từ quan hệ cảm sinh, chúng ta xây dựng hai kí hiệu sẽ được sử dụng thường xuyên ở các phần về sau. Với mọi quan hệ $R$ từ $x$ sang $y$, mọi tập con $A$ của $x$ và mọi tập con $B$ của $y$, \defText{ảnh thuận} (hay \defText{ảnh trực tiếp}) của $A$ qua $R$ là tập hợp
 \begin{equation*}
@@ -747,21 +747,21 @@ Kết hợp hai lập luận, chúng ta có điều phải chứng minh.
 \stepSubexercise Giả sử $C \subseteq D$. Khi đó, $x \times C \subseteq x \times D$ và $R \cap (x \times C) \subseteq R \cap (x \times D)$. Với mọi $a$, có:
 \begin{align*}
    a \in \Dom\left(R|_{x \times C}\right) &\iff \exists b, (b \in C \land (a; b) \in R \cap (x \times C)); \\
-   a \in \Dom\left(R|_{x \times C}\right) &\iff \exists b, (b \in D \land (a; b) \in R \cap (x \times D)); \\
-   a \in \Dom\left(R|_{x \times C}\right) &\iff a \in \Dom\left(R|_{x \times D}\right).
+   a \in \Dom\left(R|_{x \times C}\right) &\implies \exists b, (b \in D \land (a; b) \in R \cap (x \times D)); \\
+   a \in \Dom\left(R|_{x \times C}\right) &\implies a \in \Dom\left(R|_{x \times D}\right).
 \end{align*}
 Ngoài ra, chúng ta cũng có biến đổi sau với mọi $a$:
 \begin{align*}
    a \in \Imf\left(R|_{x \times C}\right) &\iff \exists b, (b \in x \land (b; a) \in R \cap (x \times C)); \\
-   a \in \Imf\left(R|_{x \times C}\right) &\iff \exists b, (b \in x \land (b; a) \in R \cap (x \times D)); \\
-   a \in \Imf\left(R|_{x \times C}\right) &\iff a \in \Imf\left(R|_{x \times D}\right).
+   a \in \Imf\left(R|_{x \times C}\right) &\implies \exists b, (b \in x \land (b; a) \in R \cap (x \times D)); \\
+   a \in \Imf\left(R|_{x \times C}\right) &\implies a \in \Imf\left(R|_{x \times D}\right).
 \end{align*}
 Qua đó, từ $C \subseteq D$, chúng ta suy ra được $\begin{cases}
-   \Dom\left(R|_{x \times C}\right) = \Dom\left(R|_{x \times D}\right) \\
-   \Imf\left(R|_{x \times C}\right) = \Imf\left(R|_{x \times D}\right)
+   \Dom\left(R|_{x \times C}\right) \subseteq \Dom\left(R|_{x \times D}\right) \\
+   \Imf\left(R|_{x \times C}\right) \subseteq \Imf\left(R|_{x \times D}\right)
 \end{cases}$. Điều phải chứng minh.
 
-\stepSubexercise Vì $A \subseteq x$ và $B \subseteq x$ nên $A \cup B \subseteq A \cup x$ và $A \cup x = x$. Do đó, $A \cup B \subseteq x$. Từ đó, khẳng định được quan hệ cảm sinh $R|_{(A \cup B) \times x}$ là xác định có nghĩa.
+\stepSubexercise Vì $A \subseteq x$ và $B \subseteq x$ nên $A \cup B \subseteq A \cup x$ và $A \cup x = x$. Do đó, $A \cup B \subseteq x$. Từ đó, khẳng định được quan hệ cảm sinh $R|_{(A \cup B) \times y}$ là xác định có nghĩa.
 
 Với mọi $a$, \begin{align*}
    a \in \Dom\left(R|_{(A \cup B) \times y}\right) &\iff \exists b \in y, (a; b) \in R \cap ((A \cup B) \times y); \\
@@ -878,29 +878,10 @@ Từ đó, suy ra được $\Dom\left(R|_{v\times y}\right) = \Dom(R) \cap v$. S
 Khi có được kết quả phụ, quay trở lại bài tập, có $\begin{cases}
    A \cap B \subseteq A \\
    A \subseteq x
-\end{cases}$ nên $A \cap B \subseteq x$. Xác định được quan hệ cảm sinh $R|_{(A \cap B) \times y}$. Khi đó, \begin{align*}
-   \Dom\left(R|_{(A \cap B) \times y}\right) &= \Dom(R) \cap ((A \cap B) \times y) \\
-      &= \Dom(R) \cap ((A \times y) \cap (B \times y)).
-\end{align*}
-
-Ngoài ra, với mọi $a$, 
+\end{cases}$ nên $A \cap B \subseteq x$. Áp dụng kết quả phụ cho $v = A \cap B$, $v = A$ và $v = B$, chúng ta có
 \begin{align*}
-   a \in \Dom(R) \cap ((A \times y) \cap (B \times y)) &\iff \begin{cases}
-      a \in \Dom(R) \\
-      a \in (A \times y) \cap (B \times y)
-   \end{cases}; \\
-   a \in \Dom(R) \cap ((A \times y) \cap (B \times y)) &\iff \begin{cases}
-      a \in \Dom(R) \\
-      a \in A \times y
-   \end{cases} \land \begin{cases}
-      a \in \Dom(R) \\
-      a \in B \times y
-   \end{cases}; \\
-   a \in \Dom(R) \cap ((A \times y) \cap (B \times y)) &\iff a \in \Dom(R) \cap (A \times y) \land a \in \Dom(R) \cap (B \times y); \\
-   a \in \Dom(R) \cap ((A \times y) \cap (B \times y)) &\iff a \in \left( \Dom(R) \cap (A \times y) \right) \cap \left( \Dom(R) \cap (B \times y) \right); \\
-\end{align*}
-Do đó, \begin{align*}
-   \Dom\left(R|_{(A \cap B) \times y}\right) &= \left( \Dom(R) \cap (A \times y) \right) \cap \left( \Dom(R) \cap (B \times y) \right) \\
+   \Dom\left(R|_{(A \cap B) \times y}\right) &= \Dom(R) \cap (A \cap B) \\
+      &= \left(\Dom(R) \cap A\right) \cap \left(\Dom(R) \cap B\right) \equationexplanation{tính kết hợp, giao hoán và lũy đẳng của phép giao} \\
       &= \Dom\left(R|_{A \times y}\right) \cap \Dom\left(R|_{B \times y}\right).
 \end{align*}
 Điều phải chứng minh.
@@ -1388,7 +1369,7 @@ Chúng ta chứng minh điều kiện cần và đủ để quan hệ $D$ đối
    
 Qua các kết quả đã có, dễ thấy điều phải chứng minh.
 
-\stepSubexercise Nhận thấy rằng $D_b$ là một quan hệ hai ngôi trên $x$. Xét $g$, $h$ và $i$ bất kì sao cho $g\;D_b\;h$ và $h\;D_b\;i$. Đặt $\mathcal{B} = \left\{ R \in \mathfrak{P}(x \times x)\,\middle|\,D \subseteq R \land R\text{~bắc cầu}\right\}$. Từ $\begin{cases}
+\stepSubexercise Nhận thấy rằng $D_b$ là một quan hệ hai ngôi trên $x$. Xét $g$, $h$ và $i$ bất kì sao cho $g\;D_b\;h$ và $h\;D_b\;i$. Đặt $\mathcal{B} = \left\{ R \in \mathfrak{P}(x \times x)\,\middle|\,D \subseteq R \land R\text{~bắc cầu}\right\}$. $\mathcal{B} \neq \varnothing$ vì $x \times x \in \mathcal{B}$ ($D \subseteq x \times x$ và $x \times x$ bắc cầu). Từ $\begin{cases}
    (g; h) \in D_b \\
    (h; i) \in D_b
 \end{cases}$ và $D_b = \bigcap \mathcal{B}$, chúng ta có với mọi $R \in \mathcal{B}$, $(g; h) \in R \land (h; i) \in R$. Thêm vào đó, có $R$ là quan hệ bắc cầu nên $g\;R\;i$. Mệnh đề này đúng với mọi $R \in \mathcal{B}$, cho nên $g\;D_b\;i$. Do đó, $D_b$ là một quan hệ bắc cầu.
@@ -1408,7 +1389,7 @@ Qua đó, dễ thấy điều phải chứng minh.
 Nhắc lại về định nghĩa, $\frac{\mathscr{E}}{\sim} = \left\{x \in \mathfrak{P}(\mathscr{E}) \mid \exists y \in \mathscr{E}, x = [y]_\sim\right\}$. Do mọi phần tử trong $\frac{\mathscr{E}}{\sim}$ đều thuộc $\mathfrak{P}(\mathscr{E})$ nên $\frac{\mathscr{E}}{\sim} \subseteq \mathfrak{P}(\mathscr{E})$. Trước hết, có thể thấy rằng mọi phần tử trong $\frac{\mathscr{E}}{\sim}$ thì không rỗng, bởi vì, xét một phần tử $a$ ngẫu nhiên thuộc $\frac{\mathscr{E}}{\sim}$. Theo định nghĩa, tồn tại $b$ để $a = [b]_\sim$, và $[b]_\sim$ không thể rỗng do $b \sim b$, dẫn đến $b \in [b]_\sim$.
 
 Sau đó, hãy giả sử rằng tồn tại $c$ và $d$ cùng thuộc $\frac{\mathscr{E}}{\sim}$ sao cho chúng có phần tử chung là $e$. Khi đó, có $z$ để $d = [z]_\sim$. Gọi $f$ là một phần tử bất kì thuộc $c$, khi đó có $e \sim f$. $z \sim e$ cũng cần phải có do $e$ và $z$ cùng thuộc $[z]_\sim$. Vì thế, theo tính chất đối xứng và bắc cầu của quan hệ tương đương, sẽ cần có $z \sim f$, nghĩa là $f \in [z]_\sim$ hay $f \in d$. Do vậy, $\forall f \in c, f \in d.$ 
-Điều ngược lại --- $\forall f \in d, f\in c$ --- cũng có thể được chứng minh là đúng theo một cách tương tự. Từ đó, $c \cap d = \varnothing \implies c = d$ với mọi $(c; d) \in \left(\frac{\mathscr{E}}{\sim}\right)^2$.
+Điều ngược lại --- $\forall f \in d, f\in c$ --- cũng có thể được chứng minh là đúng theo một cách tương tự. Từ đó, $c \cap d \neq \varnothing \implies c = d$ với mọi $(c; d) \in \left(\frac{\mathscr{E}}{\sim}\right)^2$.
 
 Cuối cùng, xét một phần tử $g$ trong $\mathscr{E}$. Có $g \in [g]_\sim$ và $[g]_\sim \in \frac{\mathscr{E}}{\sim}$, dẫn đến $\forall g \in \mathscr{E}, \exists h \in \frac{\mathscr{E}}{\sim}, g \in h$.
 
@@ -1446,17 +1427,17 @@ Có $q \cap r$ không rỗng do có $b$ trong nó, bởi $q$ và $r$ đều là 
       x = y \\
       a \in x
    \end{cases} \implies a \in y,
-\end{equation*} vì một lí do nào, né tránh được mọi nỗ lực chứng minh của tác giả.}, suy ra $$
+\end{equation*} suy ra ngay từ tiên đề ngoại diên bằng cách cụ thể hóa $z$ bởi $a$. Mệnh đề thực sự cần luật Lai-bơ-nít là thay thế ở vế trái $\in$: $\forall x, \forall y, \forall a, (x = y \land x \in a \implies y \in a)$.}, suy ra $$
    a \in q \land c \in q.
 $$
 Và bởi lí do đó, dễ thấy $a\;\duongNom\;c$. Hi vọng bạn đọc thấy được tính bắc cầu của $\duongNom$.
 
 Tóm lại, từ những kết quả đã có, $\duongNom$ là quan hệ tương đương. 
 
-Gọi $D \in E/\duongNom$. Định nghĩa tập thương cho phép chúng ta lấy $d \in \mathscr{E}$ sao cho $D = [d]_{\duongNom}$. Có $s \in P$ để $d \in s$. 
+Gọi $D \in \mathscr{E}/\duongNom$. Định nghĩa tập thương cho phép chúng ta lấy $d \in \mathscr{E}$ sao cho $D = [d]_{\duongNom}$. Có $s \in P$ để $d \in s$. 
 \begin{itemize}
    \item Với mọi $e \in s$, có $d \in s \land e \in s$ nên $d\;\duongNom\;e$. Và do đó, $e \in [d]_{\duongNom}$, và chúng ta thấy được $s \subseteq [d]_{\duongNom}$.
-   \item Với mọi $f \in [d]_{\duongNom}$, $d\;\duongNom\;f$. Điều này có nghĩa là có $t \in P$ sao cho $d \in t \land f \in t$. Thêm vào đó, $t$ phải bằng $s$, do $s$ và $t$ đều thuộc phân hoạch $P$ và có phần tử chung là $d$. Vậy, $d \in s$, và qua đó, $[d]_{\duongNom} \subseteq s$.
+   \item Với mọi $f \in [d]_{\duongNom}$, $d\;\duongNom\;f$. Điều này có nghĩa là có $t \in P$ sao cho $d \in t \land f \in t$. Thêm vào đó, $t$ phải bằng $s$, do $s$ và $t$ đều thuộc phân hoạch $P$ và có phần tử chung là $d$. Vậy, $f \in s$, và qua đó, $[d]_{\duongNom} \subseteq s$.
 \end{itemize}
 Chúng ta chứng minh được $s = [d]_{\duongNom}$. Hệ quả của nó là chúng ta có 
 \begin{equation*}
@@ -1488,14 +1469,14 @@ Khi này, $A$ được gọi là \defText{bị chặn trên}. Tương tự, $c \
 \end{equation*} 
 $A$ nếu có chặn dưới thì được gọi là \defText{bị chặn dưới}. Tập hợp các chặn trên của $A$ được kí hiệu là $\defMath{\Maj_{\left(x; \preccurlyeq\right)}(A)}$. Đi kèm với nó là tập hợp các chặn dưới của $A$, là $\defMath{\Min_{\left(x; \preccurlyeq\right)}(A)}$.
 
-Một chặn trên của $C$ của $A$ thì không cần phải thuộc $A$, nhưng nếu $C \in A$ thì $C$ sẽ được gọi là \defText{phần tử lớn nhất} trong $A$. Một tập hợp chỉ có thể có tối đa một phần tử lớn nhất. Thật vậy, giả sử tồn tại hai phần tử $M$ và $M_m$ đều là phần tử lớn nhất của $A$. Theo định nghĩa, $M \in A$, $M_m \in A$ và
+Một chặn trên của $C$ của $A$ thì không cần phải thuộc $A$, nhưng nếu $C \in A$ thì $C$ sẽ được gọi là \defText{phần tử lớn nhất} trong $A$. Một tập hợp chỉ có thể có tối đa một phần tử lớn nhất. Thật vậy, giả sử tồn tại hai phần tử $M$ và $M_{\mathrm{m}}$ đều là phần tử lớn nhất của $A$. Theo định nghĩa, $M \in A$, $M_{\mathrm{m}} \in A$ và
 \begin{equation*}
    \begin{cases}
       \forall a \in A, a \preccurlyeq M \\
-      \forall a \in A, a \preccurlyeq M_m
+      \forall a \in A, a \preccurlyeq M_{\mathrm{m}}
    \end{cases}.
 \end{equation*} 
-Cụ thể hóa các lượng từ phổ quát để có $M_m \preccurlyeq M \land M \preccurlyeq M_m$. Do tính phản đối xứng của $\preccurlyeq$, $M_m = M$. Vì vậy, một tập nếu có phần tử lớn nhất thì cũng chỉ có một. Chúng ta sẽ kí hiệu nó là ${\defMath{\max_{\preccurlyeq}(A)}}$. Tương tự, nếu chặn dưới $c$ của $A$ thuộc tập hợp $A$ thì $c$ là \defText{phần tử nhỏ nhất} (hay \defText{phần tử bé nhất}) của $A$. Chứng minh giống trước, chỉ có tối đa một phần tử nhỏ nhất. Phần tử này thường được kí hiệu là $\defMath{\min_{\preccurlyeq}(A)}$.
+Cụ thể hóa các lượng từ phổ quát để có $M_{\mathrm{m}} \preccurlyeq M \land M \preccurlyeq M_{\mathrm{m}}$. Do tính phản đối xứng của $\preccurlyeq$, $M_{\mathrm{m}} = M$. Vì vậy, một tập nếu có phần tử lớn nhất thì cũng chỉ có một. Chúng ta sẽ kí hiệu nó là ${\defMath{\max_{\preccurlyeq}(A)}}$. Tương tự, nếu chặn dưới $c$ của $A$ thuộc tập hợp $A$ thì $c$ là \defText{phần tử nhỏ nhất} (hay \defText{phần tử bé nhất}) của $A$. Chứng minh giống trước, chỉ có tối đa một phần tử nhỏ nhất. Phần tử này thường được kí hiệu là $\defMath{\min_{\preccurlyeq}(A)}$.
 
 Trong các chặn trên, nếu chúng ta có thể gọi ra phần tử nhỏ nhất trong chúng thì đó là \defText{biên trên} (hoặc \defText{chặn trên đúng}, \defText{cận trên đúng}). Viết dưới dạng kí hiệu, 
 \begin{equation*}
@@ -1527,9 +1508,7 @@ Ngược lại, $p \in A$ là một \defText{phần tử cực tiểu} (hoặc \
       \item $\inf(A) = \Inf(A) = \inf_{\left(x; \preccurlyeq\right)}(A)$.
    \end{itemize}
 \end{multicols}
-Hơn thế nữa, để cho tự nhiên, chúng ta sẽ thường xuyên đảo chiều kí hiệu $\preccurlyeq$ để có quan hệ $
-\succcurlyeq$ trên $x$ với định nghĩa là
-$$\forall (y;z) \in x^2, (y \succcurlyeq z \iff z \succcurlyeq y).$$
+Hơn thế nữa, để cho tự nhiên, chúng ta sẽ thường xuyên đảo chiều kí hiệu $\preccurlyeq$ để có quan hệ $\succcurlyeq$ trên $x$ với định nghĩa $y \succcurlyeq z \iff z \preccurlyeq y$ với mọi $y, z \in x$. Tương tự, quan hệ $\succ$ được định nghĩa bởi $y \succ z \iff z \prec y$ với mọi $y, z \in x$.
 
 \exercise Cho tập hợp $\mathscr{E}$ với quan hệ thứ tự $\preccurlyeq$ trên nó. Chứng minh rằng,
 \begin{itemize}

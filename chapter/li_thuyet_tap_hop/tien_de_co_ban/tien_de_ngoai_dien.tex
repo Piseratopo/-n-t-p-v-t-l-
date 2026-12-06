@@ -130,7 +130,13 @@ Tương tự với định nghĩa $\supseteq$, chúng ta cũng có $\forall x, \
    \label{fig:li_thuyet_tap_hop:tien_de_co_ban:tien_de_ngoai_dien:khong_la_tap_con}
 \end{figure}
 
-Trước khi đi đến với những tiên đề tiếp theo, chúng ta sẽ cùng tìm hiểu về các tính chất mới mà phép đồng nhất có được từ tiên đề ngoại diên. Thứ nhất, để ý rằng, do $A \iff A$ đúng với mọi $A$ từ giải tích vị từ cho nên, với
+Trước khi đi đến với những tiên đề tiếp theo, chúng ta sẽ cùng tìm hiểu về các tính chất mà phép đồng nhất có được từ tiên đề ngoại diên. Cần lưu ý rằng, trong giải tích vị từ (xem \ref{sec:nen_tang_lo_gich:giai_tich_vi_tu_bac_nhat:quy_tac_suy_luan:nguyen_li_khong_the_phan_biet}), chúng ta đã có nguyên lí không thể phân biệt của các đối tượng đồng nhất phát biểu rằng
+\begin{equation*}
+   \forall x, \forall y, \bigl(x = y \iff \forall P, (P(x) \iff P(y))\bigr).
+\end{equation*}
+Từ nguyên lí này, tính phản xạ, đối xứng và bắc cầu của phép $=$ đều có thể suy ra ngay lập tức. Tuy nhiên, tiên đề ngoại diên cung cấp một cách chứng minh độc lập cho các tính chất này, chỉ dựa trên quan hệ thuộc $\in$ mà không cần đến nguyên lí kể trên.
+
+Thứ nhất, để ý rằng, do $A \iff A$ đúng với mọi $A$ từ giải tích vị từ cho nên, với
 \begin{equation*}
     \forall z, z \in x \iff z \in x.
 \end{equation*}
@@ -168,6 +174,8 @@ Và qua đó,
     \defMath{\forall w, \forall x, \forall y, \left( x = w \land w = y \implies x = y \right)}.
 \end{equation*}
 Đây là tính chất còn lại, \defText{tính bắc cầu}.
+
+Một điểm cần lưu ý thêm: tiên đề ngoại diên cho phép thay thế ở vế phải của $\in$, tức là từ $x = y$ và $a \in x$ suy ra $a \in y$. Tuy nhiên, việc thay thế ở vế trái của $\in$ (từ $x = y$ và $x \in a$ suy ra $y \in a$) không thể suy ra chỉ từ tiên đề ngoại diên, mà cần đến luật Lai-bơ-nít hoặc một tiên đề bổ sung.
 
 Trước khi đi đến các bài tập và những tiên đề tiếp theo, chúng ta sẽ trình bày về một cách viết tắt các mệnh đề rất thông dụng trong giải tích vị từ khi làm việc với tập hợp. Bạn đọc có thể để ý, trong định nghĩa của tập con, chúng ta đã gặp mệnh đề có dạng
 $$

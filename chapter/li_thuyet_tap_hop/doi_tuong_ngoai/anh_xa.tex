@@ -1337,12 +1337,7 @@ Xét $x$ bất kì sao cho $x \in O_a$. Có $O_a \subseteq A$ nên $x \in A$. V�
 
 Bởi $x \in O_a$, $x \in y$ với mọi $y \in \beNom$. Theo cách đặt, các $y$ đó đều $\sigma$-bất biến. Sử dụng kết quả \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tinh_chat_bat_bien} vừa có, dễ thấy $v \in y$ và $w \in y$ với mọi $y \in \beNom$.
 
-Hiển nhiên rằng $A$ là $\sigma$-bất biến, và $a \in A$, nên $A \in \beNom$. Điều đó kéo theo $A \subseteq \bigcup \beNom$, dẫn đến $v$ và $w$ đồng thời là phần tử của $\bigcup \beNom$. Từ định nghĩa của $\bigcap$,
-$\begin{cases}
-      v \in \bigcap \beNom \\
-      w \in \bigcap \beNom
-   \end{cases}$,
-hay $\sigma(x)$ và $\sigma^{-1}(x)$ đồng thời thuộc $O_a$. Tóm lại, 
+Cũng $A \in \beNom$ (vì $A$ là $\sigma$-bất biến và $a \in A$), nên $\beNom \neq \varnothing$. Theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} áp dụng cho $\beNom$, $v \in y$ và $w \in y$ với mọi $y \in \beNom$ kéo theo $v, w$ cùng thuộc $\bigcap \beNom$, tức $\sigma(x)$ và $\sigma^{-1}(x)$ đồng thời thuộc $O_a$. Tóm lại,
 \begin{equation*}
    \begin{cases}
       \forall x \in O_a, \sigma(x) \in O_a \\
@@ -1356,7 +1351,7 @@ Vậy, $O_a = \sigma[O_a]$. Hiển nhiên $O_a$ là tập con của $A$, nên $O
 
 \stepSubexercise Đặt $Q = \{O \in \mathfrak{P}(A) \mid O \text{~là một quỹ đạo}\}$. Có ngay được $Q \subseteq \mathfrak{P}(A)$. Xét một phần tử $R$ tùy ý thuộc $Q$. Để $R$ là một quỹ đạo thì phải tồn tại để $r \in A$ để $R = O_r$. Gọi \begin{equation*}
    \mathfrak{R} = \{b \in \mathfrak{P}(A) \mid r \in b \land r \text{~là $\sigma$-bất biến}\}.
-\end{equation*} Dễ thấy $R = \bigcap \mathfrak{R}$, và tương tự như ở phần trước, chúng ta có $\forall C \in \mathfrak{R}, r \in C$ và $r \in \bigcup \mathfrak{R}$, dẫn đến $r \in R$. Vì vậy, \begin{equation*}
+\end{equation*} Dễ thấy $R = \bigcap \mathfrak{R}$, và tương tự như ở phần trước, theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} áp dụng cho $\mathfrak{R}$ khác rỗng (do $A \in \mathfrak{R}$), $\forall C \in \mathfrak{R}, r \in C$ kéo theo $r \in R$. Vì vậy, \begin{equation*}
    \forall R \in Q, R \neq \varnothing.
 \end{equation*}
 
