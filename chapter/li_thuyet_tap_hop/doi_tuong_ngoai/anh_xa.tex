@@ -151,7 +151,7 @@ Kết hợp lại, $R = i \circ R$. Chúng ta có điều phải chứng minh.
 
 \solution
 
-\resetSubexercise Xét trong giới hạn của $\forall A \in \mathfrak{P}(E)$, với mọi $x$ thuộc $A$, tồn tại $y \in F$ sao cho $y = f(x)$. Qua đó, $y \in f[A]$ và $y\;f^{-1}\;x$. Kết hợp với $x = A$, chúng ta có \begin{equation*}
+\resetSubexercise Xét trong giới hạn của $\forall A \in \mathfrak{P}(E)$, với mọi $x$ thuộc $A$, tồn tại $y \in F$ sao cho $y = f(x)$. Qua đó, $y \in f[A]$ và $y\;f^{-1}\;x$. Kết hợp với $x \in A$, chúng ta có \begin{equation*}
    (y; x) \in \left.f^{-1}\middle|_{f[A] \times E}\right.,
 \end{equation*} 
 và do đó $x \in f^{-1}\big[f[A]\big]$. Vì vậy, $$
@@ -218,7 +218,7 @@ Có $A\subseteq C$, từ định nghĩa, chúng ta có $g$ là ánh xạ thác t
 
 \exercise Cho $A$ và $B$ là hai tập hợp. $C$ có định nghĩa là
 \begin{equation*}
-   C = \left\{x \in \mathfrak{P}(A) \times (A \times B)\;\middle|\;\exists y \in \mathfrak{P}(A), \exists z \in B^y, x = (y; z)\right\}.
+   C = \left\{x \in \mathfrak{P}(A) \times \mathfrak{P}(A \times B)\;\middle|\;\exists y \in \mathfrak{P}(A), \exists z \in B^y, x = (y; z)\right\}.
 \end{equation*}
 Định nghĩa trong $C$ quan hệ $R$ sao cho với mọi đôi có thứ tự $(c; d)$ và $(c'; d')$ trong $C$,
 \begin{equation*}
@@ -247,7 +247,7 @@ Có $A\subseteq C$, từ định nghĩa, chúng ta có $g$ là ánh xạ thác t
 \end{equation*}
 là hiển nhiên. Do đó, $(c; d)\; R \; (c; d)$ luôn đúng với mọi $f = (c; d)$ trong $C$, hay $\forall f \in C, f\;R\;f$. $R$ là một quan hệ có tính phản xạ.
 
-Xét $g$ và $h$ thuộc $C$ sao cho $g\;R\;h$ và $h\;R\;g$. Tồn tại $a_g$, $a_h$ thuộc $A$, $b_g$, $b_h$ thuộc $B$ sao cho $g = (a_g; b_g)$ và $h = (a_h; b_h)$. Có
+Xét $g$ và $h$ thuộc $C$ sao cho $g\;R\;h$ và $h\;R\;g$. Tồn tại $a_g$, $a_h$ thuộc $\mathfrak{P}(A)$ và $b_g \in B^{a_g}$, $b_h \in B^{a_h}$ sao cho $g = (a_g; b_g)$ và $h = (a_h; b_h)$. Có
 $$\left(g\;R\;h \iff \begin{cases}
    a_g \subseteq a_h \\
    \forall e \in a_g, b_g(e) = b_h(e)
@@ -282,21 +282,21 @@ Vì $m \subseteq s$ và $\forall e \in m, n(e) = t(e)$, theo định nghĩa $R$,
 
 Ba tính chất cần thiết của một quan hệ thứ tự đã được chứng minh, tức là, điều phải chứng minh.
 
-\stepSubexercise Gọi tập hợp chứa các phần tử cực đại là $P_{li}$ và tập hợp các phần tử cực tiểu là $M_{al}$. Tập này có nghĩa do tiên đề tách lấy từ $C$.
+\stepSubexercise Gọi tập hợp chứa các phần tử cực đại là $P_{\mathrm{li}}$ và tập hợp các phần tử cực tiểu là $M_{\mathrm{al}}$. Tập này có nghĩa do tiên đề tách lấy từ $C$.
 
 Xét trường hợp dễ dàng trước, nếu \coloringCrimson{$\left[\begin{aligned}
    A = \varnothing \\
    B = \varnothing
 \end{aligned}\right.$}, khi đó, dựa vào kết quả của những bài tập trước, hàm số duy nhất từ một tập con nào đó của $A$ sang $B$ là $\varnothing$ với tập xác định là $\varnothing$. Do đó, phần tử duy nhất trong $C$ là $(\varnothing; \varnothing)$. Có $(\varnothing; \varnothing)\;R\;(\varnothing; \varnothing)$ nên $(\varnothing; \varnothing)$ là phần tử cực đại duy nhất của $C$. Khi này, 
-$P_{li} = \{(\varnothing; \varnothing)\}$.
+$P_{\mathrm{li}} = \{(\varnothing; \varnothing)\}$.
 
 Còn nếu \coloringDodgerblue{$\begin{cases}
    A \neq \varnothing \\
    B \neq \varnothing
-\end{cases}$}, xét $(A; f_A)$ ($f_A$ là một ánh xạ từ $A$ sang $B$) và gọi nó là $k$. $k \in P_{li}$ là do giả thiết cách đặt $P_{li}$. Nếu như có phần tử $l$ cũng thuộc $P_{li}$ sao cho $k\;R\;l$, tồn tại $j$ và $o$ sao cho 
+\end{cases}$}, xét $(A; f_A)$ ($f_A$ là một ánh xạ từ $A$ sang $B$) và gọi nó là $k$. $k \in C$ theo định nghĩa của $C$. Nếu như có phần tử $l \in C$ sao cho $k\;R\;l$, tồn tại $j$ và $o$ sao cho 
 \begin{itemize}
    \item $j \in \mathfrak{P}(A)$,
-   \item $o$ là một hàm số từ $A$ sang $B$,
+   \item $o$ là một hàm số từ $j$ sang $B$,
    \item $l = (j; o)$.
 \end{itemize}
 
@@ -306,35 +306,35 @@ $$
 $$
 $f_A$ và $o$ là hai ánh xạ có cùng tập xác định là $A$ và tập đích là $B$, cho nên $f_A = o$.
 
-Vậy, $k = l$. Và từ đó, chúng ta có $k \in P_{li}$ theo định nghĩa phần tử cực đại.
+Vậy, $k = l$. Và từ đó, chúng ta có $k \in P_{\mathrm{li}}$ theo định nghĩa phần tử cực đại.
 
-Chúng ta cũng sẽ khẳng định rằng mọi phần tử không thể viết dưới dạng $(A; f_A)$ thì không phải là phần tử cực đại. Thật vậy, nếu như có $u \in C$ sao cho không tồn tại $g_A: A \to B$ để $u = (A; g_A)$, $u$ sẽ có dạng $(v; w)$ với $v \neq A$ (do nếu $v = A$ thì $w$ sẽ cần phải là một ánh xạ từ $A$ đến $B$ để có thể thuộc $C$). Với $h_s$ là một phần tử thuộc $B$, xét quan hệ $w_{mr}$ định nghĩa bởi 
+Chúng ta cũng sẽ khẳng định rằng mọi phần tử không thể viết dưới dạng $(A; f_A)$ thì không phải là phần tử cực đại. Thật vậy, nếu như có $u \in C$ sao cho không tồn tại $g_A: A \to B$ để $u = (A; g_A)$, $u$ sẽ có dạng $(v; w)$ với $v \neq A$ (do nếu $v = A$ thì $w$ sẽ cần phải là một ánh xạ từ $A$ đến $B$ để có thể thuộc $C$). Với $h_{\mathrm{s}}$ là một phần tử thuộc $B$, xét quan hệ $w_{\mathrm{mr}}$ định nghĩa bởi 
 \begin{equation*}
-   \forall x \in A, \forall y \in B,\left( x\;w_{mr}\;y \iff \left[\begin{aligned}
+   \forall x \in A, \forall y \in B,\left( x\;w_{\mathrm{mr}}\;y \iff \left[\begin{aligned}
       &x \in v \land y = w(x) \\
-      &x \notin v \land y = h_s
+      &x \notin v \land y = h_{\mathrm{s}}
    \end{aligned}\right.\right).
 \end{equation*}
-Chúng ta đã chứng minh được rằng $w_{mr}$ xác định một ánh xạ thác triển của $v$. Do đó,
+Chúng ta đã chứng minh được rằng $w_{\mathrm{mr}}$ xác định một ánh xạ thác triển của $w$. Do đó,
 \begin{equation*}
-   \forall z \in v, v(z) = w_{mr}(z).
+   \forall z \in v, w(z) = w_{\mathrm{mr}}(z).
 \end{equation*}
-Được phép xây dựng cặp có thứ tự $(A; w_{mr})$. Có thể nhận ra rằng $(v; w)\;R\;(A; w_{mr})$ và $(v; w) \neq (A; w_{mr})$ (do $v \neq A$). Vì vậy, $u$ không phải phần tử cực đại và $u \notin P_{li}$.
+Được phép xây dựng cặp có thứ tự $(A; w_{\mathrm{mr}})$. Có thể nhận ra rằng $(v; w)\;R\;(A; w_{\mathrm{mr}})$ và $(v; w) \neq (A; w_{\mathrm{mr}})$ (do $v \neq A$). Vì vậy, $u$ không phải phần tử cực đại và $u \notin P_{\mathrm{li}}$.
 
-Chúng ta xác định được tập hợp chứa và chỉ chứa các phần tử cực đại của $C$ là 
+Do đó, trong trường hợp này, chúng ta xác định được tập hợp chứa và chỉ chứa các phần tử cực đại của $C$ là 
 \begin{align*}
-   P_{li} &= \{t \in C \mid t \text{~là phần tử cực đại trong~} C\} \\
-   &=  \{t \in C \mid \exists \varphi \in B^A, t = (A; \varphi)\}.
+   P_{\mathrm{li}} &= \{t \in C \mid t \text{~là phần tử cực đại trong~} C\} \\
+   &= \{t \in C \mid \exists \varphi \in B^A, t = (A; \varphi)\}.
 \end{align*}
 
 Có $\forall z \in C, (\varnothing; \varnothing)\;R\;z$ được chứng minh khá đơn giản (sử dụng tính chất $\varnothing$ là tập con của mọi tập hợp và không có phần tử nào thuộc $\varnothing$). Xét một phần tử $\alpha$ nào đó khác $(\varnothing; \varnothing)$ nhưng vẫn trong $C$. Tồn tại phần tử $\beta\;R\;\alpha$ nhưng $\beta \neq \alpha$ ($\beta$ có thể chính là $(\varnothing; \varnothing)$), nên $\alpha$ không là phần tử cực tiểu. 
 
-Vì vậy, $M_{al}$ chỉ nhận $(\varnothing; \varnothing)$ làm phần tử. Tổng hợp lại, kết luận được \begin{equation*}
-   \begin{cases}
-      P_{li} = \{t \in C \mid \exists \varphi \in B^A, t = (A; \varphi)\} \\
-      M_{al} = \{(\varnothing; \varnothing)\}
-   \end{cases}.
-\end{equation*}
+Vì vậy, $M_{\mathrm{al}}$ chỉ nhận $(\varnothing; \varnothing)$ làm phần tử. Tổng hợp lại, kết luận được:
+\begin{itemize}
+   \item khi $A = \varnothing$ hoặc $B = \varnothing$, $P_{\mathrm{li}} = \{(\varnothing; \varnothing)\}$;
+   \item khi $A \neq \varnothing$ và $B \neq \varnothing$, $P_{\mathrm{li}} = \{t \in C \mid \exists \varphi \in B^A, t = (A; \varphi)\}$;
+   \item trong mọi trường hợp, $M_{\mathrm{al}} = \{(\varnothing; \varnothing)\}$.
+\end{itemize}
 
 \exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:bst] Xét một tập hợp $x$ và $f: \mathfrak{P}(x) \to \mathfrak{P}(x)$ là một ánh xạ thỏa mãn nếu $$\forall A \in \mathfrak{P}(x), \forall B \in \mathfrak{P}(x), \left(A \subseteq B \implies f(A) \subseteq f(B)\right).$$ Chứng minh rằng tồn tại $G \in \mathfrak{P}(x)$ sao cho $f(G) = G$.
 
@@ -462,12 +462,12 @@ có nghĩa là $w \circ f \circ d = g \circ e \circ u$.
 
 \solution
 
-Với mọi $y$ thuộc $\Imf(g \circ f)$, do $g \circ f$ là một quan hệ từ $A$ sang $B$, tồn tại $x \in A$ để $x\; g \circ f\;y$. Khi đó, $y = (g\circ f)(x) = g(f(x))$, dẫn đến tồn tại $z\in y$ (áp dụng tqtt từ $f(x)$ thành $z$) để $y = g(z)$, và vì vậy $y \in \Imf(g)$. Do đó, $\Imf((g \circ f)) \subseteq \Imf(g)$.
+Với mọi $y$ thuộc $\Imf(g \circ f)$, do $g \circ f$ là một quan hệ từ $A$ sang $A$, tồn tại $x \in A$ để $x\; g \circ f\;y$. Khi đó, $y = (g\circ f)(x) = g(f(x))$, dẫn đến tồn tại $z \in B$ (áp dụng tổng quát hóa lượng từ tồn tại từ $f(x)$ thành $z$) để $y = g(z)$, và vì vậy $y \in \Imf(g)$. Do đó, $\Imf(g \circ f) \subseteq \Imf(g)$.
 
 Với mọi $w$ thuộc $\Imf(g)$, có $v$ trong $B$ để $w = g(v)$. Bởi $f \circ g = \mathds{1}_B$, \begin{equation*}
    w = g(v) = g((f\circ g)(v)) = (g \circ f \circ g)(v) = (g \circ f)(g(v)).
 \end{equation*}
-$g(v) \in x$ nên tồn tại $u \in x$ sao cho $w = (g \circ f)(u)$, hay $w \in \Imf(g \circ f)$. Kết luận được $\Imf(g) \subseteq \Imf(g \circ f)$.
+$g(v) \in A$ nên tồn tại $u \in A$ sao cho $w = (g \circ f)(u)$, hay $w \in \Imf(g \circ f)$. Kết luận được $\Imf(g) \subseteq \Imf(g \circ f)$.
 
 Từ hai chiều, chúng ta có điều phải chứng minh.
  
@@ -748,7 +748,7 @@ $g \circ f$ đã được khẳng định là toàn ánh. Điều phải chứng
 \end{align*}
 Do vậy, $f(a) = f(b) \implies a = b$. Theo định nghĩa, $f$ đơn ánh. Điều phải chứng minh.
 
-\stepSubexercise Giả sử $g \circ f$ toàn ánh. Xét $c \in C$ tùy ý, tồn tại $d \in A$ sao cho $c = (g \circ f)(d) = g(f(d))$. Áp dụng tổng quát hóa lượng từ tồn tại, chúng ta có $\exists e \in A, c = g(e)$ với mọi $c$. Dễ thấy điều phải chứng minh.
+\stepSubexercise Giả sử $g \circ f$ toàn ánh. Xét $c \in C$ tùy ý, tồn tại $d \in A$ sao cho $c = (g \circ f)(d) = g(f(d))$. Áp dụng tổng quát hóa lượng từ tồn tại, chúng ta có $\exists e \in B, c = g(e)$ với mọi $c$. Dễ thấy điều phải chứng minh.
 
 \stepSubexercise $g \circ f$ song ánh cho chúng ta tính chất vừa đơn ánh vừa toàn ánh của $g \circ f$. Tính đơn ánh của $f$ đã được khẳng định và tính toàn ánh của $f$ thì được cho trước, do đó $f$ song ánh. Chúng ta cũng đã có $g$ toàn ánh. Vậy, nhiệm vụ còn lại của chúng ta là chứng minh $g$ đơn ánh.
 
@@ -836,11 +836,11 @@ Chúng ta sẽ chứng minh rằng $B$ không thuộc tập giá trị của $f$
 
 \exercise Gọi $A$ và $Z$ là hai tập hợp, $T$ là quan hệ tương đương trong $A$, $D$ là quan hệ tương đương trong $Z$. $Q$ là quan hệ xác định từ $A \times Z$ đến $A \times Z$ bởi
 \begin{equation*}
-   \forall (a; b) \in A \times Z, \forall (c; d) \in A \times Z, \left((a; b)\;R\;(c; d) \iff a\;T\;c \land b\;D\;d\right).
+   \forall (a; b) \in A \times Z, \forall (c; d) \in A \times Z, \left((a; b)\;Q\;(c; d) \iff a\;T\;c \land b\;D\;d\right).
 \end{equation*}
 \begin{enumerate}
    \item Chứng minh rằng $Q$ là một mối quan hệ tương đương.
-   \item Tìm một song ánh từ $A/T \times Z/D$ vào $(A \times B)/Q$.
+   \item Tìm một song ánh từ $A/T \times Z/D$ vào $(A \times Z)/Q$.
 \end{enumerate}
 
 \solution 
@@ -883,7 +883,7 @@ $F$ là một ánh xạ có dạng $$\begin{array}{rcl}
 
 Xét $x \in (A \times Z)/Q$ tùy ý, luôn luôn tồn tại $(y; z) \in A \times Z$ để $x = [(y; z)]_Q$. Dễ thấy $F(([y]_T; [z]_D)) = x$. Nếu như có một giá trị $\xNom$ nữa để $F\left(\xNom\right) = x$, $\xNom$ phải có dạng $\left(\left[\yNom\right]_T; \left[\zNom\right]_D\right)$. Bởi $F\left(\left(\left[\yNom\right]_T; \left[\zNom\right]_D\right)\right) = \left[\left(\yNom; \zNom\right)\right]_Q = x$ nên phải có $\left(\yNom; \zNom\right)\;Q\;(y; z)$. Suy ra, $\begin{cases}
    \yNom\;T\;y \\
-   \zNom\;T\;z
+   \zNom\;D\;z
 \end{cases}$, cho nên $\begin{cases}
    \left[\yNom\right]_T = [y]_T \\
    \left[\zNom\right]_D = [z]_D
@@ -895,7 +895,7 @@ nên $F$ song ánh. Vậy, $F$ là một trong những đối tượng chúng ta
 \exercise Xây dựng một quan hệ $R$ từ $X^X$ đến $X^X$ với $X$ là một tập hợp sao cho \begin{equation*}
    \forall f \in X^X, \forall g \in X^X, \left(f\;R\;g\iff \exists h \in X^X, \begin{cases}
       h\text{~song ánh} \\
-      h \circ f = g \circ f
+      h \circ f = g \circ h
    \end{cases}\right).
 \end{equation*}
 Chứng minh $R$ là một quan hệ tương đương trong $X^X$.
@@ -927,7 +927,7 @@ Bổ sung $h \in X^X$. Giả sử rằng $f\;R\;g \land g\;R\;h$, từ định n
 \end{equation*}
 Từ đó, kéo theo được \begin{align*}
    (d \circ c) \circ f &= d \circ (c \circ f) = d \circ (g \circ c) = (d \circ g) \circ c \\
-   &= (h \circ d) \circ c = h \circ (d \circ c). \\
+   &= (h \circ d) \circ c = h \circ (d \circ c).
 \end{align*} 
 Do $c$ và $d$ song ánh, $d \circ c$ cũng là một song ánh, dẫn đến $f\;R\;h$. Qua đó, chúng ta thấy được tính bắc cầu của $R$.
 
@@ -1057,7 +1057,7 @@ Tìm điều kiện cần và đủ của $A$ và $B$ để $f$ là đơn ánh, 
 
 \solution
 
-Với mọi $x$ và $y$ sao cho $f(x) = f(y)$, chúng ta có $\begin{cases}
+Giả sử $A \cap B = \varnothing$. Với mọi $x$ và $y$ sao cho $f(x) = f(y)$, chúng ta có $\begin{cases}
    x \setminus A = y \setminus A \\
    x \setminus B = y \setminus B
 \end{cases}$, dẫn đến \begin{align*}
@@ -1349,8 +1349,8 @@ Từ $\forall x \in O_a, \sigma^{-1}(x) \in O_a$, chúng ta có $\forall x \in O
 
 Vậy, $O_a = \sigma[O_a]$. Hiển nhiên $O_a$ là tập con của $A$, nên $O_a$ là $\sigma$-bất biến. Điều phải chứng minh.
 
-\stepSubexercise Đặt $Q = \{O \in \mathfrak{P}(A) \mid O \text{~là một quỹ đạo}\}$. Có ngay được $Q \subseteq \mathfrak{P}(A)$. Xét một phần tử $R$ tùy ý thuộc $Q$. Để $R$ là một quỹ đạo thì phải tồn tại để $r \in A$ để $R = O_r$. Gọi \begin{equation*}
-   \mathfrak{R} = \{b \in \mathfrak{P}(A) \mid r \in b \land r \text{~là $\sigma$-bất biến}\}.
+\stepSubexercise Đặt $Q = \{O \in \mathfrak{P}(A) \mid O \text{~là một quỹ đạo}\}$. Có ngay được $Q \subseteq \mathfrak{P}(A)$. Xét một phần tử $R$ tùy ý thuộc $Q$. Để $R$ là một quỹ đạo thì phải tồn tại $r \in A$ để $R = O_r$. Gọi \begin{equation*}
+   \mathfrak{R} = \{b \in \mathfrak{P}(A) \mid r \in b \land b \text{~là $\sigma$-bất biến}\}.
 \end{equation*} Dễ thấy $R = \bigcap \mathfrak{R}$, và tương tự như ở phần trước, theo \eqref{eq:li_thuyet_tap_hop:tien_de_co_ban:tien_de_tach:giao_tong_quat} áp dụng cho $\mathfrak{R}$ khác rỗng (do $A \in \mathfrak{R}$), $\forall C \in \mathfrak{R}, r \in C$ kéo theo $r \in R$. Vì vậy, \begin{equation*}
    \forall R \in Q, R \neq \varnothing.
 \end{equation*}
@@ -1370,7 +1370,7 @@ Theo chứng minh bằng phản chứng, cần phải có $\overline{\mathfrak{R
    \forall R \in Q, \forall S \in Q, (R \neq S \implies R \cap S = \varnothing).
 \end{equation*}
 
-Điều kiện còn lại để khẳng định $Q$ là một phân hoạch là tương đối dễ để thể hiện. Thật vậy, với mọi $e \in A$, chúng ta xác định được quỹ đạo $O_a$, do đó, \begin{equation*}
+Điều kiện còn lại để khẳng định $Q$ là một phân hoạch là tương đối dễ để thể hiện. Thật vậy, với mọi $e \in A$, chúng ta xác định được quỹ đạo $O_e$ (với $e \in O_e$), do đó, \begin{equation*}
    \forall e \in A, \exists T \in Q, e \in T.
 \end{equation*}
 
@@ -1512,7 +1512,7 @@ Xét thêm ánh xạ $h: x \to y$. Giả sử $\begin{cases}
       g(a) \preccurlyeq h(a)
    \end{cases} \equationexplanation{phân phối lượng từ $\forall$ với phép $\land$};\\
    f\;T\;g \land g\;T\;h &\implies \forall a \in x, f(a) \preccurlyeq h(a) \equationexplanation{tính chất bắc cầu của $\preccurlyeq$}; \\
-   f\;T\;g \land g\;T\;h &\implies f \preccurlyeq h \equationexplanation{định nghĩa $T$}.
+   f\;T\;g \land g\;T\;h &\implies f\;T\;h \equationexplanation{định nghĩa $T$}.
 \end{align*}
 Điều này đúng với mọi $f$, $g$, $h$ thuộc $y^x$, nên $T$ có tính bắc cầu.
 
@@ -1555,7 +1555,7 @@ Trường hợp \coloringCrimson{$f$ và $g$ cùng tăng}, với mọi $a$ và $
 \end{equation*}
 Vì $g$ tăng nên 
 \begin{equation*}
-   f(a) \preccurlyeq_B f(c) \implies g(f(a)) \preccurlyeq_C g(f(b)).
+   f(a) \preccurlyeq_B f(b) \implies g(f(a)) \preccurlyeq_C g(f(b)).
 \end{equation*}
 Do đó, $a \preccurlyeq_A b \implies (g \circ f)(a) \preccurlyeq_C (g \circ f)(b)$ với mọi $a$, $b$ thuộc $A$. Chúng ta có $g \circ f$ tăng.
 
@@ -1643,7 +1643,7 @@ A \times B = A^2 = B^2 = \{(0; 0); (0; 1); (1; 0); (1; 1)\}.
 $$
 $\preccurlyeq\;\subseteq A \times A$ và $\leq\;\subseteq B \times B$ nên $\preccurlyeq$ và $\leq$ là quan hệ hai ngôi trong lần lượt $A$ và $B$.
 
-Để $A$ và $B$ có tính phản xạ, chúng ta cần chỉ ra $(a; a) \in \; \preccurlyeq$ với mọi $a$ thuộc $A$ và $(b; b) \in\;\leq$ với mọi $b$ thuộc $B$. Do $A = B = \{0; 1\}$, $a$ và $b$ chỉ có thể có giá trị là $0$ hoặc $1$. Kiểm tra trực tiếp, thấy được 
+Để $\preccurlyeq$ và $\leq$ có tính phản xạ, chúng ta cần chỉ ra $(a; a) \in \; \preccurlyeq$ với mọi $a$ thuộc $A$ và $(b; b) \in\;\leq$ với mọi $b$ thuộc $B$. Do $A = B = \{0; 1\}$, $a$ và $b$ chỉ có thể có giá trị là $0$ hoặc $1$. Kiểm tra trực tiếp, thấy được 
 \begin{center}
    $\begin{cases}
       (0; 0) \in\;\preccurlyeq \\
@@ -1670,7 +1670,7 @@ Mặt khác, nếu như $c \preccurlyeq d$ và $d \preccurlyeq e$. Từ trên, c
 \end{equation*}
 Do đó, $c \preccurlyeq d \land d \preccurlyeq e \implies c = d = e$. Khi này, $(c; e) = (c; c)$. Vì $\preccurlyeq$ có tính phản xạ nên $(c; c) \in \;\preccurlyeq$, và do đó, $c\preccurlyeq e$. $\preccurlyeq$ có tính bắc cầu.
 
-Xét $x$, $y$, $z$ bất kì trong tập hợp $B$, nếu như đã có $x \leq y$ và $y \leq x$. Nếu $x \neq y$, nhận thấy rằng $(x; y) \in B^2$, nên $(x; y)$ chỉ có thể nhận giá trị là $(0; 1)$ hoặc $(1; 0)$. Tuy nhiên, dễ thấy, cả hai trường hợp đều mâu thuẫn với giả thiết đã có do $(1; 0) \notin \; \leq$. Theo chứng minh bằng phản chứng, có được $x = y$. Vì vậy, $B$ đã được khẳng định là có tính phản đối xứng.
+Xét $x$, $y$, $z$ bất kì trong tập hợp $B$, nếu như đã có $x \leq y$ và $y \leq x$. Nếu $x \neq y$, nhận thấy rằng $(x; y) \in B^2$, nên $(x; y)$ chỉ có thể nhận giá trị là $(0; 1)$ hoặc $(1; 0)$. Tuy nhiên, dễ thấy, cả hai trường hợp đều mâu thuẫn với giả thiết đã có do $(1; 0) \notin \; \leq$. Theo chứng minh bằng phản chứng, có được $x = y$. Vì vậy, $\leq$ đã được khẳng định là có tính phản đối xứng.
 
 Thêm vào đó, giả sử $x \leq y$ và $y \leq z$. Các giá trị mà $(x; y)$ hay $(y; z)$ có thể nhận vào là $(0; 0)$, $(0; 1)$, $(1; 1)$ (hoặc $(1; 0)$ tùy thuộc vào các phần tử của quan hệ). Để tránh phải viết quá nhiều trường hợp, chúng ta có thể kẻ bảng và đối chiếu xem những trường hợp nào khả thi.
 
@@ -1694,7 +1694,7 @@ Thêm vào đó, giả sử $x \leq y$ và $y \leq z$. Các giá trị mà $(x; 
 \end{table}
 Trong mọi trường hợp khả thi, thấy được rằng, khi đó, luôn luôn xảy ra $x \leq z$. Qua đó, chúng ta có $\leq$ có tính bắc cầu. Vậy, nhìn chung,  $\preccurlyeq$ và $\leq$ đều  là quan hệ thứ tự.
 
-Tiếp theo, chúng ta xét đến $f$. Có $f = \mathds{1}_A = \mathrm{i}_{A;A}$ là một đơn ánh. Thêm vào đó, $f$ cũng toàn ánh, do mọi phần tử $l \in B$ đều tồn tại $k \in A$ sao cho $l = f(k)$ ($0 = f(0)$, $1 = f(1)$). Suy ra, $f$ song ánh.
+Tiếp theo, chúng ta xét đến $f$. Có $f = \mathds{1}_A = \mathrm{i}_{A;A}$ là một đơn ánh. Thêm vào đó, $f$ cũng toàn ánh, do mọi phần tử $l \in B$ đều tồn tại $k \in A$ sao cho $l = f(k)$ ($0 = f(0)$, $1 = f(1)$). Suy ra, $f$ song ánh. Hơn nữa, với mọi $u$, $v$ thuộc $A$, nếu $u \preccurlyeq v$ thì $u = v$, suy ra $f(u) = f(v)$ nên $f(u) \leq f(v)$; vậy $f$ tăng.
 
 Xét $f^{-1}(0) = 0$ và $f^{-1}(1) = 1$. Nhận thấy giá trị đầu vào $0$ và $1$ có thể so sánh được với nhau trong $B$ ($0 \leq 1$), nhưng $\left(f^{-1}(0); f^{-1}(1)\right) \notin \; \preccurlyeq$ nên $f^{-1}(0) \centernot{\preccurlyeq} f^{-1}(1)$. Vì vậy, $f^{-1}$ không tăng. Tóm lại, đây là một ví dụ thỏa mãn mà chúng ta cần tìm.
 
@@ -1707,12 +1707,12 @@ Xét $f^{-1}(0) = 0$ và $f^{-1}(1) = 1$. Nhận thấy giá trị đầu vào $
 
 \solution 
 
-Gọi $\prec$ là quan hệ thứ tự nghiêm ngặt ứng với $\preccurlyeq$.
+Gọi $\prec$ và $<$ lần lượt là các quan hệ thứ tự nghiêm ngặt ứng với $\preccurlyeq$ và $\leq$.
 
 \resetSubexercise Xét $a$ và $b$ tùy ý trong $A$. Chúng ta có 
 \begin{align*}
    a \prec b &\implies a \preccurlyeq b; \\
-   a \prec b &\implies f(a) \preccurlyeq f(b) \equationexplanation{$f$ tăng}.
+   a \prec b &\implies f(a) \leq f(b) \equationexplanation{$f$ tăng}.
 \end{align*}
 Ngoài ra, 
 \begin{align*}
@@ -1721,10 +1721,10 @@ Ngoài ra,
 \end{align*}
 Do đó, \begin{align*}
    a \prec b &\implies \begin{cases}
-      f(a) \preccurlyeq f(b) \\
+      f(a) \leq f(b) \\
       f(a) \neq f(b) 
    \end{cases}; \\
-   a \prec b &\implies f(a) \prec f(b).
+   a \prec b &\implies f(a) < f(b).
 \end{align*}
 Chúng ta có $f$ tăng nghiêm ngặt. Điều phải chứng minh.
 
@@ -1735,10 +1735,10 @@ Chúng ta có $f$ tăng nghiêm ngặt. Điều phải chứng minh.
       a \neq b 
    \end{cases}; \\
    a \prec b &\implies \begin{cases}
-      f(b) \preccurlyeq f(a) \\
+      f(b) \leq f(a) \\
       f(a) \neq f(b)
    \end{cases}; \\
-   a \prec b &\implies f(b) \prec f(a). 
+   a \prec b &\implies f(b) < f(a). 
 \end{align*}
 Vậy, $f$ giảm nghiêm ngặt, là điều phải chứng minh.
 
@@ -1746,17 +1746,17 @@ Vậy, $f$ giảm nghiêm ngặt, là điều phải chứng minh.
 Với mọi $a$, $b$ thuộc $A$, chúng ta có 
 \begin{align*}
    a \neq b &\iff a \neq b \land (a \preccurlyeq b \lor b \preccurlyeq a) \equationexplanation{thứ tự $\preccurlyeq$ là toàn phần}; \\
-   a \neq b &\iff a \neq b \land a \preccurlyeq b \lor a \neq b \land b \preccurlyeq a \equationexplanation{định luật Đờ Moóc-gan}; \\
+   a \neq b &\iff (a \neq b \land a \preccurlyeq b) \lor (a \neq b \land b \preccurlyeq a) \equationexplanation{tính chất phân phối}; \\
    a \neq b &\iff a \prec b \lor b \prec a.
 \end{align*}
 
 Nếu $f$ tăng nghiêm ngặt, chúng ta có $\begin{cases}
-   a \prec b \implies f(a) \prec f(b) \\
-   b \prec a \implies f(b) \prec f(a)
-\end{cases}$, mà $f(a) \prec f(b)$ và $f(b) \prec f(a)$ đều dẫn đến $f(a) \neq f(b)$. Do đó, $$a \prec b \lor b \prec a \implies f(a) \neq f(b).$$
+   a \prec b \implies f(a) < f(b) \\
+   b \prec a \implies f(b) < f(a)
+\end{cases}$, mà $f(a) < f(b)$ và $f(b) < f(a)$ đều dẫn đến $f(a) \neq f(b)$. Do đó, $$a \prec b \lor b \prec a \implies f(a) \neq f(b).$$
 Tương tự, $f$ giảm nghiêm ngặt sẽ suy ra $\begin{cases}
-   a \prec b \implies f(b) \prec f(a) \\
-   b \prec a \implies f(a) \prec f(b)
+   a \prec b \implies f(b) < f(a) \\
+   b \prec a \implies f(a) < f(b)
 \end{cases}$, từ đó cũng sẽ có $a \prec b \lor b \prec a \implies f(a) \neq f(b).$
 Kết hợp các trường hợp, chúng ta luôn có $$a \prec b \lor b \prec a \implies f(a) \neq f(b).$$ Và vì vậy, $a \neq b \implies f(a) \neq f(b)$ với mọi $a$ và $b$ trong $A$. $f$ là một đơn ánh, hay điều phải chứng minh.
 
@@ -1837,7 +1837,7 @@ Kết hợp các kết quả và đổi hạng thức phụ thuộc, chúng ta d
 
 Từ lập luận hai chiều, chúng ta có điều phải chứng minh.
 
-\exercise Cho tập hợp $x$ và $y$ lần lượt được trang bị bởi quan hệ thứ tự $\preccurlyeq_x$ và $\preccurlyeq_y$. Xác định $f: x \to y$ và $g: x \to y$ đều tăng. Gọi $A = \{a \in x \mid (g \circ f)(a) = a\}$, $B = \{b \in y \mid (f \circ g)(b) = b\}$ và trang bị trên chúng lần lượt các quan hệ thứ tự cảm sinh $\preccurlyeq_A = \preccurlyeq_x\!\!|_{A \times A}$ và $\preccurlyeq_B = \preccurlyeq_y\!\!|_{B \times B}$. Ngoài ra, xét quan hệ $F$ từ $A$ đến $B$, $G$ từ $B$ đến $A$ thỏa mãn \begin{equation*}
+\exercise Cho tập hợp $x$ và $y$ lần lượt được trang bị bởi quan hệ thứ tự $\preccurlyeq_x$ và $\preccurlyeq_y$. Xác định $f: x \to y$ và $g: y \to x$ đều tăng. Gọi $A = \{a \in x \mid (g \circ f)(a) = a\}$, $B = \{b \in y \mid (f \circ g)(b) = b\}$ và trang bị trên chúng lần lượt các quan hệ thứ tự cảm sinh $\preccurlyeq_A = \preccurlyeq_x\!\!|_{A \times A}$ và $\preccurlyeq_B = \preccurlyeq_y\!\!|_{B \times B}$. Ngoài ra, xét quan hệ $F$ từ $A$ đến $B$, $G$ từ $B$ đến $A$ thỏa mãn \begin{equation*}
    \forall a \in A, \forall b \in B, \begin{cases}
       a\;F\;b \iff f(a) = b \\
       b\;G\;a \iff g(b) = a
@@ -1872,7 +1872,7 @@ Gọi quan hệ thứ tự nghiêm ngặt cảm sinh từ $\preccurlyeq_A$ và $
    f(j) \in B
 \end{cases}$ (đã có $\forall a \in A, f(a) \in B$) cho nên $f(i) \preccurlyeq_B f(j)$. Theo định nghĩa $F$, $F(i) = f(i)$ và $F(j) = f(j)$ và từ đó, $F(i) \preccurlyeq_B F(j)$. 
 
-Giả thiết $i \prec_A j$ cũng dẫn đến $i \neq j$. Sử dụng tính chất đơn ánh của $F$, có $F(i) \neq F(j)$. Kết hợp với $F(i) \preccurlyeq F(j)$, suy ra \begin{equation*}
+Giả thiết $i \prec_A j$ cũng dẫn đến $i \neq j$. Sử dụng tính chất đơn ánh của $F$, có $F(i) \neq F(j)$. Kết hợp với $F(i) \preccurlyeq_B F(j)$, suy ra \begin{equation*}
    \forall i \in A, \forall j \in A, (i \prec_A j \implies F(i) \prec_B F(j)).
 \end{equation*}
 Vậy, $F$ tăng nghiêm ngặt. Tương tự, chúng ta cũng có $G$ tăng nghiêm ngặt.
@@ -1893,9 +1893,9 @@ Ngược lại, nếu $g$ tương thích với $\sim_x$ và $\sim_y$, định ng
 \end{equation*}
 
 Trước hết, chúng ta chứng minh $\phi$ là một ánh xạ. Với mọi $A \in \frac{x}{\sim_x}$, tồn tại $a \in A$ để $A = p(a)$ do $p$ toàn ánh. Vì $g$ có tập xác định là $x$ nên $B = (q\circ g)(a)$ được xác định. Do đó, \begin{equation*}
-   \forall A \in \frac{x}{\sim_x}, \exists b \in \frac{y}{\sim_y}, A\;\phi\;B,
+   \forall A \in \frac{x}{\sim_x}, \exists B \in \frac{y}{\sim_y}, A\;\phi\;B,
 \end{equation*}
-hay tập xác định của $\phi$ là $x$. Thêm vào đó, với một giá trị $A \in \frac{x}{\sim_x}$ nào đó, nếu chúng ta có $B$ và $C$ cùng thuộc $\frac{y}{\sim_y}$ sao cho $A\;\phi\;B$ và $A\;\phi\;C$ thì khi đó, do định nghĩa của $\phi$, tồn tại $a_1$, $a_2$ nằm trong $A$, $b$ nằm trong $B$ và $c$ nằm trong $C$ sao cho \begin{equation*}
+hay tập xác định của $\phi$ là $\frac{x}{\sim_x}$. Thêm vào đó, với một giá trị $A \in \frac{x}{\sim_x}$ nào đó, nếu chúng ta có $B$ và $C$ cùng thuộc $\frac{y}{\sim_y}$ sao cho $A\;\phi\;B$ và $A\;\phi\;C$ thì khi đó, do định nghĩa của $\phi$, tồn tại $a_1$, $a_2$ nằm trong $A$, $b$ nằm trong $B$ và $c$ nằm trong $C$ sao cho \begin{equation*}
    \begin{cases}
       A = p(a_1) = p(a_2) \\
       B = (q \circ g)(a_1) \\
@@ -1904,7 +1904,7 @@ hay tập xác định của $\phi$ là $x$. Thêm vào đó, với một giá t
 \end{equation*}
 Có $p(a_1) = p(a_2)$ nên $a_1$ và $a_2$ thuộc cùng một lớp tương đương. Do $g$ tương thích với $\sim_x$ và $\sim_y$, có $g(a_1) \sim_y g(a_2)$, và từ đó, $(q \circ g)(a_1) = (q \circ g)(a_2)$ hay $B = C$. Vậy, dễ thấy $\phi$ là một ánh xạ.
 
-Tiếp theo, với mọi $a \in x$, đặt $B = \phi(p(a))$. Từ định nghĩa $\phi$, tồn tại $z \in A$ sao cho $p(z) = p(a)$ và $B = (q \circ g)(z)$. Do $p(z) = p(a)$ nên $z \sim_x a$. Vì $g$ tương thích với $\sim_x$ và $\sim_y$, có $g(z) \sim_y g(a)$, và từ việc $q$ là toàn ánh chính tắc, $(q \circ g)(z) = (q \circ g)(a)$ hay $B = (q \circ g)(a)$. Kết hợp lại, chúng ta có \begin{equation*}
+Tiếp theo, với mọi $a \in x$, đặt $B = \phi(p(a))$. Từ định nghĩa $\phi$, tồn tại $z \in p(a)$ sao cho $p(z) = p(a)$ và $B = (q \circ g)(z)$. Do $p(z) = p(a)$ nên $z \sim_x a$. Vì $g$ tương thích với $\sim_x$ và $\sim_y$, có $g(z) \sim_y g(a)$, và từ việc $q$ là toàn ánh chính tắc, $(q \circ g)(z) = (q \circ g)(a)$ hay $B = (q \circ g)(a)$. Kết hợp lại, chúng ta có \begin{equation*}
    \forall a \in x, (\phi(p(a)) = (q \circ g)(a)).
 \end{equation*}
 
@@ -1930,7 +1930,7 @@ Dễ thấy $R_h$ là một quan hệ tương đương. Thật vậy, với mọ
    \end{cases} \implies h(x) = h(z)$, nên $\begin{cases}
       x\;R_h\;y \\
       y\;R_h\;z
-   \end{cases} \iff x\;R_h\;z$ (tính bắc cầu).
+   \end{cases} \implies x\;R_h\;z$ (tính bắc cầu).
 \end{itemize}
 Định nghĩa thêm quan hệ $=^*$ trong $\Imf(h)$ xác định bởi, 
 \begin{equation*}
@@ -1952,15 +1952,15 @@ Gọi $j: \Imf(h) \to B$ là đơn ánh chính tắc. Bởi vì $j \circ n^{-1} 
    j \circ n^{-1} \circ \tilde{h} \circ m = h.
 \end{equation*}
 
-Đặt $\hat{h} = n^{-1} \circ \tilde{h}$. Quan sát được rằng $h$ có thể được viết lại dưới dạng $h = j \circ \hat{h} \circ m$. Hãy gọi thêm một hàm $H: \frac{A}{R_h} \to \Imf(h)$ cũng thoả mãn $h = j \circ H \circ m$. Xét $p \in \frac{A}{R_h}$. Vì $m$ là toàn ánh chính tắc nên tồn tại $q$ để $p = m(q)$. Quan sát:
+Đặt $\hat{h} = n^{-1} \circ \tilde{h}$. Quan sát được rằng $h$ có thể được viết lại dưới dạng $h = j \circ \hat{h} \circ m$. Hãy gọi thêm một hàm $H: \frac{A}{R_h} \to \Imf(h)$ cũng thỏa mãn $h = j \circ H \circ m$. Xét $p \in \frac{A}{R_h}$. Vì $m$ là toàn ánh chính tắc nên tồn tại $q$ để $p = m(q)$. Quan sát:
 \begin{itemize}
    \item $h(q) = (j \circ H \circ m)(q) = (H \circ m)(q) = H(m(q)) = H(p)$, và
    \item $h(q) = (j \circ \hat{h} \circ m)(q) = \hat{h}(p)$.
 \end{itemize}  
 Vậy $\forall p \in \frac{A}{R_h}, H(p) = \hat{h}(p)$. Do đó, $H = \hat{h}$. Chúng ta có được cách viết $h = j \circ \hat{h} \circ m$ là duy nhất.
 
-Hãy xem xét $\tilde{h}$ có tính chất đặc biệt nào không. Trước hết, từ những gì chúng ta đã nghiên cứu về tính tương thích, với mọi $X \in \frac A{R_h}$ và $Y \in \frac{\Imf(h)}{=^*}$, $Y = \tilde{h}(X)$ khi và chỉ khi tồn tại $x \in X$ và $y \in Y$ sao cho $X = m(x)$ và $Y = (n \circ h)(y)$. Với mọi $X_1$ và $X_2$, nếu chúng thoả mãn $\tilde{h}(X_1) = \tilde{h}(X_2)$, tồn tại $x_1$ và $x_2$ cùng thuộc $A$ để  $X_1 = m(x_1)$ và $X_2 = m(x_2)$. Khi đó, \begin{equation*}
-   (h \circ m)(x_1) = (h \circ m)(x_2).
+Hãy xem xét $\tilde{h}$ có tính chất đặc biệt nào không. Trước hết, từ những gì chúng ta đã nghiên cứu về tính tương thích, với mọi $X \in \frac A{R_h}$ và $Y \in \frac{\Imf(h)}{=^*}$, $Y = \tilde{h}(X)$ khi và chỉ khi tồn tại $x \in X$ và $y \in Y$ sao cho $X = m(x)$ và $Y = (n \circ h)(x)$. Với mọi $X_1$ và $X_2$, nếu chúng thỏa mãn $\tilde{h}(X_1) = \tilde{h}(X_2)$, tồn tại $x_1$ và $x_2$ cùng thuộc $A$ để  $X_1 = m(x_1)$ và $X_2 = m(x_2)$. Khi đó, \begin{equation*}
+   (\tilde{h} \circ m)(x_1) = (\tilde{h} \circ m)(x_2).
 \end{equation*}
 Do \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tch1.7}, $(n \circ h)(x_1) = (n \circ h)(x_2)$. Vì $n$ song ánh nên $h(x_1) = h(x_2)$. Theo định nghĩa của quan hệ $R_h$, điều này có nghĩa là $x_1\;R_h\;x_2$, kéo theo hai lớp tương đương của chúng trùng nhau:
 \begin{center}
@@ -1968,9 +1968,9 @@ Do \eqref{eq:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:tch1.7}, $(n \circ h)(x_1)
 \end{center}
 Vì vậy, $\forall X_1, \forall X_2, \left(\tilde{h}(X_1) = \tilde{h}(X_2) \implies X_1 = X_2\right)$. $\tilde{h}$ là đơn ánh.
 
-Lấy một phần tử $Z \in \frac{\Imf(h)}{=^*}$ bất kì. Do $n: \Imf(h) \to \frac{\Imf(h)}{=^*}$ là toàn ánh, tồn tại $z \in \Imf(h)$ sao cho $z = n(Z)$. Đồng thời, tồn tại $\& \in A$ sao cho $z = h(\&)$. Chọn $V = m(\&)$, có
+Lấy một phần tử $Z \in \frac{\Imf(h)}{=^*}$ bất kì. Do $n: \Imf(h) \to \frac{\Imf(h)}{=^*}$ là toàn ánh, tồn tại $z \in \Imf(h)$ sao cho $Z = n(z)$. Đồng thời, tồn tại $u \in A$ sao cho $z = h(u)$. Chọn $V = m(u)$, có
 \begin{equation*}
-   \tilde{h}(V) = (\tilde{h} \circ m)(\&) = (n \circ h)(\&) = n(z) = Z.
+   \tilde{h}(V) = (\tilde{h} \circ m)(u) = (n \circ h)(u) = n(z) = Z.
 \end{equation*}
 Điều này chứng tỏ với mọi $Z \in \frac{\Imf(h)}{=^*}$, luôn tồn tại $V^* \in \frac{A}{R_h}$ để $\tilde{h}(V^*) = Z$. Do đó, $\tilde{h}$ toàn ánh.
 
@@ -1979,7 +1979,7 @@ Từ các kết quả trên, $\tilde{h}$ là một song ánh. Bổ sung thêm $n
 Nếu bạn đọc đã lướt qua phần vừa rồi nhưng vẫn muốn biết ý nghĩa của toàn bộ lập luận ở trên, chúng ta vừa khẳng định rằng mọi ánh xạ $h$ đều có thể viết lại dưới dạng \begin{equation*}
    h = j \circ \hat{h} \circ m
 \end{equation*}
-với $m$ là đơn ánh chính tắc, $j$ là toàn ánh chính tắc, và $\hat{h}$ là song ánh chính tắc. Thêm vào đó, cách biểu diễn này là duy nhất, và có tên gọi là \defText{biểu diễn phân tích chính tắc} (hoặc \defText{dạng phân tích chính tắc}) của một ánh xạ.
+với $m$ là toàn ánh chính tắc, $j$ là đơn ánh chính tắc, và $\hat{h}$ là song ánh chính tắc. Thêm vào đó, cách biểu diễn này là duy nhất, và có tên gọi là \defText{biểu diễn phân tích chính tắc} (hoặc \defText{dạng phân tích chính tắc}) của một ánh xạ.
 
 \exercise Cho $A$, $B$, $C$ là tập hợp. Gọi $R$, $S$, $T$, theo thứ tự, là các quan hệ tương đương lần lượt trong $A$, trong $B$, trong $C$. Gọi $f: A \to B$ là ánh xạ tương thích với $R$ và $S$, $g:B \to C$ là ánh xạ tương thích với $S$ và $T$. Chứng minh rằng $g \circ f$ tương thích với $R$ và $T$ và $\widetilde{g \circ f} = \tilde{g} \circ \tilde{f}$.
 

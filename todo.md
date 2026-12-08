@@ -25,7 +25,7 @@
 - [ ] **`day.tex` (dòng 145--163)**: Hoàn thiện đề bài ý 2 đang dừng ở chữ *"Chứng minh rằng"* (dòng 160) và viết lời giải đầy đủ cho **Bài tập 3** (tính đơn điệu của dãy $(D(n))$, $(T(n))$ và quan hệ $D(n) \subseteq T(n)$).
 
 #### 3. Chỉnh sửa lỗi toán học, lỗ hổng lập luận và nhầm kí hiệu theo từng tệp
-- [ ] **`anh_xa.tex`**:
+- [x] **`anh_xa.tex`**:
    - Dòng 146: Sửa `x = A` thành `x \in A`.
    - **Dòng 213 (Lỗi sai kiểu tập hợp trong đề bài)**: Sửa $x \in \mathfrak{P}(A) \times (A \times B)$ thành $x \in \mathfrak{P}(A) \times \mathfrak{P}(A \times B)$ (vì $z \in B^y \subseteq \mathfrak{P}(A \times B)$). Trong lời giải bài này: dòng 242 sửa thành $a_g, a_h \in \mathfrak{P}(A)$ và $b_g \in B^{a_g}, b_h \in B^{a_h}$; dòng 288 bỏ lối viết vòng lặp giả sử $k \in P_{li}$ trước khi chứng minh $k$ cực đại; dòng 310--312 sửa nhầm tên ánh xạ $w$ thành $v$.
    - Dòng 457--462: Sửa nhầm lẫn giữa $A, B$ với $x, y$ và sửa tập đích của $g \circ f$ từ $B$ thành $A$.

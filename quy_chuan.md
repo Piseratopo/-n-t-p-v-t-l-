@@ -22,6 +22,7 @@ Tài liệu "PFÉIV" cần được viết theo quy chuẩn chính tả như sau
 - Kí hiệu số bằng hàm `num{}` từ thư viện `sinunitx`. Trong trường hợp cần viết số thập phân mà không dùng được hàm `num{}`, đặt dấu phẩy trong ngoặc kép như trong $1{,}23$ (`1{,}23`).
 - Kí hiệu tập hợp bằng kiểu liệt kê phần tử hay viết bộ số thì phân cách các phần tử bằng dấu `;`, kể cả các phần tử có phải là số hay không. Ví dụ: tập hợp $\left\{0; 1; 2\right\}$ hay bộ số $\left(a; b; c\right)$.
 - Không viết dấu $\pm$ (`\pm`) hay $\mp$ (`\mp`).
+- Khi có nhiều phần tử $y$ và $z$ cùng thuộc $x$, có thể viết bằng lời ngắn gọn "$y$, $z$ thuộc $x$" hoặc tách làm hai mệnh đề. Có thể làm cách khác, nhưng không bao giờ được viết $y, z \in x$.
 - Khi viết bản thân hàm số, dùng nguyên tên hàm $f$ thay vì $f(x)$. Khi viết giá trị của hàm số thì dùng $f(x)$ thay vì $f$.
 - Khi viết tọa độ của điểm trên đồ thị, luôn viết tọa độ trong dấu ngoặc đơn, kể cả khi trong tọa độ chỉ có 1 phần tử. Ví dụ: $(1)$, $(2; 3)$, $(4; 5; 6)$.
 - Không chồng dấu kéo theo ($\implies$) hay dấu đẳng giá ($\iff$). Dưới đây là một ví dụ về cách viết bị cấm 
