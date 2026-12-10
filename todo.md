@@ -40,11 +40,10 @@
    - Dòng 1712--1757: Thay $\preccurlyeq, \prec$ ở tập đích $B$ bằng $\leq, <$ theo đúng đề bài; dòng 1746 sửa chú thích `định luật Đờ Moóc-gan` thành `tính chất phân phối`.
    - **Dòng 1838 (Lỗi đề bài)**: Sửa $g: x \to y$ thành $g: y \to x$.
    - **Dòng 1889--1979 (Tiểu mục Phân tích chính tắc)**: Dòng 1893--1894 sửa `\exists b` $\to$ `\exists B` và tập xác định của $\phi$ là $\frac{x}{\sim_x}$ (không phải $x$); dòng 1930 sửa `\iff` $\to$ `\implies`; dòng 1959 sửa `(n \circ h)(y)` $\to$ `(n \circ h)(x)`; dòng 1960 sửa `(h \circ m)` $\to$ `(\tilde{h} \circ m)`; dòng 1968 sửa `z = n(Z)` $\to$ `Z = n(z)` (và đổi kí hiệu biến `\&`); **dòng 1979 sửa kết luận bị đảo ngược**: $m$ là **toàn ánh chính tắc** và $j$ là **đơn ánh chính tắc**.
-- [ ] **`tien_de_thay_the.tex`**:
-   - Dòng 7--10 & 36--38: Nêu điều kiện biến $y$ không tự do trong $\hamNom(a)$, và làm rõ lược đồ thay thế áp dụng cho vị từ dạng hàm $\forall a \in x, \exists! b, Q(a; b)$ (có thể chứa tham số).
+- [x] **`tien_de_thay_the.tex`**:
    - Dòng 40--47: Bổ sung $a \in A$ ở dòng 41 và $b \in A$ ở dòng 43 để suy ra $B \subseteq A$ và thu được $\forall a, (a \in B \iff a \in A \land V(a))$.
-- [ ] **`tien_de_vo_han.tex`**:
-   - Dòng 28: Giải thích ngắn $S \cap T = \bigcap \{S; T\}$ là tập quy nạp và chốt khẳng định tập quy nạp nhỏ nhất $\mathcal{M}$ là **duy nhất** (không phụ thuộc vào cách chọn $S$).
+- [x] **`tien_de_vo_han.tex`**:
+   - Dòng 28: Giải thích ngắn $S \cap T = \bigcap \{S; T\}$ là tập quy nạp và chốt khẳng định tập quy nạp nhỏ nhất $\mathcal{M}$ là **duy nhất** (không phụ thuộc vào cách chọn $S$) (đặt tập thứ hai là \mNom).
 - [ ] **`ho.tex` (chi tiết rà soát bài tập & lí thuyết phần Họ)**:
    - Dòng 14--31: Bổ sung mệnh đề tương thích $\bigcup_{i \in I} f(i) = \bigcup \Imf(f)$ và (khi $I \neq \varnothing$) $\bigcap_{i \in I} f(i) = \bigcap \Imf(f)$, kèm lưu ý phân biệt $\bigcap_{i \in \varnothing} f(i) = x$ với $\bigcap \varnothing = \varnothing$.
    - Dòng 62 & 66 (Bài 1): Đổi *"ngẫu nhiên"* thành *"tùy ý"* (dòng 62); đồng nhất biến chỉ số $j \to i$ ở dòng 66.
