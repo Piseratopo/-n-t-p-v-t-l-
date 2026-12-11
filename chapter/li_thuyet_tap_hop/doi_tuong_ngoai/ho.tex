@@ -5,11 +5,11 @@ f: I & \to & x\\
    a & \mapsto & f(a) 
 \end{array}$ thì chúng ta kí hiệu họ phần tử này là $\defMath{(f(i))_{i \in I}}$, và tập nguồn $I$ được gọi là \defText{tập chỉ số} của họ phần tử đó. Ứng với một $i \in I$ là một giá trị $f(i) \in x$, khi này $i$ được gọi là \defText{chỉ số} hoặc \defText{nhãn}. Trong một số tài liệu khác, bạn đọc có thể gặp cách viết tắt $f_i$ thay cho $f(i)$, nhưng trong tài liệu này, chúng ta sẽ luôn ưu tiên cách viết $f(i)$ để thể hiện đúng bản chất ánh xạ của họ. Nếu $J$ là một tập con của $I$, chúng ta có thể xác định ra một \defText{họ con} thông qua ánh xạ thu hẹp $f|_J$. 
 
-Xét một trường hợp khi $I$ là tập con của $A$, gọi $j$ là đơn ánh chính tắc từ $I$ đến $A$. Khi đó, chúng ta có thể xác định được họ $(j(i))_{i \in I}$. Để ý rằng,
+Xét một trường hợp khi $I$ là tập con của $A$, gọi $j$ là đơn ánh chính tắc từ $I$ đến $A$. Khi đó, chúng ta có thể xác định được họ $(j(i))_{i \in I}$. Đồ thị của $j$, nhắc lại, là
 \begin{equation*}
-   \defMath{(j(i))_{i \in I} = \mathcal{G}(j) = (i)_{i \in I}},
+   \mathcal{G}(j) = \{(i; j(i)) \mid i \in I\}.
 \end{equation*}
-với sự nhắc lại $\mathcal{G}(j)$ là đồ thị của $j$. Họ này được gọi là \defText{họ chính tắc} của $j$.
+Vì $j$ là đơn ánh chính tắc nên $j(i) = i$ với mọi $i \in I$, do đó $\mathcal{G}(j) = \{(i; i) \mid i \in I\}$. Họ $(j(i))_{i \in I}$ lúc này trùng với họ $(i)_{i \in I}$, gọi là \defText{họ chính tắc} của $j$.
 
 Dưới đây là định nghĩa của một số các cách viết quen thuộc. Cho $x$ là một tập hợp. Một họ $(f(i))_{i \in I}$ được xác định trong đó $\forall i \in I, f(i) \in \mathfrak{P}(x)$. Khi đó, \begin{itemize}
    \item \defText{hợp của họ}, kí hiệu là $\defMath{\bigcup_{i \in I}f(i)}$, được định nghĩa bởi $$
@@ -29,6 +29,16 @@ Như thế, theo định nghĩa này, với mọi $y \in x$, chúng ta có khẳ
 \begin{center}
    $\defMath{\bigcup_{i \in \varnothing}f(i) = \varnothing}$ và $\defMath{\bigcap_{i \in \varnothing}f(i) = x}$.
 \end{center}
+
+Các định nghĩa này gần như tương đồng với hợp và giao tổng quát: vì $\Imf(f) = \{f(i) \mid i \in I\}$ nên
+\begin{equation*}
+   \bigcup_{i \in I} f(i) = \bigcup \Imf(f).
+\end{equation*}
+Nếu $I \neq \varnothing$ thì $\Imf(f) \neq \varnothing$, và
+\begin{equation*}
+   \bigcap_{i \in I} f(i) = \bigcap \Imf(f).
+\end{equation*}
+Cần phân biệt khi $I = \varnothing$: theo quy ước với tập nền $x$ ở trên, $\bigcap_{i \in \varnothing} f(i) = x$, trong khi $\bigcap \Imf(f) = \bigcap \varnothing = \varnothing$.
 
 Gọi $F = \bigcup_{i \in I}f(i)$. Chúng ta gọi \defText{tích Đề-các} của họ $(f(i))_{i \in I}$ là tập hợp
 $$
@@ -59,11 +69,11 @@ Với mọi $\lambda \in L$, $l(\lambda)$ được xác định duy nhất và l
    \bigcup_{i \in I} A(i) \subseteq \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right).
 \end{equation*}
 
-Xem xét quan hệ bao hàm ngược lại, lấy $a \in \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$ ngẫu nhiên. Khi đó, tồn tại $\lambda \in L$ sao cho $a \in \bigcup_{i \in l(\lambda)} A(i)$. Suy ra, tồn tại $j \in l(\lambda)$ sao cho $a \in A(j)$. Vì $l(\lambda) \subseteq I$ nên $j$ cũng thuộc $I$, dẫn đến $a \in \bigcup_{i \in I} A(i)$. Và, qua đó, \begin{equation*}
+Xem xét quan hệ bao hàm ngược lại, lấy $a \in \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$ tùy ý. Khi đó, tồn tại $\lambda \in L$ sao cho $a \in \bigcup_{i \in l(\lambda)} A(i)$. Suy ra, tồn tại $j \in l(\lambda)$ sao cho $a \in A(j)$. Vì $l(\lambda) \subseteq I$ nên $j$ cũng thuộc $I$, dẫn đến $a \in \bigcup_{i \in I} A(i)$. Và, qua đó, \begin{equation*}
    \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right) \subseteq \bigcup_{i \in I} A(i).
 \end{equation*} 
 
-Kết hợp hai chiều, chúng ta có $\bigcup_{i \in I} A(i) = \bigcup_{\lambda \in L} \left(\bigcup_{j \in l(\lambda)} A(j)\right)$. Điều phải chứng minh.
+Kết hợp hai chiều, chúng ta có $\bigcup_{i \in I} A(i) = \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$. Điều phải chứng minh.
 
 \stepSubexercise Hãy cho rằng $a \in \bigcap_{i \in I} A(i)$. Khi đó, chúng ta có $a \in x$ và $\forall i \in I, a \in A(i)$.
 Vì với mọi $\lambda \in L$, $l(\lambda)$ là tập con của $I$, cho nên $$\forall i \in l(\lambda), a \in A(i).$$
@@ -78,7 +88,7 @@ $$
 
 Kết hợp hai chiều, dễ dàng có được điều phải chứng minh.
 
-\exercise Cho tập hợp $x$, $M$ là một tập con của $x$, $A$ và $B$ đều là ánh xạ từ $I$ đến $\mathfrak{P}(x)$. Chứng minh rằng
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:ba_goi_va_giao] Cho tập hợp $x$, $M$ là một tập con của $x$, $A$ và $B$ đều là ánh xạ từ $I$ đến $\mathfrak{P}(x)$. Chứng minh rằng
 \begin{enumerate}
    \item $x \setminus \left(\bigcup_{i \in I}A(i)\right) = \bigcap_{i \in I}(x \setminus A(i))$;
    \item $x \setminus \left(\bigcap_{i \in I}A(i)\right) = \bigcup_{i \in I}(x \setminus A(i))$;
@@ -261,7 +271,7 @@ Kết hợp lại, quan hệ đẳng giá đã được chứng minh. Từ đó,
    e \in \bigcap_{k \in K} D(k) &\iff e \in x \land \forall i, \forall j, \left( \left(\neg i \in I \lor e \in A(i)\right) \lor \left(\neg j \in J \lor e \in B(j)\right) \right); \\
    e \in \bigcap_{k \in K} D(k) &\iff e \in x \land \left(\forall i, \left(\neg i \in I \lor e \in A(i)\right) \lor \forall j, \left(\neg j \in J \lor e \in B(j)\right) \right) \\
    &\qquad\coloringCrimson{\left(\forall i, \forall j, (U(i) \lor V(j)) \iff \forall i, U(i) \lor \forall j, V(j)\right)}; \\
-   e \in \bigcap_{k \in K} D(k) &\iff e \in x \land \forall i, \left(\neg i \in I \lor e \in A(i)\right) \lor e \in x \land \forall j, \left(\neg j \in J \lor e \in B(j)\right); \\
+   e \in \bigcap_{k \in K} D(k) &\iff \left(e \in x \land \forall i, \left(\neg i \in I \lor e \in A(i)\right)\right) \lor \left(e \in x \land \forall j, \left(\neg j \in J \lor e \in B(j)\right)\right); \\
    e \in \bigcap_{k \in K} D(k) &\iff e \in \bigcap_{i \in I} A(i) \lor e \in \bigcap_{j \in J} B(j); \\
    e \in \bigcap_{k \in K} D(k) &\iff e \in \left(\bigcap_{i \in I} A(i)\right) \cup \left(\bigcap_{j \in J} B(j)\right).
 \end{align*}
@@ -294,10 +304,13 @@ Bây giờ, giả thiết rằng $c \in R\left[\bigcup_{i \in I} m(i)\right]$. K
 \end{align*}
 $d$ không xuất hiện trong ``$c \in R[m(i)]$'' nên có khẳng định $\exists i \in I, c \in R[m(i)]$, dẫn đến $c \in \bigcup_{i \in I} R[m(i)]$. Vì vậy, $R\left[\bigcup_{i \in I} m(i)\right] = \bigcup_{i \in I} R[m(i)]$.
 
-Cuối cùng, hãy cho $c \in R\left[\bigcap_{i \in I} m(i)\right]$. Khi này, có $c \in B$ và tồn tại $d \in \bigcap_{i \in I}m(i)$ sao cho $d\;R\;c$. Từ đó, chúng ta có $\forall i \in I, d \in m(i) \land d\;R\;c$. Vì $d\;R\;c \implies \forall i \in I, d\;R\;c$ nên từ $\forall i \in I, d \in m(i) \land d\;R\;c$ suy ra được $\forall i \in I, (d \in m(i) \land d\;R\;c).$
-Từ đó, $\forall i \in I, c \in R[m(i)]$. Kết hợp với $c \in B$ để có $c \in \bigcap_{i \in I} R[m(i)]$. Qua đó, $R\left[\bigcap_{i \in I} m(i)\right]\subseteq \bigcap_{i \in I} R[m(i)]$. Chúng ta có điều phải chứng minh.
+Cuối cùng, hãy cho $c \in R\left[\bigcap_{i \in I} m(i)\right]$. Khi này, có $c \in B$ và tồn tại $d \in \bigcap_{i \in I}m(i)$ sao cho $d\;R\;c$. Từ đó, chúng ta có $\forall i \in I, d \in m(i)$ và $d\;R\;c$. Với mỗi $i \in I$, từ $d \in m(i)$ và $d\;R\;c$ suy ra $\exists d' \in m(i), d'\;R\;c$, tức là $c \in R[m(i)]$. Nói cách khác,
+\begin{equation*}
+   \forall i, \left(i \in I \implies d \in m(i) \land d\;R\;c\right) \implies \forall i, \left(i \in I \implies \exists d' \in m(i), d'\;R\;c\right).
+\end{equation*}
+Do đó, $\forall i \in I, c \in R[m(i)]$. Kết hợp với $c \in B$ để có $c \in \bigcap_{i \in I} R[m(i)]$. Qua đó, $R\left[\bigcap_{i \in I} m(i)\right]\subseteq \bigcap_{i \in I} R[m(i)]$. Chúng ta có điều phải chứng minh.
 
-\exercise Cho $A$ và $B$ là tập hợp, $f : A \to B$ là toàn ánh. Chứng minh rằng, nếu tập ảnh $\Imf(m)$ của họ $(m(i))_{i \in I}$ là một phân hoạch của $B$, thì tập ảnh $\Imf(H)$ của họ $H = \left(f^{-1}[m(i)]\right)_{i \in I}$ là một phân hoạch của $A$.
+\exercise Cho $A$ và $B$ là tập hợp, $f : A \to B$ là toàn ánh. Chứng minh rằng, nếu tập ảnh $\Imf(m)$ của họ $(m(i))_{i \in I}$, với $m: I \to \mathfrak{P}(B)$, là một phân hoạch của $B$, thì tập ảnh $\Imf(H)$ của họ $H = \left(f^{-1}[m(i)]\right)_{i \in I}$ là một phân hoạch của $A$.
 
 \solution 
 
@@ -390,7 +403,7 @@ Sử dụng quy tắc chia trường hợp, chúng ta dễ dàng có những án
 \end{align*}
 
 
-\exercise Cho tập hợp $x$ và $A$ là ánh xạ từ $I$ đến $\mathfrak{P}(x)$. Gọi $B$ và $C$ đồng thời là ánh xạ với cùng tập nguồn tập nguồn và tập đích với $A$. Biết rằng, $
+\exercise Cho tập hợp $x$ và $A$ là ánh xạ từ $I$ đến $\mathfrak{P}(x)$. Gọi $B$ và $C$ đồng thời là ánh xạ với cùng tập nguồn và tập đích với $A$. Biết rằng, $
    \forall i \in I, \begin{cases}
       B(i) \subseteq A(i) \\
       C(i) \subseteq A(i)
@@ -405,7 +418,7 @@ $. Chứng minh rằng
 
 \solution 
 
-\resetSubexercise Đặt $F = \bigcup_{i \in I}A(i)$ và $G = \bigcup_{i \in I}B(i)$. Từ giả thiết $\forall i \in I, B(i) \subseteq A(i)$, có $G \subseteq F$. Xét $b$ bất kì thuộc $\prod_{i \in I}B(i)$, từ định nghĩa tích Đề-các, $b \in G^I$ và $\forall i \in I, b(i) \in B(i)$. Sử dụng $G \subseteq F$, dễ thấy có thể coi như $b: I \to F$ là một thác triển của $b: I \to G$, suy ra, $b \in F^I$. Hơn nữa, kết hợp $\forall i \in I, b(i) \in B(i)$ với $\forall i \in I, B(i) \subseteq A(i)$, chúng ta có $\forall i \in I, b(i) \in A(i)$. Do đó, $b \in \prod_{i \in I}A(i)$. Qua đó, chúng ta có được $\prod_{i \in I}B(i) \subseteq \prod_{i \in I}A(i)$, tức điều phải chứng minh.
+\resetSubexercise Đặt $F = \bigcup_{i \in I}A(i)$ và $G = \bigcup_{i \in I}B(i)$. Từ giả thiết $\forall i \in I, B(i) \subseteq A(i)$, theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:ba_goi_va_giao} chúng ta có $G \subseteq F$. Xét $b$ bất kì thuộc $\prod_{i \in I}B(i)$, từ định nghĩa tích Đề-các, $b \in G^I$ và $\forall i \in I, b(i) \in B(i)$. Vì $G \subseteq F$, ánh xạ nhúng chính tắc $\mathrm{i}_{G; F}: G \to F$ thỏa mãn $\mathrm{i}_{G; F} \circ b = b$; do đó, có thể mở rộng tập đích để xem $b: I \to F$, suy ra $b \in F^I$. Hơn nữa, kết hợp $\forall i \in I, b(i) \in B(i)$ với $\forall i \in I, B(i) \subseteq A(i)$, chúng ta có $\forall i \in I, b(i) \in A(i)$. Do đó, $b \in \prod_{i \in I}A(i)$. Qua đó, chúng ta có được $\prod_{i \in I}B(i) \subseteq \prod_{i \in I}A(i)$, tức điều phải chứng minh.
 
 \stepSubexercise Với mọi $i \in I$, $B(i)$ và $C(i)$ đều xác định duy nhất. Cho nên, tồn tại một và chỉ một $B(i) \cap C(i)$ ứng với mỗi $i$. Vì thế, $\left(B(i) \cap C(i)\right)_{i \in I}$ được định nghĩa tốt. Đặt $\mathcal{F} = \bigcup_{i \in I}(B(i) \cap C(i))$.
 

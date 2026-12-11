@@ -86,13 +86,6 @@ Do đó,
 
 Vậy, $g$ xác định một ánh xạ, thường được kí hiệu là $\defMath{f|_A}$ và được gọi là \defText{ánh xạ cảm sinh} (hay \defText{ánh xạ thu hẹp}) từ $x$ xuống $A$, và ngược lại, $f$ là một \defText{ánh xạ thác triển} (hay \defText{ánh xạ mở rộng}) của $f|_A$ từ $A$ ra $x$.
 
-Vì ánh xạ $f: x \to y$ cũng là một quan hệ từ $x$ sang $y$, kí hiệu ảnh thuận và tạo ảnh của quan hệ được áp dụng nguyên vẹn. Với $A$ là tập con của $x$ và $B$ là tập con của $y$,
-\begin{align*}
-   \defMath{f[A]} \;&\defMath{= \Imf\left(f|_{A \times y}\right) = \Imf\left(f|_A\right) = \{b \in y \mid \exists a \in A, b = f(a)\}}, \\
-   \defMath{f^{-1}[B]} \;&\defMath{= \Imf\left(f^{-1}|_{B \times x}\right) = \{a \in x \mid f(a) \in B\}}.
-\end{align*}
-Chúng ta có $f[\{a\}] = \{f(a)\}$ với mọi $a \in x$, và $f[x] = \Imf(f)$. Để ý rằng $f(A)$ chỉ có nghĩa khi $A$ là một phần tử của $x$, còn $f[A]$ là tập ảnh của cả tập con $A$. Hơn nữa, cần phải phân biệt $f^{-1}[B]$ với giá trị $f^{-1}(b)$: tập $f^{-1}[B]$ luôn xác định, kể cả khi $f$ không song ánh, vì quan hệ ngược $f^{-1}$ luôn tồn tại; trong khi đó, $f^{-1}$ chỉ là một ánh xạ (để có thể viết $f^{-1}(b)$) khi $f$ song ánh.
-
 Cuối cùng, xét $y$ là một tập con của $x$ và một ánh xạ $f: x \to x$. $y$ được gọi là \defText{ổn định} đối với $f$ khi và chỉ khi \begin{equation*}
    \defMath{\forall z \in y, f(z) \in y}.
 \end{equation*}

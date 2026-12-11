@@ -671,12 +671,12 @@ Có nhân hai tập hợp thì cũng có thể chia hai tập hợp. Nếu $R$ l
    \defMath{x/R = \frac{x}{R} = \big\{y \in \mathfrak{P}(x)\;\big|\;\exists z \in x, y = [z]_R\big\}}.
 \end{equation*}
 
-\exercise Gọi $R$ là một quan hệ từ tập hợp $x$ sang tập hợp $y$. Gọi $u \in \mathfrak{P}(x)$ và $v \in \mathfrak{P}(y)$. Xây dựng quan hệ cảm sinh $R|_{u \times v}$. Chứng minh rằng
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh] Gọi $R$ là một quan hệ từ tập hợp $x$ sang tập hợp $y$. Gọi $u \in \mathfrak{P}(x)$ và $v \in \mathfrak{P}(y)$. Xây dựng quan hệ cảm sinh $R|_{u \times v}$. Chứng minh rằng
 \begin{equation*}
    R|_{u \times v} = R \cap (u \times v).
 \end{equation*}
 
-\solution
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh]
 
 Trước hết, quan hệ cảm sinh $R|_{u \times v}$ bởi quan hệ $R$ từ $x$ sang $y$ là một quan hệ từ $u$ sang $v$, nghĩa là $R|_{u \times v} \subseteq u \times v$.
    
@@ -702,7 +702,7 @@ Như vậy, trong mọi trường hợp, chúng ta luôn có
 \end{equation*}
 Từ đó, $R|_{u \times v} = R \cap (u \times v).$ Đây chính là điều phải chứng minh.
 
-\exercise Cho $x$ và $y$ là các tập hợp và $R$ là quan hệ từ $x$ sang $y$. Gọi $A, B$ cùng thuộc $\mathfrak{P}(x)$ và $C, D$ cùng thuộc $\mathfrak{P}(y)$. Chứng minh rằng
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh] Cho $x$ và $y$ là các tập hợp và $R$ là quan hệ từ $x$ sang $y$. Gọi $A, B$ cùng thuộc $\mathfrak{P}(x)$ và $C, D$ cùng thuộc $\mathfrak{P}(y)$. Chứng minh rằng
 \begin{enumerate}
    \item $A \subseteq B \implies \begin{cases}
       \Dom\left(R|_{A \times y}\right) \subseteq \Dom\left(R|_{B \times y}\right) \\
@@ -730,9 +730,9 @@ Từ đó, $R|_{u \times v} = R \cap (u \times v).$ Đây chính là điều ph�
    \item $\Imf\left(R|_{x \times (C \vartriangle D)}\right) = \Imf\left(R|_{x \times C}\right) \vartriangle \Imf\left(R|_{x \times D}\right)$.
 \end{enumerate}
    
-\solution
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh]
 
-\resetSubexercise Giả sử $A \subseteq B$. Xét phần tử $a \in \Dom\left(R|_{A \times y}\right)$, theo định nghĩa của tập xác định, tồn tại phần tử $b \in y$ sao cho bộ $(a; b) \in R|_{A \times y}$. Vì $R|_{A \times y} = R \cap (A \times y)$ nên chúng ta có $(a; b) \in R$ và $a \in A$. Do giả thiết $A \subseteq B$ kéo theo $a \in B$, dẫn đến bộ $(a; b) \in B \times y$. Từ đó, chúng ta có
+\resetSubexercise Giả sử $A \subseteq B$. Xét phần tử $a \in \Dom\left(R|_{A \times y}\right)$, theo định nghĩa của tập xác định, tồn tại phần tử $b \in y$ sao cho bộ $(a; b) \in R|_{A \times y}$. Vì $R|_{A \times y} = R \cap (A \times y)$ theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh} nên chúng ta có $(a; b) \in R$ và $a \in A$. Do giả thiết $A \subseteq B$ kéo theo $a \in B$, dẫn đến bộ $(a; b) \in B \times y$. Từ đó, chúng ta có
 \begin{equation*}
    (a; b) \in R \cap (B \times y)
 \end{equation*}
@@ -853,7 +853,7 @@ Chúng ta đã chứng minh được hệ quả đã được đưa ra. Sử d�
    \Dom\left(R|_{v\times y}\right) = \Dom(R) \cap v \\
    \Imf\left(R|_{x \times w}\right) = \Imf(R) \cap w
 \end{cases}.$$
-Thật vậy, với mọi $a$, 
+Thật vậy, theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh} và định nghĩa tập xác định, với mọi $a$, 
 \begin{align*}
    a \in \Dom\left(R|_{v\times y}\right) &\iff \exists b \in y, (a; b) \in R \cap (v \times y); \\
    a \in \Dom\left(R|_{v\times y}\right) &\iff \exists b \in y, \begin{cases}
@@ -950,7 +950,7 @@ Từ đó, dễ thấy điều phải chứng minh.
       (a; b) \in R \land a \in A \setminus B \equationexplanation{cụ thể hoá và tồn tại hoá}; \\
    a \in \Dom\left(R|_{(A \setminus B) \times y}\right) &\implies \exists b \in y, (a; b) \in R \land a \in A \land a \notin B.
 \end{align*}
-Từ $\exists b \in y, (a; b) \in R$ và $a \in A$, suy ra được $\exists b \in y, (a; b) \in R \cap (A \times y)$ --- tương đương với $a \in \Dom\left(R|_{A \times y}\right)$. Ngoài ra, với mọi $a$, $a \notin B$ kéo theo $\forall b \in y, a \notin B$. Chúng ta có $\nexists b \in y, (a; b) \in R \cap (B \times y)$, tức là $a$ không bao giờ thuộc $\Dom\left(R|_{B \times y}\right)$ nếu $a \notin B$. Qua đó, sử dụng các kết quả của giải tích vị từ, suy ra được \begin{equation*}
+Từ $\exists b \in y, (a; b) \in R$ và $a \in A$, suy ra được $\exists b \in y, (a; b) \in R \cap (A \times y)$ --- tương đương với $a \in \Dom\left(R|_{A \times y}\right)$. Ngoài ra, $(a; b) \in B \times y$ kéo theo $a \in B$. Vì vậy, khi $a \notin B$ thì không tồn tại $b \in y$ sao cho $(a; b) \in R \cap (B \times y)$, tức là $a \notin \Dom\left(R|_{B \times y}\right)$. Qua đó, sử dụng các kết quả của giải tích vị từ, suy ra được \begin{equation*}
    a \in \Dom\left(R|_{(A \setminus B) \times y}\right) \implies a \in \Dom\left(R|_{A \times y}\right) \land \neg a \in \Dom\left(R|_{B \times y}\right).
 \end{equation*}
 Do đó, $\Dom\left(R|_{(A \setminus B) \times y}\right) \subseteq \Dom\left(R|_{A \times y}\right) \setminus \Dom\left(R|_{B \times y}\right).$
@@ -1065,7 +1065,7 @@ Ngoài ra, dễ thấy $d \in y$. Bởi vì $A$ và $B$ đều thuộc $\mathfra
 \end{cases}$ nên $e = f$. Suy ra $e \in B$, dẫn đến $e \in A \cap B$. Qua đó, có được $(e; d) \in R \cap ((A \cap B) \times y)$ hay $d \in \Imf\left(R|_{(A \cap B) \times y}\right)$. Vì vậy, \begin{equation*}
    \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right) \subseteq \Imf\left(R|_{(A \cap B) \times y}\right).
 \end{equation*}
-Kết hợp với $\Imf\left(R|_{(A \cap B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right)$, chúng ta kết luận được \begin{equation*}
+Kết hợp với $\Imf\left(R|_{(A \cap B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right)$ đã chứng minh trong \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh}, chúng ta kết luận được \begin{equation*}
    \Imf\left(R|_{(A \cap B) \times y}\right) = \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right).
 \end{equation*}
 
@@ -1074,7 +1074,7 @@ Nếu $d \in \Imf\left(R|_{(A \setminus B) \times y}\right)$, tồn tại $g \in
 Giả sử rằng $d \in \Imf\left(R|_{B \times y}\right)$. Tồn tại $h \in B$ sao cho $h\;R\;d$. Do $g\;R\;d$ và $h\;R\;d$ nên $g = h$, dẫn đến việc $g \in B$, mâu thuẫn với $g \in A \setminus B$. Sử dụng chứng minh bằng phản chứng, chúng ta có $d \notin \Imf\left(R|_{B \times y}\right)$, và vì vậy, \begin{equation*}
    d \in \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right).
 \end{equation*}
-Do đó, $\Imf\left(R|_{(A \setminus B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$. Thêm vào đó, do đã có $\Imf\left(R|_{(A \setminus B) \times y}\right) \supseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$, \begin{equation*}
+Do đó, $\Imf\left(R|_{(A \setminus B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$. Thêm vào đó, do đã có $\Imf\left(R|_{(A \setminus B) \times y}\right) \supseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$ trong \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh}, \begin{equation*}
    \Imf\left(R|_{(A \setminus B) \times y}\right) = \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right).
 \end{equation*}
 
@@ -1198,7 +1198,7 @@ Do $P = Q$, $b\;P\;c \iff b\;Q\;c$ với mọi $b \in x$, và vì thế
    a\;P \circ A\;c &\iff \exists b \in x, \left(a\;A\;b \land b\;Q\;c\right); \\
    a\;P \circ A\;c &\iff a\;Q \circ A\;c.
 \end{align*}
-Và vì vậy, $\forall e \in x \times y, (e \in P \circ A \iff e \in Q \circ A)$, hay $P \circ A = Q \circ A$.
+Và vì vậy, $\forall e \in w \times y, (e \in P \circ A \iff e \in Q \circ A)$, hay $P \circ A = Q \circ A$.
 
 Ngoài ra, cũng có $B \circ P$ và $B \circ Q$ đều là quan hệ từ $x$ sang $z$. Gọi $f$ là một phần tử bất kì thuộc $x \times z$, $g \in x$ và $h \in z$ sao cho $f = (g; h)$. Có 
 \begin{equation*}
@@ -1208,7 +1208,7 @@ bởi vì $P = Q$, có thể có được \begin{align*}
    g\;B \circ P\;h &\iff \exists i \in y, \left(g\;Q\;i \land i\;B\;h\right); \\
    g\;B \circ P\;h &\iff g\;B\circ Q\;h.
 \end{align*}
-Do đó, $f$ thuộc $B \circ P$ khi và chỉ khi $f$ cũng thuộc $B\circ Q$, hoặc $B \circ P  = B \circ Q$.
+Do đó, $f$ thuộc $B \circ P$ khi và chỉ khi $f$ cũng thuộc $B\circ Q$, tức là $B \circ P = B \circ Q$.
 
 Kết hợp các lập luận, chúng ta dễ dàng có được điều phải chứng minh.
 
@@ -1432,14 +1432,14 @@ Và bởi lí do đó, dễ thấy $a\;\duongNom\;c$. Hi vọng bạn đọc th�
 
 Tóm lại, từ những kết quả đã có, $\duongNom$ là quan hệ tương đương. 
 
-Gọi $D \in \mathscr{E}/\duongNom$. Định nghĩa tập thương cho phép chúng ta lấy $d \in \mathscr{E}$ sao cho $D = [d]_{\duongNom}$. Có $s \in P$ để $d \in s$. 
+Gọi $D \in \mathscr{E}/\duongNom$. Định nghĩa tập thương cho phép chúng ta lấy $d \in \mathscr{E}$ sao cho $D = [d]_{\duongNom}$. Xác định được $s \in P$ để $d \in s$. 
 \begin{itemize}
    \item Với mọi $e \in s$, có $d \in s \land e \in s$ nên $d\;\duongNom\;e$. Và do đó, $e \in [d]_{\duongNom}$, và chúng ta thấy được $s \subseteq [d]_{\duongNom}$.
    \item Với mọi $f \in [d]_{\duongNom}$, $d\;\duongNom\;f$. Điều này có nghĩa là có $t \in P$ sao cho $d \in t \land f \in t$. Thêm vào đó, $t$ phải bằng $s$, do $s$ và $t$ đều thuộc phân hoạch $P$ và có phần tử chung là $d$. Vậy, $f \in s$, và qua đó, $[d]_{\duongNom} \subseteq s$.
 \end{itemize}
 Chúng ta chứng minh được $s = [d]_{\duongNom}$. Hệ quả của nó là chúng ta có 
 \begin{equation*}
-   \forall d \in \mathscr{E}, D \in P,
+   \forall d \in \mathscr{E}, d \in P,
 \end{equation*}
 có nghĩa là $\mathscr{E}/\duongNom \subseteq P$. Ngược lại, lấy $E \in P$. Tồn tại $g \in E$ nên thấy được $E = [g]_{\duongNom}$ như chứng minh trước đó, và từ đó $E \in \mathscr{E}/\duongNom$. Kết luận được $P \subseteq \mathscr{E}/\duongNom$.
 
@@ -1467,7 +1467,7 @@ Khi này, $A$ được gọi là \defText{bị chặn trên}. Tương tự, $c \
 \end{equation*} 
 $A$ nếu có chặn dưới thì được gọi là \defText{bị chặn dưới}. Tập hợp các chặn trên của $A$ được kí hiệu là $\defMath{\Maj_{\left(x; \preccurlyeq\right)}(A)}$. Đi kèm với nó là tập hợp các chặn dưới của $A$, là $\defMath{\Min_{\left(x; \preccurlyeq\right)}(A)}$.
 
-Một chặn trên của $C$ của $A$ thì không cần phải thuộc $A$, nhưng nếu $C \in A$ thì $C$ sẽ được gọi là \defText{phần tử lớn nhất} trong $A$. Một tập hợp chỉ có thể có tối đa một phần tử lớn nhất. Thật vậy, giả sử tồn tại hai phần tử $M$ và $M_{\mathrm{m}}$ đều là phần tử lớn nhất của $A$. Theo định nghĩa, $M \in A$, $M_{\mathrm{m}} \in A$ và
+Một chặn trên $C$ của $A$ thì không cần phải thuộc $A$, nhưng nếu $C \in A$ thì $C$ sẽ được gọi là \defText{phần tử lớn nhất} trong $A$. Một tập hợp chỉ có thể có tối đa một phần tử lớn nhất. Thật vậy, giả sử tồn tại hai phần tử $M$ và $M_{\mathrm{m}}$ đều là phần tử lớn nhất của $A$. Theo định nghĩa, $M \in A$, $M_{\mathrm{m}} \in A$ và
 \begin{equation*}
    \begin{cases}
       \forall a \in A, a \preccurlyeq M \\
@@ -1508,7 +1508,7 @@ Ngược lại, $p \in A$ là một \defText{phần tử cực tiểu} (hoặc \
 \end{multicols}
 Hơn thế nữa, để cho tự nhiên, chúng ta sẽ thường xuyên đảo chiều kí hiệu $\preccurlyeq$ để có quan hệ $\succcurlyeq$ trên $x$ với định nghĩa $y \succcurlyeq z \iff z \preccurlyeq y$ với mọi $y$, $z$ thuộc $x$. Tương tự, quan hệ $\succ$ được định nghĩa bởi $y \succ z \iff z \prec y$ với mọi $y$, $z$ thuộc $x$.
 
-\exercise Cho tập hợp $\mathscr{E}$ với quan hệ thứ tự $\preccurlyeq$ trên nó. Chứng minh rằng,
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:max_inf_cua_tap_rong] Cho tập hợp $\mathscr{E}$ với quan hệ thứ tự $\preccurlyeq$ trên nó. Chứng minh rằng,
 \begin{itemize}
    \item nếu $\mathscr{E}$ có phần tử lớn nhất thì \begin{equation*}
       \max_\preccurlyeq(\mathscr{E}) = \inf_{(\mathscr{E}; \preccurlyeq)}(\varnothing),
@@ -1518,7 +1518,7 @@ Hơn thế nữa, để cho tự nhiên, chúng ta sẽ thường xuyên đảo 
    \end{equation*}
 \end{itemize} 
 
-\solution
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:max_inf_cua_tap_rong]
 
 Giả sử $\mathscr{E}$ có phần tử lớn nhất. Xét một phần tử bất kì $e \in \mathscr{E}$. Thấy được rằng mọi $e$ đều là chặn dưới của $\varnothing$ do không có phần tử nào trong tập rỗng và khi đó,
 $$
@@ -1771,12 +1771,12 @@ và vì vậy, $S$ có tính bắc cầu.
 
 Do $S$ đều có tính phản xạ, đối xứng và bắc cầu nên chúng ta có quan hệ tương đương $S$, hay nói theo cách khác, điều phải chứng minh.
 
-\stepSubexercise Xét $d$ là phần tử bất kì thuộc $\mathscr{U}/S$. Vì $\mathscr{U}/S$ là phân hoạch của $\mathscr{U}$ nên $d$ không rỗng, có nghĩa là tồn tại $e \in d$. Vì $R$ phản xạ nên $e\;R\;e$, dẫn đến $d \preccurlyeq d$. Vậy, $\preccurlyeq$ có tính phản xạ.
+\stepSubexercise Xét $d$ là phần tử bất kì thuộc $\mathscr{U}/S$. Vì $\mathscr{U}/S$ là phân hoạch của $\mathscr{U}$ theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong} nên $d$ không rỗng, có nghĩa là tồn tại $e \in d$. Vì $R$ phản xạ nên $e\;R\;e$, dẫn đến $d \preccurlyeq d$. Vậy, $\preccurlyeq$ có tính phản xạ.
 
 Bổ sung thêm $g \in \mathscr{U}/S$ vào lập luận. Nếu $d \preccurlyeq g$ và $g \preccurlyeq d$, tồn tại $h$ và $k$ thuộc $d$ và $i$, $j$ thuộc $g$ sao cho $h\;R\;i$ và $j\;R\;k$. Cần nhớ lại rằng $d$ và $g$ đều là lớp tương đương mô-đun $S$, cho nên $\begin{cases}
    (h; k) \in d^2 \\
    (i; j) \in g^2
-\end{cases}$ kéo theo $h\;S\;k$ và $i\;S\;j$. Từ định nghĩa của $S$, chúng ta lại có $k\;R\;h$ và $i\;R\;j$. Khi đó, $h\;R\;j$ (do $h\;R\;i$ và $i\;R\;j$) và $j\;R\;h$ (do $j\;R\;k$ và $k\;R\;h$), suy ra $h\;S\;j$, và $j$ thuộc lớp tương đương $d$. $d$ và $g$ cùng thuộc phân hoạch $\mathscr{U}/S$ có chung phần tử $j$ nên $d = g$. Chúng ta có tính phản đối xứng của $\preccurlyeq$.
+\end{cases}$ kéo theo $h\;S\;k$ và $i\;S\;j$. Từ định nghĩa của $S$, chúng ta lại có $k\;R\;h$ và $i\;R\;j$. Khi đó, $h\;R\;j$ (do $h\;R\;i$ và $i\;R\;j$) và $j\;R\;h$ (do $j\;R\;k$ và $k\;R\;h$), suy ra $h\;S\;j$, và $j$ thuộc lớp tương đương $d$. $d$ và $g$ cùng thuộc phân hoạch $\mathscr{U}/S$ theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong} có chung phần tử $j$ nên $d = g$. Chúng ta có tính phản đối xứng của $\preccurlyeq$.
 
 Gọi thêm $l \in \mathscr{U}/S$ để có thể giả sử $d \preccurlyeq g$ và $g \preccurlyeq l$. Sử dụng lại $h \in d$ và $i \in g$ thỏa mãn $h\;R\;i$. Vì $g \preccurlyeq l$, tồn tại $m \in g$ và $n \in l$ sao cho $m\;R\;n$. $i$ và $m$ cùng thuộc $g$ nên có được $i\;R\;m$. Có 
 \begin{align*}
@@ -1788,13 +1788,13 @@ Do đó, có $h \in d$ và $n \in l$ để $h\;R\;n$, dẫn đến $d \preccurly
 Kết luận lại, $\preccurlyeq$ là một quan hệ thứ tự. Điều phải chứng minh.
 
 
-\exercise Cho $A$ được sắp xếp thứ tự bởi $\preccurlyeq$. Xác định thứ tự nghiêm ngặt $\prec$ ứng với $\preccurlyeq$. Chứng minh rằng 
+\exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:tinh_chat_thu_tu_nghiat] Cho $A$ được sắp xếp thứ tự bởi $\preccurlyeq$. Xác định thứ tự nghiêm ngặt $\prec$ ứng với $\preccurlyeq$. Chứng minh rằng 
 \begin{enumerate}
    \item $\forall x \in A, \forall y \in A, \forall z \in A, (x \prec y \land y \prec z\implies x \prec z) $;
    \item $\forall x \in A, \forall y \in A, \overline{x \prec y \land y \prec x}$.
 \end{enumerate}
 
-\solution
+\solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:tinh_chat_thu_tu_nghiat]
 
 \resetSubexercise Giả sử $x \prec y$ và $y \prec z$. Theo định nghĩa của quan hệ thứ tự nghiêm ngặt:
 \begin{itemize}
@@ -1816,7 +1816,7 @@ Từ hai quan hệ $x \preccurlyeq y$ và $y \preccurlyeq x$, áp dụng tính c
 
 Do đó, giả sử phản chứng là sai. Không thể đồng thời tồn tại $x \prec y$ và $y \prec x$. Hiển nhiên, điều phải chứng minh là cần phải có.
 
-\exercise Cho $X$ và $Y$ là tập con của $A$ được sắp xếp thứ tự bởi $\preccurlyeq$, và $\prec$ là thứ tự nghiêm ngặt ứng với $\preccurlyeq$. Gọi $L$ là một tập con của $(X \times Y)^2$, xác định bởi
+\exercise Cho một tập hợp $A$ và $X$ và $Y$ là tập con của $A$ được sắp xếp thứ tự bởi $\preccurlyeq$. Xác định $\prec$ là thứ tự nghiêm ngặt ứng với $\preccurlyeq$. Gọi $L$ là một tập con của $(X \times Y)^2$, xác định bởi
 \begin{equation*}
    \forall (x; y) \in X \times Y, \forall \left(\xNom; \yNom\right) \in X \times Y, \left((x; y)\,L\left(\xNom; \yNom\right) \iff \left[\begin{aligned}
       &x \prec \xNom \\
@@ -1908,7 +1908,7 @@ $$
 \right..
 $$
 
-$h \prec j \land j \prec l$ cho $h \prec l$ và hệ quả  $(h; i)\,L\,(l; m)$ do tính bắc cầu của $\prec$. Hai trường hợp tiếp theo cũng suy ra $h \prec l$ và hệ quả y hệt do thay thế bằng nhau. Trường hợp cuối cùng, chúng ta có $h = l$ và $i \preccurlyeq m$, đều do tính bắc cầu. Điều này cũng cho $(h; i)\,L\,(l; m)$ theo định nghĩa của $L$. Qua đó, tổng hợp các trường hợp, 
+$h \prec j \land j \prec l$ cho $h \prec l$ và hệ quả  $(h; i)\,L\,(l; m)$ theo tính bắc cầu của $\prec$ trong \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:tinh_chat_thu_tu_nghiat}. Hai trường hợp tiếp theo cũng suy ra $h \prec l$ và hệ quả y hệt do thay thế bằng nhau. Trường hợp cuối cùng, chúng ta có $h = l$ và $i \preccurlyeq m$, đều do tính bắc cầu. Điều này cũng cho $(h; i)\,L\,(l; m)$ theo định nghĩa của $L$. Qua đó, tổng hợp các trường hợp, 
 \begin{equation*}
    (h; i)\,L\,(l; m),
 \end{equation*}
@@ -1967,7 +1967,7 @@ Gọi $\mathscr{E} = \{\varnothing\}$ và $K = \varnothing$. Xét quan hệ
 \begin{equation*}
    \preccurlyeq\;=\{(\varnothing; \varnothing)\}.
 \end{equation*}
-Dễ dàng kiểm chứng được rằng $\preccurlyeq$ là một quan hệ thứ tự toàn phần trên $\mathscr{E}$, và hiển nhiên rằng $\varnothing$ là phần tử nhỏ nhất trong $\mathscr{E}$. Chúng ta đã chứng minh
+Dễ dàng kiểm chứng được rằng $\preccurlyeq$ là một quan hệ thứ tự toàn phần trên $\mathscr{E}$, và hiển nhiên rằng $\varnothing$ là phần tử nhỏ nhất trong $\mathscr{E}$. Theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:max_inf_cua_tap_rong} chúng ta đã chứng minh
 \begin{equation*}
    \min_{\preccurlyeq} (\mathscr{E}) = \sup_{(\mathscr{E}; \preccurlyeq)} (\varnothing),
 \end{equation*}

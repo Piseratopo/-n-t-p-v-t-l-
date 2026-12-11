@@ -4,11 +4,12 @@ Như đã đề cập, hàm là một khái niệm từ lô-gích diễn dịch 
 \begin{equation*}
    \forall a, \exists! b, \hamNom(a) = b.
 \end{equation*}
-\defText{Tiên đề thay thế} phát biểu là 
+Với mỗi tập $x$ và mỗi hàm $\hamNom$,
+\defText{tiên đề thay thế} phát biểu là 
 \begin{equation*}
    \forall x, \exists y, \forall b, \left(b \in y \iff \exists a \in x, \hamNom(a) = b\right),
 \end{equation*}
-tức là khi cho $a$ nhận các giá trị khác nhau trong $x$ thì $\hamNom(a)$ cũng sẽ nhận một số giá trị. Tiên đề khẳng định sự tồn tại của tập hợp chứa và chỉ chứa các giá trị đó. Giả sử trong khi đã có $y$ thỏa mãn, có tập $z$ cũng thỏa mãn tiên đề thay thế với cùng tập hợp $x$ và hàm $\hamNom$ cho trước, nghĩa là 
+tức là khi cho $a$ nhận các giá trị khác nhau trong $x$ thì $\hamNom(a)$ cũng sẽ nhận một số giá trị\footnote{Tổng quát hơn, tiên đề thay thế áp dụng cho mỗi vị từ dạng hàm $Q(a; b)$, có thể chứa thêm các tham số khác, sao cho với mỗi tập $x$, $\forall a\in x,\exists! b,Q(a; b)$. Khi viết dạng hàm này dưới tên gọi $\hamNom$ như trên, biến $y$ không được xuất hiện tự do trong $\hamNom(a)$.}. Tiên đề khẳng định sự tồn tại của tập hợp chứa và chỉ chứa các giá trị đó. Giả sử trong khi đã có $y$ thỏa mãn, có tập $z$ cũng thỏa mãn tiên đề thay thế với cùng tập hợp $x$ và hàm $\hamNom$ cho trước, nghĩa là 
 \begin{align*}
 \forall b, \left(b \in y \iff \exists a \in x, \hamNom(a) = b\right), \\
 \forall b, \left(b \in z \iff \exists a \in x, \hamNom(a) = b\right).
@@ -19,7 +20,7 @@ Kí hiệu một tập hợp được lấy ra từ tiên đề thay thế gần
 \begin{equation*}
    y = \defMath{\big\{\text{\textbf{\hamNom}}(a) \mid a \in x\big\}}.
 \end{equation*}
-Ngoài ra, cũng có thể hiểu rằng $y$ là tập ảnh của $\hamNom$ từ $x$, cho nên bạn đọc có thể sử dụng kí hiệu ảnh thuận giống như trong quan hệ và ánh xạ: $\defMath{\text{\defText{\hamNom}}[x]}$. Kí hiệu này được ưu tiên dùng vì vừa thống nhất với $R[A]$ và $f[A]$ đã xây dựng trước đó, vừa tránh nhầm lẫn $\hamNom[x]$ với giá trị $\hamNom(x)$. Bạn đọc cũng có thể viết $\defMath{\Imf\left(\text{\defText{\hamNom}}|_x\right)}$ nếu muốn.
+Ngoài ra, cũng có thể hiểu rằng $y$ là tập ảnh của $\hamNom$ từ $x$, cho nên bạn đọc có thể sử dụng kí hiệu ảnh thuận giống như trong quan hệ và ánh xạ: $\hamNom[x]$, hoặc viết $\defMath{\Imf\left(\text{\defText{\hamNom}}|_x\right)}$ nếu muốn.
 
 Tiên đề thay thế khác với tiên đề tách ở chỗ tiên đề thay thế cho phép lấy ra một tập hợp mới thông qua một hàm, trong khi tiên đề tách chỉ cho phép lấy ra một tập hợp con từ một tập hợp sẵn có. Do đó, tiên đề thay thế là một tiên đề mạnh hơn tiên đề tách, và được sử dụng trong nhiều bộ phận toán học khác nhau, nhưng trong khuôn khổ của cuốn sách này, tác giả sẽ cố gắng hạn chế sử dụng tiên đề này.
 
@@ -37,11 +38,6 @@ Chúng ta chứng minh rằng với mỗi $x$, chỉ tồn tại duy nhất mộ
    \forall x, \forall y, \left(\hamNom(x) = y \iff Q(x; y)\right).
 $$
 
-Sử dụng tiên đề thay thế, tồn tại tập hợp $B = \left\{\hamNom(a) \mid a \in A\right\}$. Thấy được rằng, với mọi $a$, 
-\begin{itemize}
-   \item nếu $V(a)$, thì $\hamNom(a) = a$ dẫn đến $a \in B$. 
-   \item Và nếu $a \in B$, tồn tại $b$ sao cho $\hamNom(b) = a$. Do đó, $\left[\begin{array}{l}
-      V(b) \land a = b \\ \neg V(b) \land a = a_0
-   \end{array}\right.$, dẫn đến $V(a)$.
-\end{itemize}
-Tập hợp $B$ là tập hợp thỏa mãn $\forall a \in A, (a \in B \iff V(a))$, tức là thỏa mãn tiên đề tách. Vì vậy, tiên đề tách có thể được suy ra từ tiên đề thay thế.
+Sử dụng tiên đề thay thế, tồn tại tập hợp $B = \left\{\hamNom(a) \mid a \in A\right\}$. Với mọi $a$, nếu $a \in A$ và $V(a)$ thì $\hamNom(a) = a$ nên $a \in B$; ngược lại, nếu $a \in B$ thì tồn tại $b \in A$ sao cho $\hamNom(b) = a$, do đó $\left[\begin{aligned}
+      V(b) \land a &= b \\ \neg V(b) \land a &= a_0
+   \end{aligned}\right.$ kéo theo $a \in A$ và $V(a)$. Vậy $\forall a, (a \in B \iff a \in A \land V(a))$, và theo tiên đề ngoại diên $B = \{a \in A \mid V(a)\}$ là điều phải chứng minh.
