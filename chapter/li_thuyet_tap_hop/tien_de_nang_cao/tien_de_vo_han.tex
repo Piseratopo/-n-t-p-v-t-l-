@@ -2,10 +2,9 @@
 
 Sử dụng những tiên đề đã có, chúng ta có thể xây dựng rất nhiều, có thể là vô hạn, tập hợp, từ tập rỗng làm khởi nguyên. Mặc dù vậy, nếu chỉ sử dụng những tiên đề đó, chúng ta sẽ chỉ có các tập hợp hữu hạn. Muốn có thêm tập không giới hạn số lượng phần tử, chúng ta cần thêm một tiên đề nữa, phát biểu là 
 \begin{equation*}
-   \exists x, \left(\varnothing \in x \land \forall y \in x, y^+ \in x\right)\footnotemark.
+   \exists x, \left(\varnothing \in x \land \forall y \in x, y^+ \in x\right).
 \end{equation*}
-
-\footnotetext{Nhắc lại rằng $y^+ = y \cup \{y\}$.}Khác với một số tiên đề mà chúng ta đã đề cập, tập hợp $x$ thỏa mãn tiên đề vô hạn, tức chứa tập rỗng và với mọi $y \in x$ thì $y^+$ cũng trong $x$, không phải là duy nhất. Những tập hợp như vậy được gọi là \defText{tập quy nạp} hoặc \defText{tập liền tiếp}. 
+Khác với một số tiên đề mà chúng ta đã đề cập, tập hợp $x$ thỏa mãn tiên đề vô hạn, tức chứa tập rỗng và với mọi $y \in x$ thì $y^+$ cũng trong $x$, không phải là duy nhất. Những tập hợp như vậy được gọi là \defText{tập quy nạp} hoặc \defText{tập liền tiếp}. 
 
 Sau khi giả định sự tồn tại của tập quy nạp, chúng ta sẽ chứng minh sự tồn tại của tập quy nạp nhỏ nhất. Nhưng trước hết, chúng ta sẽ chứng minh một tính chất của tập quy nạp:
 \begin{quotation}
@@ -19,5 +18,5 @@ Gọi $S$ là một tập quy nạp. Xây dựng tập $\mathcal{M}$ được x�
 \begin{equation*}
    \mathcal{M} = \bigcap\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}.
 \end{equation*}
-Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\} \neq \varnothing$ do $S \in \left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}$. Theo tính chất vừa chứng minh, $\mathcal{M}$ là tập quy nạp. Ngoài ra, với mọi tập quy nạp $T$, $S \cap T = \bigcap \{S; T\}$ là tập quy nạp vì $\{S; T\} \neq \varnothing$ và cả hai phần tử của nó đều quy nạp; hơn nữa $S \cap T \in \mathfrak{P}(S)$. Vì thế $\mathcal{M} \subseteq S \cap T \subseteq T$ với mọi $T$ quy nạp, nghĩa là $\mathcal{M}$ là tập quy nạp nhỏ nhất. Tập này là duy nhất vì nếu $\mathcal{M}'$ cũng là một tập quy nạp nhỏ nhất thì $\mathcal{M} \subseteq \mathcal{M}'$ và $\mathcal{M}' \subseteq \mathcal{M}$.
+Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\} \neq \varnothing$ do $S \in \left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}$. Theo tính chất vừa chứng minh, $\mathcal{M}$ là tập quy nạp. Ngoài ra, với mọi tập quy nạp $T$, vì $\{S; T\}$ khác rỗng và các phần tử của nó đều là tập quy nạp nên $S \cap T = \bigcap \{S; T\}$ cũng là một tập quy nạp. Mặt khác, $S \cap T \subseteq S$ nên $S \cap T$ là một tập quy nạp trong $\mathfrak{P}(S)$, kéo theo $\mathcal{M} \subseteq S \cap T$. Vì vậy, $\mathcal{M} \subseteq T$ với mọi tập $T$ quy nạp, hay $\mathcal{M}$ là tập quy nạp nhỏ nhất. Hơn nữa, nếu $\mNom$ cũng là một tập quy nạp nhỏ nhất (chẳng hạn được xây dựng tương tự từ một tập quy nạp khác thay cho $S$), thì do cả $\mathcal{M}$ và $\mNom$ đều là tập quy nạp nên $\mathcal{M} \subseteq \mNom$ và $\mNom \subseteq \mathcal{M}$, suy ra $\mNom = \mathcal{M}$. Như vậy, tập quy nạp nhỏ nhất $\mathcal{M}$ là duy nhất và không phụ thuộc vào cách chọn $S$.
 
