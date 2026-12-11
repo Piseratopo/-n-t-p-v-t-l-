@@ -49,18 +49,22 @@ Sử dụng tiên đề thay thế, tồn tại tập hợp $B = \hamNom[A] = \l
 Khi đó, tập hợp $B$ cũng thỏa mãn $\forall a, (a \in B \iff a \in A \land V(a))$. Vậy trong mọi trường hợp, tiên đề tách có thể được suy ra từ tiên đề thay thế.
 
 \exercise Cho hàm $\hamNom$ cùng các tập hợp $A$ và $B$. Chứng minh rằng:
-\begin{enumerate}
-   \item $\hamNom[\varnothing] = \varnothing$;
-   \item $\hamNom[\{A\}] = \{\hamNom(A)\}$;
-   \item $A \subseteq B \implies \hamNom[A] \subseteq \hamNom[B]$;
-   \item $\hamNom[A \cup B] = \hamNom[A] \cup \hamNom[B]$;
-   \item $\hamNom[A \cap B] \subseteq \hamNom[A] \cap \hamNom[B]$ và $\hamNom[A] \setminus \hamNom[B] \subseteq \hamNom[A \setminus B]$. Hơn nữa, ba mệnh đề sau tương đương với nhau:
-   \begin{itemize}
-      \item $\forall u, \forall v, \big(\hamNom(u) = \hamNom(v) \implies u = v\big)$,
-      \item $\forall U, \forall V, \hamNom[U \cap V] = \hamNom[U] \cap \hamNom[V]$,
-      \item $\forall U, \forall V, \hamNom[U] \setminus \hamNom[V] = \hamNom[U \setminus V]$.
-   \end{itemize}
-\end{enumerate}
+\begin{multicols}{2}
+   \begin{enumerate}
+      \item $\hamNom[\varnothing] = \varnothing$;
+      \item $\hamNom[\{A\}] = \{\hamNom(A)\}$;
+      \item $A \subseteq B \implies \hamNom[A] \subseteq \hamNom[B]$;
+      \item $\hamNom[A \cup B] = \hamNom[A] \cup \hamNom[B]$;
+      \item $\hamNom[A \cap B] \subseteq \hamNom[A] \cap \hamNom[B]$;
+      \item $\hamNom[A] \setminus \hamNom[B] \subseteq \hamNom[A \setminus B]$. 
+      % Hơn nữa, ba mệnh đề sau tương đương với nhau:
+      % \begin{itemize}
+      %    \item $\forall u, \forall v, \big(\hamNom(u) = \hamNom(v) \implies u = v\big)$,
+      %    \item $\forall U, \forall V, \hamNom[U \cap V] = \hamNom[U] \cap \hamNom[V]$,
+      %    \item $\forall U, \forall V, \hamNom[U] \setminus \hamNom[V] = \hamNom[U \setminus V]$.
+      % \end{itemize}
+   \end{enumerate}
+\end{multicols}
 
 \solution
 
@@ -84,7 +88,7 @@ Theo tiên đề ngoại diên, $\hamNom[\{A\}] = \{\hamNom(A)\}$. Điều phả
 \end{align*}
 Mặt khác, mệnh đề $\exists C \in X, b \in \hamNom[C]$ tương đương với $\exists D \in \mathcal{Y}, b \in D$: nếu tồn tại $C \in X$ để $b \in \hamNom[C]$ thì chọn $D = \hamNom[C]$ thuộc $\mathcal{Y}$ sẽ có $b \in D$; ngược lại, nếu tồn tại $D \in \mathcal{Y}$ để $b \in D$ thì từ định nghĩa của $\mathcal{Y}$ phải có $C \in X$ sao cho $D = \hamNom[C]$, kéo theo $b \in \hamNom[C]$. Kết hợp với tiên đề hợp, $b \in \hamNom\left[\bigcup X\right] \iff b \in \bigcup \mathcal{Y}$ với mọi $b$, suy ra $\hamNom\left[\bigcup X\right] = \bigcup \big\{\hamNom[C] \;\big|\; C \in X\big\}$.
 
-Áp dụng đẳng thức vừa chứng minh cho $X = \{A; B\}$, lưu ý rằng $\bigcup \{A; B\} = A \cup B$. Đồng thời, với mọi $D$,
+Áp dụng đẳng thức vừa chứng minh cho $X = \{A; B\}$ với sự nhắc lại rằng $\bigcup \{A; B\} = A \cup B$, với mọi $D$,
 \begin{align*}
    D \in \big\{\hamNom[C] \;\big|\; C \in \{A; B\}\big\} &\iff \exists C \in \{A; B\}, D = \hamNom[C]; \\
    D \in \big\{\hamNom[C] \;\big|\; C \in \{A; B\}\big\} &\iff D = \hamNom[A] \lor D = \hamNom[B]; \\
@@ -96,15 +100,90 @@ nên $\big\{\hamNom[C] \;\big|\; C \in \{A; B\}\big\} = \big\{\hamNom[A]; \hamNo
 \end{equation*}
 Điều phải chứng minh.
 
-\stepSubexercise Vì $A \cap B \subseteq A$ và $A \cap B \subseteq B$, áp dụng kết quả phần 2 cho chúng ta $\hamNom[A \cap B] \subseteq \hamNom[A]$ và $\hamNom[A \cap B] \subseteq \hamNom[B]$, suy ra $\hamNom[A \cap B] \subseteq \hamNom[A] \cap \hamNom[B]$.
+\stepSubexercise Vì $A \cap B \subseteq A$ và $A \cap B \subseteq B$, áp dụng kết quả phần 2 cho chúng ta $\hamNom[A \cap B] \subseteq \hamNom[A]$ và $\hamNom[A \cap B] \subseteq \hamNom[B]$, suy ra $\hamNom[A \cap B] \subseteq \hamNom[A] \cap \hamNom[B]$. Điều phải chứng minh.
 
-Tiếp theo, lấy $y \in \hamNom[A] \setminus \hamNom[B]$ tùy ý, nghĩa là $y \in \hamNom[A]$ và $y \notin \hamNom[B]$. Từ $y \in \hamNom[A]$, tồn tại $a \in A$ sao cho $\hamNom(a) = y$. Nếu $a \in B$ thì $y = \hamNom(a) \in \hamNom[B]$, mâu thuẫn với $y \notin \hamNom[B]$; do đó $a \notin B$. Suy ra $a \in A \setminus B$, dẫn đến $y = \hamNom(a) \in \hamNom[A \setminus B]$. Vậy $\hamNom[A] \setminus \hamNom[B] \subseteq \hamNom[A \setminus B]$.
+\stepSubexercise Lấy $y \in \hamNom[A] \setminus \hamNom[B]$ tùy ý, nghĩa là $y \in \hamNom[A]$ và $y \notin \hamNom[B]$. Từ $y \in \hamNom[A]$, tồn tại $a \in A$ sao cho $\hamNom(a) = y$. Nếu $a \in B$ thì $y = \hamNom(a)$ thuộc vào $\hamNom[B]$, mâu thuẫn với $y \notin \hamNom[B]$; do đó $a \notin B$. Suy ra $a \in A \setminus B$, dẫn đến $y \in \hamNom[A \setminus B]$. Vậy $\hamNom[A] \setminus \hamNom[B] \subseteq \hamNom[A \setminus B]$. Điều phải chứng minh.
 
-Bây giờ, chúng ta chứng minh sự tương đương của ba mệnh đề đã nêu bằng cách chứng minh mệnh đề thứ nhất lần lượt tương đương với mệnh đề thứ hai và mệnh đề thứ ba:
-\begin{itemize}
-   \item \coloringCrimson{Chiều từ mệnh đề thứ nhất sang mệnh đề thứ hai}: Giả sử $\forall u, \forall v, \big(\hamNom(u) = \hamNom(v) \implies u = v\big)$. Xét hai tập hợp $U$ và $V$ tùy ý. Với mọi $y \in \hamNom[U] \cap \hamNom[V]$, tồn tại $u \in U$ sao cho $\hamNom(u) = y$ và tồn tại $v \in V$ sao cho $\hamNom(v) = y$. Khi đó $\hamNom(u) = \hamNom(v)$, nên theo giả thiết $u = v$, kéo theo $u \in U \cap V$ và $y = \hamNom(u) \in \hamNom[U \cap V]$. Do vậy $\hamNom[U] \cap \hamNom[V] \subseteq \hamNom[U \cap V]$; kết hợp với chiều bao hàm thuận ở trên, chúng ta có $\hamNom[U \cap V] = \hamNom[U] \cap \hamNom[V]$.
-   \item \coloringDodgerblue{Chiều từ mệnh đề thứ hai sang mệnh đề thứ nhất}: Giả sử $\forall U, \forall V, \hamNom[U \cap V] = \hamNom[U] \cap \hamNom[V]$. Xét $u$ và $v$ tùy ý sao cho $\hamNom(u) = \hamNom(v)$ và đặt $w = \hamNom(u)$. Theo phần 1, khi chọn $U = \{u\}$ và $V = \{v\}$ thì $\hamNom[U] = \{w\}$ và $\hamNom[V] = \{w\}$, nên $w \in \hamNom[U] \cap \hamNom[V]$. Theo giả thiết, $w \in \hamNom[\{u\} \cap \{v\}]$. Vì $\hamNom[\varnothing] = \varnothing$ (phần 1) nên $\{u\} \cap \{v\} \neq \varnothing$, tức là tồn tại $z \in \{u\} \cap \{v\}$, dẫn đến $z = u$ và $z = v$, hay $u = v$.
-   \item \coloringCrimson{Chiều từ mệnh đề thứ nhất sang mệnh đề thứ ba}: Giả sử $\forall u, \forall v, \big(\hamNom(u) = \hamNom(v) \implies u = v\big)$ và lấy hai tập hợp $U$, $V$ tùy ý. Xét $y \in \hamNom[U \setminus V]$, tồn tại $u \in U \setminus V$ (tức là $u \in U$ và $u \notin V$) sao cho $\hamNom(u) = y$, suy ra $y \in \hamNom[U]$. Nếu $y \in \hamNom[V]$ thì tồn tại $v \in V$ để $\hamNom(v) = y = \hamNom(u)$, kéo theo $u = v \in V$, mâu thuẫn với $u \notin V$. Do đó $y \notin \hamNom[V]$, hay $y \in \hamNom[U] \setminus \hamNom[V]$. Kết hợp với bao hàm thức $\hamNom[U] \setminus \hamNom[V] \subseteq \hamNom[U \setminus V]$ ở trên, chúng ta thu được $\hamNom[U] \setminus \hamNom[V] = \hamNom[U \setminus V]$.
-   \item \coloringDodgerblue{Chiều từ mệnh đề thứ ba sang mệnh đề thứ nhất}: Giả sử $\forall U, \forall V, \hamNom[U] \setminus \hamNom[V] = \hamNom[U \setminus V]$. Xét $u$ và $v$ tùy ý sao cho $\hamNom(u) = \hamNom(v)$ và đặt $w = \hamNom(u)$. Giả sử phản chứng $u \neq v$, khi đó $\{u\} \setminus \{v\} = \{u\}$, nên theo phần 1, $\hamNom[\{u\} \setminus \{v\}] = \hamNom[\{u\}] = \{w\}$. Mặt khác, $\hamNom[\{u\}] \setminus \hamNom[\{v\}] = \{w\} \setminus \{w\} = \varnothing$. Từ giả thiết suy ra $\{w\} = \varnothing$, vô lí vì $w \in \{w\}$. Vậy $u = v$.
-\end{itemize}
-Từ các lập luận trên, ba mệnh đề đã nêu tương đương với nhau. Điều phải chứng minh.
+% Bây giờ, chúng ta chứng minh sự tương đương của ba mệnh đề đã nêu bằng cách chứng minh mệnh đề thứ nhất lần lượt tương đương với mệnh đề thứ hai và mệnh đề thứ ba:
+% \begin{itemize}
+%    \item \coloringCrimson{Chiều từ mệnh đề thứ nhất sang mệnh đề thứ hai}: Giả sử $\forall u, \forall v, \big(\hamNom(u) = \hamNom(v) \implies u = v\big)$. Xét hai tập hợp $U$ và $V$ tùy ý. Với mọi $y \in \hamNom[U] \cap \hamNom[V]$, tồn tại $u \in U$ sao cho $\hamNom(u) = y$ và tồn tại $v \in V$ sao cho $\hamNom(v) = y$. Khi đó $\hamNom(u) = \hamNom(v)$, nên theo giả thiết $u = v$, kéo theo $u \in U \cap V$ và $y = \hamNom(u) \in \hamNom[U \cap V]$. Do vậy $\hamNom[U] \cap \hamNom[V] \subseteq \hamNom[U \cap V]$; kết hợp với chiều bao hàm thuận ở trên, chúng ta có $\hamNom[U \cap V] = \hamNom[U] \cap \hamNom[V]$.
+%    \item \coloringDodgerblue{Chiều từ mệnh đề thứ hai sang mệnh đề thứ nhất}: Giả sử $\forall U, \forall V, \hamNom[U \cap V] = \hamNom[U] \cap \hamNom[V]$. Xét $u$ và $v$ tùy ý sao cho $\hamNom(u) = \hamNom(v)$ và đặt $w = \hamNom(u)$. Theo phần 1, khi chọn $U = \{u\}$ và $V = \{v\}$ thì $\hamNom[U] = \{w\}$ và $\hamNom[V] = \{w\}$, nên $w \in \hamNom[U] \cap \hamNom[V]$. Theo giả thiết, $w \in \hamNom[\{u\} \cap \{v\}]$. Vì $\hamNom[\varnothing] = \varnothing$ (phần 1) nên $\{u\} \cap \{v\} \neq \varnothing$, tức là tồn tại $z \in \{u\} \cap \{v\}$, dẫn đến $z = u$ và $z = v$, hay $u = v$.
+%    \item \coloringCrimson{Chiều từ mệnh đề thứ nhất sang mệnh đề thứ ba}: Giả sử $\forall u, \forall v, \big(\hamNom(u) = \hamNom(v) \implies u = v\big)$ và lấy hai tập hợp $U$, $V$ tùy ý. Xét $y \in \hamNom[U \setminus V]$, tồn tại $u \in U \setminus V$ (tức là $u \in U$ và $u \notin V$) sao cho $\hamNom(u) = y$, suy ra $y \in \hamNom[U]$. Nếu $y \in \hamNom[V]$ thì tồn tại $v \in V$ để $\hamNom(v) = y = \hamNom(u)$, kéo theo $u = v \in V$, mâu thuẫn với $u \notin V$. Do đó $y \notin \hamNom[V]$, hay $y \in \hamNom[U] \setminus \hamNom[V]$. Kết hợp với bao hàm thức $\hamNom[U] \setminus \hamNom[V] \subseteq \hamNom[U \setminus V]$ ở trên, chúng ta thu được $\hamNom[U] \setminus \hamNom[V] = \hamNom[U \setminus V]$.
+%    \item \coloringDodgerblue{Chiều từ mệnh đề thứ ba sang mệnh đề thứ nhất}: Giả sử $\forall U, \forall V, \hamNom[U] \setminus \hamNom[V] = \hamNom[U \setminus V]$. Xét $u$ và $v$ tùy ý sao cho $\hamNom(u) = \hamNom(v)$ và đặt $w = \hamNom(u)$. Giả sử phản chứng $u \neq v$, khi đó $\{u\} \setminus \{v\} = \{u\}$, nên theo phần 1, $\hamNom[\{u\} \setminus \{v\}] = \hamNom[\{u\}] = \{w\}$. Mặt khác, $\hamNom[\{u\}] \setminus \hamNom[\{v\}] = \{w\} \setminus \{w\} = \varnothing$. Từ giả thiết suy ra $\{w\} = \varnothing$, vô lí vì $w \in \{w\}$. Vậy $u = v$.
+% \end{itemize}
+% Từ các lập luận trên, ba mệnh đề đã nêu tương đương với nhau. Điều phải chứng minh.
+
+
+\exercise Chứng minh rằng tiên đề cặp có thể được suy ra từ tiên đề tập rỗng, tiên đề tập lũy thừa và tiên đề thay thế.
+
+\solution
+
+Cho hai tập hợp $A$ và $B$ tùy ý. Đặt $E = \mathfrak{P}(\varnothing)$ và $D = \mathfrak{P}(E)$; các tập hợp này tồn tại theo tiên đề tập rỗng và tiên đề tập lũy thừa. Vì $\varnothing \subseteq E$ nên $\varnothing \in D$, và vì $E \subseteq E$ nên $E \in D$. Hai phần tử này khác nhau vì $\varnothing$ không có phần tử nào còn $E$ chứa $\varnothing$ do $\varnothing \subseteq \varnothing$.
+
+Xác định hàm $\hamNom$ sao cho
+\begin{equation*}
+   \forall u, \left(\hamNom(u) = \left[\begin{array}{ll}
+      A & \text{nếu } u = \varnothing \\
+      B & \text{nếu } u \neq \varnothing
+   \end{array}\right.\right).
+\end{equation*}
+Hàm này xác định duy nhất một giá trị với mỗi $u$, nên áp dụng tiên đề thay thế cho $D$ thu được tập hợp $\hamNom[D]$. Với mọi $z$,
+\begin{align*}
+   z \in \hamNom[D] &\iff \exists u \in D, z = \hamNom(u); \\
+   z \in \hamNom[D] &\iff z = A \lor z = B.
+\end{align*}
+Chiều từ dòng thứ nhất sang dòng thứ hai có được bằng cách xét hai trường hợp $u = \varnothing$ và $u \neq \varnothing$. Ngược lại, nếu $z = A$ thì chọn $u = \varnothing$, còn nếu $z = B$ thì chọn $u = E$; cả hai giá trị này đều thuộc $D$ và $E \neq \varnothing$.
+
+Vậy $\hamNom[D]$ là tập hợp chứa và chỉ chứa $A$ và $B$. Tiên đề ngoại diên bảo đảm tính duy nhất của tập hợp này, tức là tiên đề cặp được suy ra. Điều phải chứng minh.
+
+\exercise Cho hai tập hợp $A$ và $B$. Không sử dụng tiên đề tập lũy thừa và tiên đề tách, hãy dùng tiên đề thay thế và tiên đề hợp để chứng minh sự tồn tại của tập hợp $P$ thỏa mãn
+\begin{equation*}
+   \forall z, \left(z \in P \iff \exists a \in A, \exists b \in B, z = (a; b)\right).
+\end{equation*}
+
+\solution
+
+Với mỗi $a \in A$, xác định hàm $\hamNom_a$ theo $b$ sao cho $\hamNom_a(b) = (a; b)$. Vì $(a; b)$ được xác định duy nhất theo cặp có thứ tự nên tiên đề thay thế cho phép dựng tập hợp
+\begin{equation*}
+   L_a = \hamNom_a[B] = \big\{(a; b) \mid b \in B\big\}.
+\end{equation*}
+Tiếp theo, xác định hàm $\gNom$ theo $a$ sao cho $\gNom(a) = L_a$. Mỗi giá trị $L_a$ là một tập hợp duy nhất vừa được xây dựng, nên lại theo tiên đề thay thế, tồn tại tập hợp
+\begin{equation*}
+   \mathcal{L} = \gNom[A] = \{L_a \mid a \in A\}.
+\end{equation*}
+Đặt $P = \bigcup \mathcal{L}$; tập hợp này tồn tại theo tiên đề hợp. Với mọi $z$,
+\begin{align*}
+   z \in P &\iff \exists L \in \mathcal{L}, z \in L; \\
+   z \in P &\iff \exists a \in A, z \in L_a; \\
+   z \in P &\iff \exists a \in A, \exists b \in B, z = (a; b).
+\end{align*}
+Ở dòng thứ hai, chiều thuận có được từ định nghĩa $\mathcal{L}$; chiều ngược lại có được bằng cách chọn $L = L_a \in \mathcal{L}$. Vậy $P$ có đúng tính chất đặc trưng của tích Đề-các $A \times B$ mà không cần dùng tiên đề tập lũy thừa hay tiên đề tách. Điều phải chứng minh.
+
+\exercise Cho tập hợp $x$ và vị từ hai ngôi $Q$, trong đó biến $y$ không xuất hiện tự do trong $Q$. Giả sử với mỗi $a \in x$, có nhiều nhất một $b$ sao cho $Q(a; b)$ đúng, nghĩa là
+\begin{equation*}
+   \forall a \in x, \forall b_1, \forall b_2, \left(Q(a; b_1) \land Q(a; b_2) \implies b_1 = b_2\right).
+\end{equation*}
+Chứng minh rằng tồn tại duy nhất một tập hợp $y$ sao cho
+\begin{equation*}
+   \forall b, \left(b \in y \iff \exists a \in x, Q(a; b)\right).
+\end{equation*}
+
+\solution
+
+Trước hết, xét trường hợp không tồn tại $a \in x$ và $b$ nào để $Q(a; b)$ đúng. Khi đó chọn $y = \varnothing$, tồn tại theo tiên đề tập rỗng; với mọi $b$, cả hai mệnh đề $b \in y$ và $\exists a \in x, Q(a; b)$ đều sai nên chúng tương đương với nhau.
+
+Trong trường hợp còn lại, tồn tại $a_0 \in x$ và $b_0$ sao cho $Q(a_0; b_0)$. Xác định vị từ $R$ bởi
+\begin{equation*}
+   \forall a, \forall b, \left(R(a; b) \iff \left((a \in x \land Q(a; b)) \lor \left((a \notin x \lor \forall c, \neg Q(a; c)) \land b = b_0\right)\right)\right).
+\end{equation*}
+Với mỗi $a$, nếu $a \in x$ và tồn tại $c$ sao cho $Q(a; c)$ thì theo giả thiết giá trị đó là duy nhất và $b = c$ là giá trị duy nhất thỏa mãn $R(a; b)$; trong các trường hợp còn lại, gồm $a \notin x$ hoặc không tồn tại $c$ như vậy, $b = b_0$ là giá trị duy nhất thỏa mãn $R(a; b)$. Vì vậy, $\forall a, \exists! b, R(a; b)$, nên chúng ta có thể xác định hàm $\hamNom$ sao cho
+\begin{equation*}
+   \forall a, \forall b, \left(\hamNom(a) = b \iff R(a; b)\right).
+\end{equation*}
+Áp dụng tiên đề thay thế cho tập hợp $x$ và hàm $\hamNom$, tồn tại tập hợp $y = \hamNom[x]$.
+
+Với mọi $b$, nếu $b \in y$ thì tồn tại $a \in x$ sao cho $R(a; b)$. Nếu $Q(a; b)$ thì $\exists a \in x, Q(a; b)$ đúng; còn nếu $\forall c, \neg Q(a; c)$ thì $b = b_0$ và vì $Q(a_0; b_0)$ với $a_0 \in x$, mệnh đề $\exists a \in x, Q(a; b)$ vẫn đúng. Ngược lại, nếu $\exists a \in x, Q(a; b)$ thì chọn một $a$ như vậy; khi đó $R(a; b)$ đúng nên $\hamNom(a) = b$, kéo theo $b \in y$. Do đó,
+\begin{equation*}
+   \forall b, \left(b \in y \iff \exists a \in x, Q(a; b)\right).
+\end{equation*}
+Cuối cùng, nếu $z$ cũng thỏa mãn tính chất này thì với mọi $b$, $b \in z$ và $b \in y$ cùng tương đương với $\exists a \in x, Q(a; b)$, nên $b \in z \iff b \in y$. Theo tiên đề ngoại diên, $z = y$, chứng tỏ $y$ là duy nhất. Điều phải chứng minh.
