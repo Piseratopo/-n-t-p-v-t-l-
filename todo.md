@@ -53,7 +53,7 @@
    - Dòng 393 & 408 (Bài 7): Bỏ từ lặp *"tập nguồn tập nguồn"* (dòng 393); sửa lời giải thích ở dòng 408 (từ $b: I \to G$ sang $b: I \to F$ với $G \subseteq F$ là mở rộng tập đích qua phép nhúng $\mathrm{i}_{G; F} \circ b = b$, không phải *"thác triển"* vốn dùng cho mở rộng tập nguồn). (Đã sửa từ trước; nay ghi rõ $B, C: I \to \mathfrak{P}(x)$ trong đề bài Bài 7 thay cho cụm mơ hồ *"cùng tập nguồn và tập đích với $A$"*.)
    - Đồng bộ theo mục 4 dưới đây cho `ho.tex`: thêm dấu chấm cuối `\caption` bảng định nghĩa $f$; bỏ dấu `\\` dư ở dòng cuối của một `align*` và hai `cases`; viết đầy đủ tên *"quy tắc tổng quát hóa lượng từ phổ quát (tqpq)"* ở lần dùng đầu trong `ho.tex` (các viết tắt `tqpq`/`cttt`/`tqtt` đã được định nghĩa ở `quy_tac_suy_luan.tex`).
 - [ ] **`so_tu_nhien.tex`**:
-   - Dòng 5: Sửa phát biểu *"Tồn tại duy nhất một phần tử $0 \in P$"* thành cấu trúc bộ ba $(P; 0; s)$ với phần tử gốc $0 \in P$ và ánh xạ $s: P \to P$.
+   - Dòng 5: Sửa phát biểu *"Tồn tại duy nhất một phần tử $0 \in P$"* thành cấu trúc bộ ba $(P; 0; s)$ (nhưng không dùng kí hiệu bộ ba) với phần tử gốc $0 \in P$ và ánh xạ $s: P \to P$.
    - Dòng 8: Bỏ chữ lặp *"thuộc thuộc"*; dòng 39: sửa `(M; s)` thành `(\mathcal{M}; s)`; định nghĩa tường minh $1 = s(0) = \{\varnothing\}, 2 = s(1), \dots$ trước bài tập dòng 49.
    - Dòng 69--70: Sửa *"từ cách gọi $A$"* thành *"từ cách gọi $f$"*, và sửa 2 chỗ `f(y) = I_D` thành `f(y) = I_D(y)`.
 - [ ] **`day.tex`**:

@@ -1,0 +1,32 @@
+───────────────────────────────┬───────────────────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────┐
+  │             Sách              │                    Bài tập về vô hạn / số tự nhiên                    │                                Ghi chú xác minh                                 │
+  ├───────────────────────────────┼───────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────┤
+  │ Enderton, Elements of Set     │ Chương 4 "Natural Numbers" có bài tập cuối chương: xây dựng           │ Đã xác minh sách có hệ thống bài tập đánh số theo chương, e.g. repo lời giải    │
+  │ Theory (1977)                 │ $\mathbb{N}$ kiểu von Neumann, nguyên lí đệ quy, tập hữu hạn di       │ aaronmerino/enderton-elements-of-set-theory-notes                               │
+  │                               │ truyền (hereditarily finite sets)                                     │                                                                                 │
+  ├───────────────────────────────┼───────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────┤
+  │ Hrbacek–Jech, Introduction to │ Bài tập sau từng mục — đây là sách giàu bài tập ngắn nhất trong dòng  │ Đặc trưng cấu trúc của sách (bài tập theo mục)                                  │
+  │  Set Theory (3rd ed. 2017)    │ này, gồm cả mục về tập hữu hạn di truyền                              │                                                                                 │
+  ├───────────────────────────────┼───────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────┤
+  │ Suppes, Axiomatic Set Theory  │ Mục "Problems" sau mỗi mục, trong đó có loạt bài về tập quy nạp nhỏ   │ Trang sách trên archive.org                                                     │
+  │ (Dover)                       │ nhất và xây dựng $\mathbb{N}$                                         │                                                                                 │
+  ├───────────────────────────────┼───────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────┤
+  │ Kunen, Set Theory (2011)      │ Bài tập rải theo chương II (số thứ tự, $\omega$, quy nạp/đệ quy) —    │ Chỉ nên lấy ý tưởng cho bài nâng cao                                            │
+  │                               │ khó, mức sau đại học                                                  │                                                                                 │
+  ├───────────────────────────────┼───────────────────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────┤
+  │ Jech, Set Theory (2003)       │ Có bài tập nhưng thưa (vài bài/chương) — không hợp làm "mỏ bài tập"   │ —                                                                               │
+  └───────────────────────────────┴───────────────────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────┘
+
+  Nguồn miễn phí đã kiểm chứng trực tiếp (đọc được nội dung):
+
+  - Oxford B1.2 Set Theory, Problem Sheets 1–3 (sheet 1, sheet 2, sheet 3): sheet 1 có bài về tập bắc cầu; sheet 2 có bài dùng quy nạp chứng minh $n \notin n$, phép nhân trên $\mathbb{N}$, và
+    chứng minh mọi hệ Peano đều đẳng cấu với $(\omega; {}^+; 0)$; sheet 3 có bài về tập hữu hạn và đường đơn ánh $\omega \hookrightarrow X$.
+  - OpenSTEM Library, Set Theory and Foundations, Ch. 3 (liên kết): 15 bài tập đánh số trong §§3.2–3.6, riêng §3.3 "Infinity and the smallest inductive set" có bài giải thích vì sao $\omega$
+    là tập quy nạp nhỏ nhất.
+  - Oxford lecture notes (Olly Britton) (liên kết): có bài tập dạng "@Prove that there exists a unique least inductive set" — tức là dạng bài ra cho học viên tự chứng minh lại đúng kết quả ở
+    tien_de_vo_han.tex:17-21.
+
+  2. Đề xuất bộ bài tập cho tien_de_vo_han.tex
+
+  Lưu ý để không trùng: phần chứng minh $(\mathcal{M}; s)$ là mô hình Peano (đơn ánh của $s$, $s(n) \neq 0$, quy nạp) đã có ở so_tu_nhien.tex:39-49, nên các bài dưới đây né các kết quả đó, tập
+  trung vào tập quy nạp và $\mathcal{M}$ trước bước chuyển sang số tự nhiên. Kí hiệu dùng đúng tài liệu: $y^+ = y \cup {y}$.
