@@ -38,6 +38,7 @@ Nếu $I \neq \varnothing$ thì $\Imf(f) \neq \varnothing$, và
 \begin{equation*}
    \bigcap_{i \in I} f(i) = \bigcap \Imf(f).
 \end{equation*}
+
 Cần phân biệt khi $I = \varnothing$: theo quy ước với tập nền $x$ ở trên, $\bigcap_{i \in \varnothing} f(i) = x$, trong khi $\bigcap \Imf(f) = \bigcap \varnothing = \varnothing$.
 
 Gọi $F = \bigcup_{i \in I}f(i)$. Chúng ta gọi \defText{tích Đề-các} của họ $(f(i))_{i \in I}$ là tập hợp
@@ -65,11 +66,11 @@ $$
 
 Với mọi $\lambda \in L$, $l(\lambda)$ được xác định duy nhất và là tập con của $I$, kéo theo việc $(A(i))_{i \in l(\lambda)}$ được xác định duy nhất và là họ phần tử của $\mathfrak{P}(x)$. Do đó, $\bigcup_{i \in l(\lambda)} A(i)$ và $\bigcap_{i \in l(\lambda)} A(i)$ cũng được xác định duy nhất và đều thuộc $\mathfrak{P}(x)$. Qua đó, có thể gọi các họ $\left(\bigcup_{i \in l(\lambda)} A(i)\right)_{\lambda \in L}$ và $\left(\bigcap_{i \in l(\lambda)} A(i)\right)_{\lambda \in L}$ của $\mathfrak{P}(x)$ và khẳng định rằng $\bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$ và $\bigcap_{\lambda \in L} \left(\bigcap_{i \in l(\lambda)} A(i)\right)$ có nghĩa.
 
-\resetSubexercise Xét $a \in \bigcup_{i \in I} A(i)$ tùy ý. Khi đó, tồn tại $j \in I$ sao cho $a \in A(j)$. Do $I = \bigcup_{\lambda \in L} l(\lambda)$, tồn tại $\lambda \in L$ để $j \in l(\lambda)$. Suy ra $a \in \bigcup_{i \in l(\lambda)} A(i)$, dẫn đến $a \in \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$. Kết luận được \begin{equation*}
+\resetSubexercise Xét $a \in \bigcup_{i \in I} A(i)$ tùy ý. Khi đó, tồn tại $i \in I$ sao cho $a \in A(i)$. Do $I = \bigcup_{\lambda \in L} l(\lambda)$, tồn tại $\lambda \in L$ để $i \in l(\lambda)$. Suy ra $a \in \bigcup_{i \in l(\lambda)} A(i)$, dẫn đến $a \in \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$. Kết luận được \begin{equation*}
    \bigcup_{i \in I} A(i) \subseteq \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right).
 \end{equation*}
 
-Xem xét quan hệ bao hàm ngược lại, lấy $a \in \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$ tùy ý. Khi đó, tồn tại $\lambda \in L$ sao cho $a \in \bigcup_{i \in l(\lambda)} A(i)$. Suy ra, tồn tại $j \in l(\lambda)$ sao cho $a \in A(j)$. Vì $l(\lambda) \subseteq I$ nên $j$ cũng thuộc $I$, dẫn đến $a \in \bigcup_{i \in I} A(i)$. Và, qua đó, \begin{equation*}
+Xem xét quan hệ bao hàm ngược lại, lấy $a \in \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right)$ tùy ý. Khi đó, tồn tại $\lambda \in L$ sao cho $a \in \bigcup_{i \in l(\lambda)} A(i)$. Suy ra, tồn tại $i \in l(\lambda)$ sao cho $a \in A(i)$. Vì $l(\lambda) \subseteq I$ nên $i$ cũng thuộc $I$, dẫn đến $a \in \bigcup_{i \in I} A(i)$. Và, qua đó, \begin{equation*}
    \bigcup_{\lambda \in L} \left(\bigcup_{i \in l(\lambda)} A(i)\right) \subseteq \bigcup_{i \in I} A(i).
 \end{equation*} 
 
@@ -81,7 +82,7 @@ Do đó, kết hợp với $a \in x$, chúng ta có $\forall \lambda \in L, a \i
    \bigcap_{i \in I} A(i) \subseteq \bigcap_{\lambda \in L} \left(\bigcap_{i \in l(\lambda)} A(i)\right).
 \end{equation*}
 
-Giả sử rằng $a \in \bigcap_{\lambda \in L} \left(\bigcap_{i \in l(\lambda)} A(i)\right)$, khi đó có $a \in x$. Lấy $j \in I$ tùy ý. Một mặt, vì $I = \bigcup_{\lambda \in L} l(\lambda)$ nên tồn tại $\lambda \in L$ sao cho $j \in l(\lambda)$. Mặt khác, từ giả thiết, chúng ta có $a \in \bigcap_{i \in l(\lambda)} A(i)$, dẫn ra $a \in A(j)$. Tổng quát hóa lượng từ phổ quát, $\forall i \in I, a \in A(i).$
+Giả sử rằng $a \in \bigcap_{\lambda \in L} \left(\bigcap_{i \in l(\lambda)} A(i)\right)$, khi đó có $a \in x$. Lấy $i \in I$ tùy ý. Một mặt, vì $I = \bigcup_{\lambda \in L} l(\lambda)$ nên tồn tại $\lambda \in L$ sao cho $i \in l(\lambda)$. Mặt khác, từ giả thiết, chúng ta có $a \in \bigcap_{i' \in l(\lambda)} A(i')$, dẫn ra $a \in A(i)$. Tổng quát hóa lượng từ phổ quát, $\forall i \in I, a \in A(i).$
 Qua đó, kết hợp với $a \in x$, chúng ta có $a \in \bigcap_{i \in I}A(i)$, hay $$
    \bigcap_{\lambda \in L} \left(\bigcap_{i \in l(\lambda)} A(i)\right) \subseteq \bigcap_{i \in I} A(i).
 $$
@@ -98,7 +99,7 @@ Kết hợp hai chiều, dễ dàng có được điều phải chứng minh.
    \item $\left(\bigcap_{i \in I}A(i)\right) \cup M = \bigcap_{i \in I}\left(A(i) \cup M\right)$;
    \item $\forall i \in I, A(i) \subseteq B(i) \implies \begin{cases}
       \bigcup_{i \in I} A(i) \subseteq \bigcup_{i \in I}B(i) \\
-      \bigcap_{i \in I} A(i) \subseteq \bigcap_{i \in I}B(i) \\
+      \bigcap_{i \in I} A(i) \subseteq \bigcap_{i \in I}B(i)
    \end{cases}$;
    \item $\bigcap_{i \in I}\left(A(i) \setminus B(i)\right) = \left(\bigcap_{i \in I}A(i)\right) \setminus \left(\bigcup_{i \in I}B(i)\right)$.
 \end{enumerate} 
@@ -193,7 +194,7 @@ Nếu $e \in \bigcap_{i \in I}A(i)$, chúng ta có $e \in x$ và $\forall i \in 
 
 Tổng hợp lại, từ $\forall i \in I, A(i) \subseteq B(i)$, chúng ta suy ra được $\begin{cases}
    \bigcup_{i \in I} A(i) \subseteq \bigcup_{i \in I}B(i) \\
-   \bigcap_{i \in I} A(i) \subseteq \bigcap_{i \in I}B(i) \\
+   \bigcap_{i \in I} A(i) \subseteq \bigcap_{i \in I}B(i)
 \end{cases}$, điều phải chứng minh.
 
 \stepSubexercise Với mọi $i \in I$, chúng ta xác định được duy nhất một $A(i)$ và $B(i)$. Do đó, $A(i) \setminus B(i)$ cũng xác định duy nhất. Ngoài ra, $\forall i \in I, A(i) \setminus B(i) \subseteq x$ nên $\left(A(i) \setminus B(i)\right)_{i \in I}$ là một họ phần tử của $\mathfrak{P}(x)$.
@@ -227,7 +228,7 @@ Vì vậy, $\bigcap_{i \in I}\left(A(i) \setminus B(i)\right) = \left(\bigcap_{i
 \begin{align*}
    e \in \bigcup_{k \in K} C(k) &\iff \exists i \in I, \exists j \in J, e \in A(i) \cap B(j); \\
    e \in \bigcup_{k \in K} C(k) &\iff \exists i, \exists j, \left(i \in I \land j \in J \land e \in A(i) \cap B(j)\right); \\
-   e \in \bigcup_{k \in K} C(k) &\iff \exists i, \exists j, \left(\left(i \in I \land e \in A(i)\right) \land \left(j \in J \land e \in B(j)\right)\right). \\
+   e \in \bigcup_{k \in K} C(k) &\iff \exists i, \exists j, \left(\left(i \in I \land e \in A(i)\right) \land \left(j \in J \land e \in B(j)\right)\right).
 \end{align*}
 
 Áp dụng kết quả đã có từ giải tích vị từ --- $\exists i, \exists j, (U(i) \land V(j)) \iff \exists i, U(i) \land \exists j, V(j)$ với $U$ và $V$ là vị từ ---, chúng ta có \begin{equation*}
@@ -259,7 +260,7 @@ Vì lí do đó, $\bigcup_{k \in K} C(k) = \left(\bigcup_{i \in I}A(i)\right) \c
 \end{equation*}
 có thể viết lại được dưới dạng quen thuộc hơn là $\forall i \in I, \forall j \in J, e \in A(i) \cup B(j)$.
 
-Ngược lại, giả thiết rằng $\forall i \in I, \forall j \in J, e \in A(i) \cup B(j)$. Gọi $\mathfrak{k}$ sao cho $\mathfrak{k} \in K$, $c \in I$ và $d \in J$ sao cho $\mathfrak{k} = (c; d)$. Từ giả thiết, $e \in A(c) \cup B(d)$, suy ra $e \in D(\mathfrak{k})$. Áp dụng tqpq, $\forall k \in K, e \in D(k)$.
+Ngược lại, giả thiết rằng $\forall i \in I, \forall j \in J, e \in A(i) \cup B(j)$. Gọi $\mathfrak{k}$ sao cho $\mathfrak{k} \in K$, $c \in I$ và $d \in J$ sao cho $\mathfrak{k} = (c; d)$. Từ giả thiết, $e \in A(c) \cup B(d)$, suy ra $e \in D(\mathfrak{k})$. Áp dụng quy tắc tổng quát hóa lượng từ phổ quát, $\forall k \in K, e \in D(k)$.
 
 Kết hợp lại, quan hệ đẳng giá đã được chứng minh. Từ đó, chúng ta có được, với mọi $e$,
 \begin{align*}
@@ -277,7 +278,7 @@ Kết hợp lại, quan hệ đẳng giá đã được chứng minh. Từ đó,
 \end{align*}
 Qua đó, $\bigcap_{k \in K} D(k) = \left(\bigcap_{i \in I} A(i)\right) \cup \left(\bigcap_{j \in J} B(j)\right)$. Điều phải chứng minh.
 
-\exercise Cho $A$ và $B$ là hai tập hợp, $R$ là một quan hệ từ $A$ sang $B$. Với mọi họ $(m(i))_{i \in I}$ những tập con của $A$, chứng minh rằng $R\left[\bigcup_{i \in I} m(i)\right] = \bigcup_{i \in I} R[m(i)]$ và $R\left[\bigcap_{i \in I} m(i)\right] \subseteq \bigcap_{i \in I} R[m(i)]$.
+\exercise Cho $A$ và $B$ là hai tập hợp, $R$ là một quan hệ từ $A$ sang $B$. Với mọi tập chỉ số $I$ và mọi họ $(m(i))_{i \in I}$ những tập con của $A$ (tức $m: I \to \mathfrak{P}(A)$), chứng minh rằng $R\left[\bigcup_{i \in I} m(i)\right] = \bigcup_{i \in I} R[m(i)]$ và $R\left[\bigcap_{i \in I} m(i)\right] \subseteq \bigcap_{i \in I} R[m(i)]$.
 
 \solution
 
@@ -299,18 +300,18 @@ Bây giờ, giả thiết rằng $c \in R\left[\bigcup_{i \in I} m(i)\right]$. K
    &\exists d \in \bigcup_{i \in I}m(i), d\;R\;c; \\
    &\exists d, \left(d \in \bigcup_{i \in I}m(i) \land d\;R\;c\right); \\
    &\exists d, \left(\left(\exists i \in I, d \in m(i)\right) \land d\;R\;c\right); \\
-   &\exists d, \exists i \in I, \left(d \in m(i) \land d\;R\;c\right) \equationexplanation{áp dụng liên tiếp cttt và tqtt}; \\
+   &\exists d, \exists i \in I, \left(d \in m(i) \land d\;R\;c\right) \equationexplanation{tính chất giao hoán của lượng từ tồn tại}; \\
    &\exists d, \exists i \in I, c \in R[m(i)].
 \end{align*}
 $d$ không xuất hiện trong ``$c \in R[m(i)]$'' nên có khẳng định $\exists i \in I, c \in R[m(i)]$, dẫn đến $c \in \bigcup_{i \in I} R[m(i)]$. Vì vậy, $R\left[\bigcup_{i \in I} m(i)\right] = \bigcup_{i \in I} R[m(i)]$.
 
-Cuối cùng, hãy cho $c \in R\left[\bigcap_{i \in I} m(i)\right]$. Khi này, có $c \in B$ và tồn tại $d \in \bigcap_{i \in I}m(i)$ sao cho $d\;R\;c$. Từ đó, chúng ta có $\forall i \in I, d \in m(i)$ và $d\;R\;c$. Với mỗi $i \in I$, từ $d \in m(i)$ và $d\;R\;c$ suy ra $\exists d' \in m(i), d'\;R\;c$, tức là $c \in R[m(i)]$. Nói cách khác,
+Cuối cùng, hãy cho $c \in R\left[\bigcap_{i \in I} m(i)\right]$. Khi này, có $c \in B$ và tồn tại $d \in \bigcap_{i \in I}m(i)$ sao cho $d\;R\;c$. Từ đó, chúng ta có $\forall i \in I, d \in m(i)$ và $d\;R\;c$. Với mỗi $i \in I$, từ $d \in m(i)$ và $d\;R\;c$ suy ra $\exists \mathcal{d} \in m(i), \mathcal{d}\;R\;c$, tức là $c \in R[m(i)]$. Nói cách khác,
 \begin{equation*}
-   \forall i, \left(i \in I \implies d \in m(i) \land d\;R\;c\right) \implies \forall i, \left(i \in I \implies \exists d' \in m(i), d'\;R\;c\right).
+   \forall i, \left(i \in I \implies d \in m(i) \land d\;R\;c\right) \implies \forall i, \left(i \in I \implies \exists \mathcal{d} \in m(i), \mathcal{d}\;R\;c\right).
 \end{equation*}
-Do đó, $\forall i \in I, c \in R[m(i)]$. Kết hợp với $c \in B$ để có $c \in \bigcap_{i \in I} R[m(i)]$. Qua đó, $R\left[\bigcap_{i \in I} m(i)\right]\subseteq \bigcap_{i \in I} R[m(i)]$. Chúng ta có điều phải chứng minh.
+Do vậy, $\forall i \in I, c \in R[m(i)]$. Kết hợp với $c \in B$ để có $c \in \bigcap_{i \in I} R[m(i)]$. Qua đó, $R\left[\bigcap_{i \in I} m(i)\right]\subseteq \bigcap_{i \in I} R[m(i)]$. Chúng ta có điều phải chứng minh.
 
-\exercise Cho $A$ và $B$ là tập hợp, $f : A \to B$ là toàn ánh. Chứng minh rằng, nếu tập ảnh $\Imf(m)$ của họ $(m(i))_{i \in I}$, với $m: I \to \mathfrak{P}(B)$, là một phân hoạch của $B$, thì tập ảnh $\Imf(H)$ của họ $H = \left(f^{-1}[m(i)]\right)_{i \in I}$ là một phân hoạch của $A$.
+\exercise Cho $A$ và $B$ là tập hợp, $f : A \to B$ là toàn ánh. Cho một tập chỉ số $I$ và $m: I \to \mathfrak{P}(B)$. Chứng minh rằng, nếu tập ảnh $\Imf(m)$ của họ $(m(i))_{i \in I}$ là một phân hoạch của $B$, thì tập ảnh $\Imf(H)$ của họ $H = \left(f^{-1}[m(i)]\right)_{i \in I}$ là một phân hoạch của $A$.
 
 \solution 
 
@@ -341,7 +342,7 @@ Kết hợp các kết quả đã có, hiển nhiên có được điều phải
 \exercise[ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:liet_ke] Gọi $0$, $1$, $2$ là các tập hợp đôi một khác nhau xác định từ trước. Đặt $I = \{0; 1; 2\}$ và $A = \left\{a; b; \xNom; \alpha; \beta; \gamma\right\}$. Xây dựng ánh xạ $f$ từ $I$ vào $\mathfrak{P}(A)$ dựa theo bảng sau:
 \begin{table}[H]
    \centering
-   \caption{Định nghĩa ánh xạ $f$ trong bài \ref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:liet_ke}}
+   \caption{Định nghĩa ánh xạ $f$ trong bài \ref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:ho:liet_ke}.}
    \begin{tblr}{
       colspec = {c c c c},
       hlines,
@@ -403,7 +404,7 @@ Sử dụng quy tắc chia trường hợp, chúng ta dễ dàng có những án
 \end{align*}
 
 
-\exercise Cho tập hợp $x$ và $A$ là ánh xạ từ $I$ đến $\mathfrak{P}(x)$. Gọi $B$ và $C$ đồng thời là ánh xạ với cùng tập nguồn và tập đích với $A$. Biết rằng, $
+\exercise Cho tập hợp $x$ và $A$ là ánh xạ từ $I$ đến $\mathfrak{P}(x)$. Gọi $B$ và $C$ đồng thời là ánh xạ cùng tập nguồn và tập đích với $A$. Biết rằng, $
    \forall i \in I, \begin{cases}
       B(i) \subseteq A(i) \\
       C(i) \subseteq A(i)
