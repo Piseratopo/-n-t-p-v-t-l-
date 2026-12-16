@@ -1,9 +1,7 @@
   Nhóm A — Tập quy nạp và giao (cơ bản)
 
-  1. Giao của hai tập quy nạp là tập quy nạp. (Biến mệnh đề ở tien_de_vo_han.tex:10-15 đang chứng minh thành bài tập cho trường hợp hai tập, dùng $S \cap T = \bigcap\{S; T}$.) — dạng bài kinh
-     điển của Suppes.
   2. Cho $S$ là tập quy nạp. Chứng minh $S \cup {a}$ với $a \in S$ không đổi; còn "thêm một phần tử tùy ý" thì phá hỏng tính quy nạp. (Phản ví dụ tự dựng: tập quy nạp "lệch" khởi đầu, e.g.
-     trong $\mathcal{M}$ lấy $\{1; 2; 3; \dots}$.)
+     trong $\mathcal{M}$ lấy $\{1; 2; 3; \dots\}$.)
   3. Chứng minh $\mathfrak{P}(\mathcal{M})$ là một tập quy nạp (theo định nghĩa "chứa $\varnothing$ và đóng dưới $^+$" — kiểm tra $\varnothing \in \mathfrak{P}(\mathcal{M})$ và $y \in
      \mathfrak{P}(\mathcal{M}) \Rightarrow y^+ \in \mathfrak{P}(\mathcal{M})$). Bài này gây ngạc nhiên lành mạnh: tập quy nạp không cần đếm được theo trực giác.
 
