@@ -222,7 +222,7 @@ Vậy tập giá trị của $f(x)$ là $\mathbb{R} \setminus \left\{0; \frac{1}
       \stepcounter{subexercise}
       \arabic{subexercise}. Để ý rằng $x^2 + x + 1 = \left(x + \frac{1}{2}\right)^2 + \frac{3}{4} \geq \frac{3}{4}$ với mọi giá trị thực của $x$. Cho nên $f(x) = \frac{1}{x^2 + x + 1}$ là hai số dương chia cho nhau luôn có nghĩa. Cho nên, tập xác định của $f(x)$ là $\mathbb{R}$.
 
-      Cũng từ $x^2 + x + 1 \geq \frac{3}{4}$ mà chúng ta có $\frac{1}{x^2 + x + 1} \leq \frac{4}{3}$ \textcolor{colorEmphasis}{(Cùng chia cả hai vế cho số dương $\frac{3(x^2 + x + 1)}{4}$)}.
+      Cũng từ $x^2 + x + 1 \geq \frac{3}{4}$ mà chúng ta có $\frac{1}{x^2 + x + 1} \leq \frac{4}{3}$ (Cùng chia cả hai vế cho số dương $\frac{3(x^2 + x + 1)}{4}$).
       
       Ngoài ra, do là phép chia hai số dương nên $\frac{1}{x^2 + x + 1} > 0$. Do đó, $0 < f(x) \leq \frac{4}{3}$.
 
@@ -263,7 +263,7 @@ Vậy tập giá trị của $f(x)$ là $\mathbb{R} \setminus \left\{0; \frac{1}
       \arabic{subexercise}. Để $f(x)$ có nghĩa thì mẫu số phải khác $0$. Có:
       \begin{align*}
          2x^2 + 5x - 3 &\neq 0 \\
-         \iff (2x - 1)(x + 3) &\neq 0 \qquad \parbox[c]{0.36\textwidth}{\textcolor{colorEmphasis}{(Phân tích đa thức thành nhân tử.)}}\\
+         \iff (2x - 1)(x + 3) &\neq 0 \qquad \parbox[c]{0.36\textwidth}{(Phân tích đa thức thành nhân tử.)}\\
          \iff x &\notin \left\{\frac{1}{2}; -3\right\}.
       \end{align*}
 
@@ -619,10 +619,10 @@ Giải phương trình:
 \begin{align}
    &\frac{24}{x + 2} + \frac{24}{x^2 - 5x + 6} = x^2 \nonumber\\
    \iff &\frac{24}{x + 2} + \frac{24}{(x - 2)(x - 3)} - x^2 = 0 \nonumber\\
-   \implies &24(x - 2)(x - 3) + 24(x + 2) - x^2(x - 2)(x - 3)(x + 2) = 0 \qquad \textcolor{colorEmphasis}{\begin{aligned}
+   \implies &24(x - 2)(x - 3) + 24(x + 2) - x^2(x - 2)(x - 3)(x + 2) = 0 \qquad \begin{aligned}
       &\text{Nhân cả hai vế với}\\
       &\text{$(x + 2)(x - 2)(x - 3)$.}
-   \end{aligned}} \nonumber\\
+   \end{aligned} \nonumber\\
    \iff &\left(24x^2 - 120x + 144\right) + \left(24x + 48\right) - \left(x^5 - 3x^4 - 4x^3 + 12x^2\right) = 0 \nonumber\\
    \iff &-x^5 + 3x^4 + 4x^3 + 12x^2 - 96x + 144 = 0 \nonumber\\
    \iff &\left(4 - x\right)\left(x^4 + x^3 - 12x + 48\right) = 0 \label{eq:ham_so_mot_bien:phan_thuc:ptpt7}
@@ -630,7 +630,7 @@ Giải phương trình:
 
 Nhìn thấy ngay được, phương trình (\ref{eq:ham_so_mot_bien:phan_thuc:ptpt7}) có nghiệm $x = 4$. Xét trường hợp còn lại, đặt $f(x) = x^4 + x^3 - 12x + 48 = x(x - 2)\left(x^2 + 3x + 6\right) + 48$. Chúng ta sẽ chứng minh $f(x) > 0$ với mọi $x \in \mathbb{R}$. Chia làm hai trường hợp:
 
-\textcolor{colorEmphasisCyan}{Trường hợp một --- $0 \leq x \leq 2$}: Chúng ta sẽ chặn giá trị của những thành phần sau:
+Trường hợp một --- $0 \leq x \leq 2$: Chúng ta sẽ chặn giá trị của những thành phần sau:
 
 \begin{itemize}
    \item $x(x - 2)$: \begin{align}
@@ -664,7 +664,7 @@ Kết hợp giữa \eqref{eq:ham_so_mot_bien:phan_thuc:ptpt7_1} và \eqref{eq:ha
 
 Qua đó, chúng ta có được $f(x) = 0$ không có nghiệm trong đoạn $\left[0; 2\right]$.
 
-\textcolor{colorEmphasis}{Trường hợp hai --- $x < 0$ hoặc $x > 2$}: Dễ dàng nhận thấy $x$ và $x - 2$ cùng dấu cho nên $x(x - 2) > 0$. Ngoài ra, đã có $x^2 + 3x + 6 > 0$ cho nên $x\left(x - 2\right)\left(x^2 + 3x + 6\right) > 0$. Suy ra, $f(x) > 0$ vói mọi $x \in \left)0; 2\right($.
+Trường hợp hai --- $x < 0$ hoặc $x > 2$: Dễ dàng nhận thấy $x$ và $x - 2$ cùng dấu cho nên $x(x - 2) > 0$. Ngoài ra, đã có $x^2 + 3x + 6 > 0$ cho nên $x\left(x - 2\right)\left(x^2 + 3x + 6\right) > 0$. Suy ra, $f(x) > 0$ vói mọi $x \in \left)0; 2\right($.
 
 Kết hợp cả hai trường hợp, chúng ta có $f(x) > 0$ với mọi $x \in \mathbb{R}$ như cần phải chứng minh.
 

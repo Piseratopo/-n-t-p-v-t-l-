@@ -6,7 +6,7 @@ Phép thử nhanh cho từng câu là đọc to lên và tự hỏi có giảng 
 
 ## 1. Quy chuẩn văn bản, chính tả và xưng hô
 
-- **Chính tả và ngữ pháp:** Tuân thủ quy tắc chính tả và ngữ pháp tiếng Việt hiện hành. Áp dụng quy tắc viết `i` sau một phụ âm (ví dụ: viết `vật lí`, `lí thuyết`, `định lí`, `kí hiệu`, `lí do` thay vì `vật lý`, `lý thuyết`, `định lý`, `ký hiệu`, `lý do`; nhưng vẫn viết `quy tắc`, `duy nhất`, `suy ra` vì trước `y` là nguyên âm `u`).
+- **Chính tả và ngữ pháp:** Tuân thủ quy tắc chính tả và ngữ pháp tiếng Việt hiện hành. Áp dụng quy tắc viết `i` sau một phụ âm (ví dụ: viết `vật lí`, `lí thuyết`, `định lí`, `kí hiệu`, `lí do` thay vì `vật lý`, `lý thuyết`, `định lý`, `ký hiệu`, `lý do`; nhưng vẫn viết `quy tắc`, `duy nhất`, `suy ra` vì trước `y` là nguyên âm `u`). Tương tự, viết `thi` thay vì `thy`. Không đổi `tay`, `quy` và các trường hợp tương tự vì trước `y` là nguyên âm (`a`, `u`), không phải phụ âm.
 - **Xưng hô cố định:**
    - Ngôi thứ nhất số ít: dùng `tác giả`.
    - Ngôi thứ hai: dùng `bạn đọc`.

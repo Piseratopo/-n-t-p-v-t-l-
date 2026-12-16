@@ -1,10 +1,3 @@
-  Nhóm A — Tập quy nạp và giao (cơ bản)
-
-  2. Cho $S$ là tập quy nạp. Chứng minh $S \cup {a}$ với $a \in S$ không đổi; còn "thêm một phần tử tùy ý" thì phá hỏng tính quy nạp. (Phản ví dụ tự dựng: tập quy nạp "lệch" khởi đầu, e.g.
-     trong $\mathcal{M}$ lấy $\{1; 2; 3; \dots\}$.)
-  3. Chứng minh $\mathfrak{P}(\mathcal{M})$ là một tập quy nạp (theo định nghĩa "chứa $\varnothing$ và đóng dưới $^+$" — kiểm tra $\varnothing \in \mathfrak{P}(\mathcal{M})$ và $y \in
-     \mathfrak{P}(\mathcal{M}) \Rightarrow y^+ \in \mathfrak{P}(\mathcal{M})$). Bài này gây ngạc nhiên lành mạnh: tập quy nạp không cần đếm được theo trực giác.
-
   Nhóm B — Tập bắc cầu (bài đã hẹn trong todo.md:19)
 
   4. Định nghĩa: $x$ là tập bắc cầu nếu $\forall y \in x,\ y \subseteq x$. Chứng minh: (a) $\varnothing$ bắc cầu; (b) $x$ bắc cầu $\Rightarrow x^+$ bắc cầu; (c) mọi phần tử của $\mathcal{M}$
@@ -29,5 +22,5 @@
   8. Tập hữu hạn di truyền: định nghĩa inductive $HF$ là tập nhỏ nhất thỏa: $\varnothing \in HF$ và đóng dưới $x, y \mapsto {x; y}$. Chứng minh mọi số tự nhiên (phần tử của $\mathcal{M}$)
      thuộc $HF$, và $HF$ không là tập quy nạp theo nghĩa của tiên đề (nó chứa $\varnothing$ nhưng không chứa mọi $y^+$… kiểm tra $y^+ \in HF$ luôn đúng? — học viên tự xét: $y^+ = y \cup {y}$
      có thuộc $HF$ không nếu $y \in HF$). (Theo Enderton Ch. 4 và Hrbacek–Jech — bài mẫu mực để nối sang "mô hình $HF$ của số học yếu".)
-  9. Bao bắc cầu: cho tập $x$ bất kì, chứng minh tồn tại tập bắc cầu nhỏ nhất chứa $x$ (đặt bằng giao của họ các tập bắc cầu chứa $x$). (Mở rộng kỹ thuật giao ở tien_de_vo_han.tex:17-19 sang
+  9. Bao bắc cầu: cho tập $x$ bất kì, chứng minh tồn tại tập bắc cầu nhỏ nhất chứa $x$ (đặt bằng giao của họ các tập bắc cầu chứa $x$). (Mở rộng kí thuật giao ở tien_de_vo_han.tex:17-19 sang
      tính chất khác — bài tập chuyển giao phương pháp.)
