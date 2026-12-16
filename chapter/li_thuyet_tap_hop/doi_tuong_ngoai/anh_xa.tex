@@ -184,7 +184,7 @@ Chứng minh rằng $g$ là ánh xạ thác triển của $f$.
 
 Xét một phần tử $c \in C$. Có hai trường hợp có thể xảy ra,
 \begin{itemize}
-   \item Trường hợp \coloringCrimson{$c \in A$}: Do $f: A \to B$ là một ánh xạ và $c \in A$, tồn tại một phần tử $y_c \in B$ sao cho $y_c = f(c)$. Theo định nghĩa của $g$, $c \in A$ và $y_c = f(c)$ cho $c\;g\;y_c$. Vậy, xác định được $y_c$ để $c\;g\;y_c$.
+   \item Trường hợp $c \in A$: Do $f: A \to B$ là một ánh xạ và $c \in A$, tồn tại một phần tử $y_c \in B$ sao cho $y_c = f(c)$. Theo định nghĩa của $g$, $c \in A$ và $y_c = f(c)$ cho $c\;g\;y_c$. Vậy, xác định được $y_c$ để $c\;g\;y_c$.
    
    Tiếp theo, chúng ta chứng minh tại sao giá trị $y_c$ này là duy nhất. Giả sử có thêm $y_{cc}$ thỏa mãn $c\;g\;y_{cc}$. Theo định nghĩa $g$, chúng ta có $
       \left[\begin{aligned}
@@ -193,7 +193,7 @@ Xét một phần tử $c \in C$. Có hai trường hợp có thể xảy ra,
       \end{aligned}\right..
    $ Do $c \in A$ nên $\overline{c \notin A \land y = b}$ và kéo theo $y_{cc} = f(c) = y_c$. Và vì thế, $y_c$ là duy nhất.
 
-   \item Trường hợp \coloringDodgerblue{$c \notin A$}: Vì $c \notin A$ và $b = b$, nên $c\;g\;b$. 
+   \item Trường hợp $c \notin A$: Vì $c \notin A$ và $b = b$, nên $c\;g\;b$. 
    
    Để chứng minh $c$ chỉ có mối quan hệ duy nhất với $b$, tương tự như trước, giả sử có $\yNom$ nữa sao cho $c\;g\;\yNom$. Chúng ta có $\neg c \in A$ nên $\overline{c \in A \land \yNom = f(c)}$, dẫn đến phải có $\yNom = b$.
 \end{itemize}
@@ -498,9 +498,9 @@ Chiều thuận đã được chứng minh đơn giản, nhưng chiều ngược
       \forall (a; b) \in x^2, (f(a) = f(b) \implies g(a) = g(b))
    \end{cases},
 \end{equation*}
-chúng ta sẽ cần xét một số trường hợp. Nếu \coloringCrimson{$y = \varnothing$}, vì có $f:x \to y$ nên dễ thấy $x = f = \varnothing$. $x = \varnothing$ cũng kéo theo $g = \varnothing$. Tồn tại $h = \varnothing$ thỏa mãn $h \circ f = g$.
+chúng ta sẽ cần xét một số trường hợp. Nếu $y = \varnothing$, vì có $f:x \to y$ nên dễ thấy $x = f = \varnothing$. $x = \varnothing$ cũng kéo theo $g = \varnothing$. Tồn tại $h = \varnothing$ thỏa mãn $h \circ f = g$.
 
-Còn trong trường hợp \coloringDodgerblue{$y \neq \varnothing$}, $z = \varnothing \implies y =\varnothing$ suy ra $z \neq \varnothing$. Xây dựng quan hệ $H$ thỏa mãn
+Còn trong trường hợp $y \neq \varnothing$, $z = \varnothing \implies y =\varnothing$ suy ra $z \neq \varnothing$. Xây dựng quan hệ $H$ thỏa mãn
 \begin{equation*}
    \forall c \in y, \forall d \in z, \left(c\;H\;d \iff \left[\begin{aligned}
       \exists &e \in x, \left(c = f(e) \land d = g(e)\right) \\
@@ -514,7 +514,7 @@ Chúng ta có $
       \exists &e \in x, c = f(e) \\
       \nexists &e \in x, c = f(e)
    \end{aligned}\right..
-$ Nếu \coloringJade{$\exists e \in x, c = f(e)$}, tồn tại $i = g(e)$, dẫn đến $c\;H\;i$. Ngoài ra, giả sử có $j$ sao cho $c\;H\;j$, phải có $k \in x$ sao cho $c = f(k)$ và $j = g(k)$. Có $f(e) = f(k) = c$ nên $g(e) = g(k)$ hay $i = j$. Vì thế, tồn tại duy nhất một $d \in z$ sao cho $c\;H\;d$ trong trường hợp này. Còn nếu \coloringWisteria{$\overline{\exists e \in x, c = f(e)}$}, chúng ta thấy ngay được $c\;H\;Z$ và cũng chỉ có thể có $Z$ là có quan hệ $H$ với $c$. Kết hợp hai trường hợp, từ định nghĩa ánh xạ, chúng ta có 
+$ Nếu $\exists e \in x, c = f(e)$, tồn tại $i = g(e)$, dẫn đến $c\;H\;i$. Ngoài ra, giả sử có $j$ sao cho $c\;H\;j$, phải có $k \in x$ sao cho $c = f(k)$ và $j = g(k)$. Có $f(e) = f(k) = c$ nên $g(e) = g(k)$ hay $i = j$. Vì thế, tồn tại duy nhất một $d \in z$ sao cho $c\;H\;d$ trong trường hợp này. Còn nếu $\overline{\exists e \in x, c = f(e)}$, chúng ta thấy ngay được $c\;H\;Z$ và cũng chỉ có thể có $Z$ là có quan hệ $H$ với $c$. Kết hợp hai trường hợp, từ định nghĩa ánh xạ, chúng ta có 
 \begin{equation*}
    \forall c \in y, \exists ! d \in z, c\;H\;d,
 \end{equation*}
@@ -1213,8 +1213,8 @@ Giả sử $A \cup B = E$, xét các phần tử $\xNom$ và $\yNom$ cùng thu�
    B \setminus \xNom = B \setminus \yNom
 \end{cases}$. Lấy $x$ tùy ý thuộc vào $\xNom$. Chia làm hai trường hợp:
 \begin{itemize}
-   \item Nếu \coloringCrimson{$x \in A$}, có $x \in A \cap \xNom$. Vì $A \cap \xNom = A \cap \yNom$, $x \in A \cap \yNom$. Từ đó, có được $x \in \yNom$.
-   \item Nếu \coloringDodgerblue{$x \notin A$}, có $x \in \xNom$ nên phải có $x \in E$. Ngoài ra, $A \cup B = E$ dẫn đến $x \in B$, kéo theo $x \notin B \setminus \xNom$. Vì $B \setminus \xNom = B \setminus \yNom$, $x$ không thể nằm trong $B \setminus \yNom$. Vì đã có $x \in B$, cần phải có $x \in \yNom$.
+   \item Nếu $x \in A$, có $x \in A \cap \xNom$. Vì $A \cap \xNom = A \cap \yNom$, $x \in A \cap \yNom$. Từ đó, có được $x \in \yNom$.
+   \item Nếu $x \notin A$, có $x \in \xNom$ nên phải có $x \in E$. Ngoài ra, $A \cup B = E$ dẫn đến $x \in B$, kéo theo $x \notin B \setminus \xNom$. Vì $B \setminus \xNom = B \setminus \yNom$, $x$ không thể nằm trong $B \setminus \yNom$. Vì đã có $x \in B$, cần phải có $x \in \yNom$.
 \end{itemize}
 Trong mọi trường hợp $x \in \yNom$, nên $\xNom \subseteq \yNom$. Chứng minh tương tự, cũng có được $\xNom \supseteq \yNom$. Vì vậy, $\xNom = \yNom$ từ $g\left(\xNom\right) = g\left(\yNom\right)$, hay, $g$ đơn ánh. Qua đó, \begin{center}
    $g$ đơn ánh $\iff A \cup B = E$.
@@ -1273,9 +1273,9 @@ Theo tính chất của phép hợp, có $\begin{cases}
    B \cap (E \setminus x) = \varnothing
 \end{cases}$. Biến đổi từng bộ phận, từ $A \cap x = \varnothing$, tức là $A$ và $x$ không có phần tử chung, mọi phần tử trong $x$ đều không thuộc $A$, mà $x \subseteq E$ nên $x \subseteq E \setminus A$. Từ $B \cap (E \setminus x) = \varnothing$, không có phần tử chung giữa $B$ và $E \setminus x$. Nhận thấy rằng $B \subseteq E$, nên để $B \cap (E \setminus x) = \varnothing$ thì mọi phần tử trong $B$ cũng phải nằm trong $x$, dẫn đến $B \subseteq x$. Một hệ quả chúng ta có thể suy ra được là $B \subseteq E \setminus A$. 
 
-Xét hai trường hợp. Trường hợp \coloringCrimson{$A \cap B \neq \varnothing$}, khi đó có phần tử $e$ nằm trong cả $A$ và $B$, dẫn đến $e \in B \land e \notin E \setminus A$. Từ đó, $B \nsubseteq E \setminus A$, sinh ra mâu thuẫn với hệ quả trước đó.
+Xét hai trường hợp. Trường hợp $A \cap B \neq \varnothing$, khi đó có phần tử $e$ nằm trong cả $A$ và $B$, dẫn đến $e \in B \land e \notin E \setminus A$. Từ đó, $B \nsubseteq E \setminus A$, sinh ra mâu thuẫn với hệ quả trước đó.
 
-Trong trường hợp còn lại --- \coloringDodgerblue{$A \cap B = \varnothing$} ---, khi đó, mọi phần tử thuộc $B$ thì không thuộc $A$, cho nên $B \subseteq E \setminus A$ xảy ra là tất yếu. Chúng ta có mối quan hệ kéo theo \begin{equation*}
+Trong trường hợp còn lại --- $A \cap B = \varnothing$ ---, khi đó, mọi phần tử thuộc $B$ thì không thuộc $A$, cho nên $B \subseteq E \setminus A$ xảy ra là tất yếu. Chúng ta có mối quan hệ kéo theo \begin{equation*}
    f(x) = A \cap B = \varnothing \implies B \subseteq x \land x \subseteq E \setminus A.
 \end{equation*}
 
@@ -1425,13 +1425,13 @@ Trong cả hai trường hợp $x \in C$ và $x \notin C$, chỉ tồn tại duy
 
 Xét $i$ và $j$ cùng thuộc $A$ sao cho $i \neq j$. Chia làm các trường hợp:
 \begin{itemize}
-   \item \coloringCrimson{$i \in C$ và $j \in C$} cho chúng ta $\begin{cases}
+   \item $i \in C$ và $j \in C$ cho chúng ta $\begin{cases}
       h(i) = m(i) \\
       h(j) = m(j)
    \end{cases}$. Do $m$ song ánh nên $m(i) \neq m(j)$, dẫn đến $h(i) \neq h(j)$. Qua đó, $h(i) \neq h(j)$.
-   \item \coloringDodgerblue{$i \notin C$ và $j \notin C$} cho $h(i) = n^{-1}(i)$ và $h(j) = n^{-1}(j)$. Tương tự, vì $n^{-1}$ song ánh nên $h(i) \neq h(j)$.
-   \item \coloringJade{$i \in C$ và $j \notin C$}, chúng ta có $h(i) \in D \land h(j) \notin D$ nên $h(i) \neq h(j)$.
-   \item \coloringWisteria{$i \notin C$ và $j \in C$}, $h(i) \neq h(j)$ do $h(i) \notin D \land h(j) \in D$.
+   \item $i \notin C$ và $j \notin C$ cho $h(i) = n^{-1}(i)$ và $h(j) = n^{-1}(j)$. Tương tự, vì $n^{-1}$ song ánh nên $h(i) \neq h(j)$.
+   \item $i \in C$ và $j \notin C$, chúng ta có $h(i) \in D \land h(j) \notin D$ nên $h(i) \neq h(j)$.
+   \item $i \notin C$ và $j \in C$, $h(i) \neq h(j)$ do $h(i) \notin D \land h(j) \in D$.
 \end{itemize}
 Mọi trường hợp đều suy ra $h(i) \neq h(j)$. Vì thế, $h$ đơn ánh.
 
@@ -1543,7 +1543,7 @@ Vì $S$ phản xạ, phản đối xứng và bắc cầu nên $S$ là một qua
 
 \resetSubexercise Một ánh xạ đơn điệu khi và chỉ khi ánh xạ đó tăng hoặc giảm. Từ đó, chúng ta có thể xét các trường hợp có thể của $f$ và $g$.
 
-Trường hợp \coloringCrimson{$f$ và $g$ cùng tăng}, với mọi $a$ và $b$ thuộc $A$, do $f$ tăng nên \begin{equation*}
+Trường hợp $f$ và $g$ cùng tăng, với mọi $a$ và $b$ thuộc $A$, do $f$ tăng nên \begin{equation*}
    a \preccurlyeq_A b \implies f(a) \preccurlyeq_B f(b).
 \end{equation*}
 Vì $g$ tăng nên 
@@ -1552,7 +1552,7 @@ Vì $g$ tăng nên
 \end{equation*}
 Do đó, $a \preccurlyeq_A b \implies (g \circ f)(a) \preccurlyeq_C (g \circ f)(b)$ với mọi $a$, $b$ thuộc $A$. Chúng ta có $g \circ f$ tăng.
 
-Trong trường hợp \coloringDodgerblue{$f$ tăng và $g$ giảm}, với mọi $a$ và $b$ thuộc $A$, chúng ta có biến đổi 
+Trong trường hợp $f$ tăng và $g$ giảm, với mọi $a$ và $b$ thuộc $A$, chúng ta có biến đổi 
 \begin{align*}
    a \preccurlyeq_A b &\implies f(a) \preccurlyeq_B f(b); \\
    a \preccurlyeq_A b &\implies g(f(b)) \preccurlyeq_C g(f(a)) \equationexplanation{$f(a) \preccurlyeq_B f(b) \implies g(f(b)) \preccurlyeq_C g(f(a))$};\\
@@ -1560,7 +1560,7 @@ Trong trường hợp \coloringDodgerblue{$f$ tăng và $g$ giảm}, với mọi
 \end{align*}
 Vì vậy, $g \circ f$ giảm.
 
-Tương tự, nếu \coloringJade{$f$ giảm và $g$ tăng}, với mọi $a$ và $b$ thuộc $A$,
+Tương tự, nếu $f$ giảm và $g$ tăng, với mọi $a$ và $b$ thuộc $A$,
 \begin{align*}
    a \preccurlyeq_A b &\implies f(b) \preccurlyeq_B f(a);\\
    a \preccurlyeq_A b &\implies g(f(b)) \preccurlyeq_C g(f(a)) \equationexplanation{$f(b) \preccurlyeq_B f(a) \implies g(f(b)) \preccurlyeq_C g(f(a))$};\\
@@ -1568,7 +1568,7 @@ Tương tự, nếu \coloringJade{$f$ giảm và $g$ tăng}, với mọi $a$ và
 \end{align*}
 Cho nên, $g \circ f$ giảm.
 
-Nếu \coloringWisteria{$f$ và $g$ cùng giảm}, với mọi $a$ và $b$ thuộc $A$,
+Nếu $f$ và $g$ cùng giảm, với mọi $a$ và $b$ thuộc $A$,
 \begin{align*}
    a \preccurlyeq_A b &\implies f(b) \preccurlyeq_B f(a);\\
    a \preccurlyeq_A b &\implies g(f(a)) \preccurlyeq_C g(f(b));\\
