@@ -18,9 +18,9 @@ Gọi $S$ là một tập quy nạp. Xây dựng tập $\mathcal{M}$ được x�
 \begin{equation*}
    \mathcal{M} = \bigcap\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}.
 \end{equation*}
-Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\} \neq \varnothing$ do $S \in \left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}$. Theo tính chất vừa chứng minh, $\mathcal{M}$ là tập quy nạp. Ngoài ra, với mọi tập quy nạp $T$, vì $\{S; T\}$ khác rỗng và các phần tử của nó đều là tập quy nạp nên $S \cap T = \bigcap \{S; T\}$ cũng là một tập quy nạp. Mặt khác, $S \cap T \subseteq S$ nên $S \cap T$ là một tập quy nạp trong $\mathfrak{P}(S)$, kéo theo $\mathcal{M} \subseteq S \cap T$. Vì vậy, $\mathcal{M} \subseteq T$ với mọi tập $T$ quy nạp, hay $\mathcal{M}$ là tập quy nạp nhỏ nhất. Hơn nữa, nếu $\mNom$ cũng là một tập quy nạp nhỏ nhất (chẳng hạn được xây dựng tương tự từ một tập quy nạp khác thay cho $S$), thì do cả $\mathcal{M}$ và $\mNom$ đều là tập quy nạp nên $\mathcal{M} \subseteq \mNom$ và $\mNom \subseteq \mathcal{M}$, suy ra $\mNom = \mathcal{M}$. Như vậy, tập quy nạp nhỏ nhất $\mathcal{M}$ là duy nhất và không phụ thuộc vào cách chọn $S$. Tập quy nạp nhỏ nhất này được gọi là \defText{tập số tự nhiên Phôn Nôi-man}\footnote{John von Neumann (1903--1957).}.
+Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\} \neq \varnothing$ do $S \in \left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}$. Theo tính chất vừa chứng minh, $\mathcal{M}$ là tập quy nạp. Ngoài ra, với mọi tập quy nạp $T$, vì $\{S; T\}$ khác rỗng và các phần tử của nó đều là tập quy nạp nên $S \cap T = \bigcap \{S; T\}$ cũng là một tập quy nạp. Mặt khác, $S \cap T \subseteq S$ nên $S \cap T$ là một tập quy nạp trong $\mathfrak{P}(S)$, kéo theo $\mathcal{M} \subseteq S \cap T$. Vì vậy, $\mathcal{M} \subseteq T$ với mọi tập $T$ quy nạp, hay $\mathcal{M}$ là tập quy nạp nhỏ nhất. Hơn nữa, nếu $\mNom$ cũng là một tập quy nạp nhỏ nhất (chẳng hạn được xây dựng tương tự từ một tập quy nạp khác thay cho $S$), thì do cả $\mathcal{M}$ và $\mNom$ đều là tập quy nạp nên $\mathcal{M} \subseteq \mNom$ và $\mNom \subseteq \mathcal{M}$, suy ra $\mNom = \mathcal{M}$. Như vậy, tập quy nạp nhỏ nhất $\mathcal{M}$ là duy nhất và không phụ thuộc vào cách chọn $S$. Tập quy nạp nhỏ nhất này được gọi là \defText{tập số tự nhiên Phôn Nôi-man}\footnote{John von Neumann (1903--1957).}. Trong tài liệu này, kí hiệu tập số tự nhiên Phôn Nôi-man sẽ luôn là $\mathcal{M}$.
 
-\exercise Định nghĩa $x$ là \defText{tập bắc cầu} nếu $\forall y \in x, y \subseteq x$. Gọi $\mathcal{M}$ là tập số tự nhiên Phôn Nôi-man. Chứng minh rằng 
+\exercise Định nghĩa $x$ là \defText{tập bắc cầu} nếu $\forall y \in x, y \subseteq x$. Chứng minh rằng 
 \begin{enumerate}
    \item $x$ bắc cầu thì $x^+$ cũng bắc cầu;
    \item mọi phần tử của $\mathcal{M}$ và chính $\mathcal{M}$ đều là tập bắc cầu.
@@ -34,3 +34,12 @@ Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy n�
    B = \left\{m \in \mathcal{M} \mid m \text{~là tập bắc cầu} \land m \subseteq \mathcal{M}\right\}
 $$
 theo tiên đề tách. Trước hết, có $\varnothing \in B$ do, dễ thấy, $\varnothing$ là tập bắc cầu và $\varnothing \subseteq \mathcal{M}$. Giả sử $m \in B$, theo phần trước, $m^+$ cũng là tập bắc cầu. Hơn nữa, vì $m \subseteq \mathcal{M}$ ($m \in B$) và $\{m\} \subseteq \mathcal{M}$ ($m \in \mathcal{M}$) nên hiển nhiên rằng $m^+ \subseteq \mathcal{M}$. Vậy, $m^+ \in B$. Do đó, $B$ là tập quy nạp khác rỗng và $B \subseteq \mathcal{M}$. Vì $\mathcal{M}$ là tập quy nạp nhỏ nhất nên $\mathcal{M} \subseteq B$, suy ra $\mathcal{M} = B$. Như vậy, mọi phần tử của $\mathcal{M}$ và chính $\mathcal{M}$ đều là tập bắc cầu, dẫn đến điều phải chứng minh.
+
+\exercise Chứng minh với mọi $m \in \mathcal{M}$, nếu $m \neq \varnothing$ thì luôn tồn tại $n$ cũng thuộc $\mathcal{M}$ sao cho $n^+ = m$. 
+
+\solution 
+
+Đặt $$H = \left\{m \in \mathcal{M} \mid m = \varnothing \lor \exists n \in \mathcal{M}, n^+ = m\right\}.$$
+Trước hết, $\varnothing \in H$ là hiển nhiên. Sau đó, xét một phần tử $h$ từ $\mathcal{M}$ sao cho $h \in H$. Chắc chắn rằng, $h^+$ cũng thuộc $H$ (do $h \in \mathcal{M}$ là phần tử để\dots $h^+ = h^+$). Vì vậy, $H$ là một tập quy nạp, nên $\mathcal{M} \subseteq H$ do tính chất của $\mathcal{M}$. Ngoài ra, từ hệ quả của tiên đề tách, $H \subseteq \mathcal{M}$. Do đó, $H$ với $\mathcal{M}$ bằng nhau.
+
+Chúng ta có với mọi $m \in \mathcal{M}$, $m = \varnothing$ hoặc tồn tại $n$ cũng thuộc $\mathcal{M}$ sao cho $n^+ = m$. Từ đó, việc suy ra điều phải chứng minh là hiển nhiên.
