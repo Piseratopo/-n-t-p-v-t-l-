@@ -43,3 +43,24 @@ theo tiên đề tách. Trước hết, có $\varnothing \in B$ do, dễ thấy,
 Trước hết, $\varnothing \in H$ là hiển nhiên. Sau đó, xét một phần tử $h$ từ $\mathcal{M}$ sao cho $h \in H$. Chắc chắn rằng, $h^+$ cũng thuộc $H$ (do $h \in \mathcal{M}$ là phần tử để\dots $h^+ = h^+$). Vì vậy, $H$ là một tập quy nạp, nên $\mathcal{M} \subseteq H$ do tính chất của $\mathcal{M}$. Ngoài ra, từ hệ quả của tiên đề tách, $H \subseteq \mathcal{M}$. Do đó, $H$ với $\mathcal{M}$ bằng nhau.
 
 Chúng ta có với mọi $m \in \mathcal{M}$, $m = \varnothing$ hoặc tồn tại $n$ cũng thuộc $\mathcal{M}$ sao cho $n^+ = m$. Từ đó, việc suy ra điều phải chứng minh là hiển nhiên.
+
+\exercise Giả sử có $HF$ là tập thỏa mãn các điều kiện:
+\begin{itemize}
+   \item $\varnothing \in HF$;
+   \item với mọi $x$ và $y$ cùng thuộc $HF$, có $x \cup \{y\} \in HF$.
+\end{itemize}
+Chứng minh rằng
+\begin{multicols}{2}
+   \begin{enumerate}
+      \item $HF$ là một tập quy nạp;
+      \item $\mathcal{M} \neq HF$;
+      \item không có phần tử nào trong $HF$ là tập quy nạp;
+      \item $\mathcal{M} \notin HF$.
+   \end{enumerate}
+\end{multicols}
+
+\solution 
+
+\resetSubexercise Với mọi $y \in HF$, áp dụng điều kiện thứ hai, có được $y \cup \{y\} \in HF$. Do đó, $\forall y \in HF, y^+ \in HF$. Kết hợp với điều kiện thứ nhất, chúng ta khẳng định được $HF$ là một tập quy nạp. Điều phải chứng minh.
+
+\stepSubexercise Đặt $1 = \varnothing \cup \{\varnothing\} = \varnothing^+$, thuộc vào $HF$.
