@@ -53,9 +53,7 @@ Chứng minh rằng
 \begin{multicols}{2}
    \begin{enumerate}
       \item $HF$ là một tập quy nạp;
-      \item $\mathcal{M} \neq HF$;
-      \item không có phần tử nào trong $HF$ là tập quy nạp;
-      \item $\mathcal{M} \notin HF$.
+      \item $\mathcal{M} \neq HF$.
    \end{enumerate}
 \end{multicols}
 
@@ -63,4 +61,21 @@ Chứng minh rằng
 
 \resetSubexercise Với mọi $y \in HF$, áp dụng điều kiện thứ hai, có được $y \cup \{y\} \in HF$. Do đó, $\forall y \in HF, y^+ \in HF$. Kết hợp với điều kiện thứ nhất, chúng ta khẳng định được $HF$ là một tập quy nạp. Điều phải chứng minh.
 
-\stepSubexercise Đặt $1 = \varnothing \cup \{\varnothing\} = \varnothing^+$, thuộc vào $HF$.
+\stepSubexercise Đầu tiên, chúng ta chứng minh một tính chất của số tự nhiên Phôn Nôi-man. Đặt $
+   N = \{n \in \mathcal{M} \mid n = \varnothing \lor \varnothing \in n\}.
+$
+Thứ nhất, hiển nhiên có $\varnothing \in N$. Thứ hai, nếu như $n \in N$, sẽ suy ra $n= \varnothing$ hoặc $\varnothing \in n$. Xét trường hợp $n = \varnothing$, chúng ta có $$n^+ = n \cup \{n\} = \varnothing \cup \{\varnothing\} = \{\varnothing\},$$  
+dẫn đến $\varnothing \in n^+$. Trong trường hợp còn lại --- $n \ni \varnothing$ ---, dễ thấy khi đó $\varnothing \in n \cup \{n\}$ và cũng dẫn đến $\varnothing \in n^+$. Qua đó, chúng ta có  
+$$
+   \forall n \in N, n^+ \in N.
+$$
+Từ hai tính chất vừa chứng minh, suy ra được $N$ là một tập quy nạp, kéo theo $N \subseteq \mathcal{M}$. Lại có $\mathcal{M} \subseteq N$, nên $N = \mathcal{M}$. Chúng ta có mọi phần tử trong $\mathcal{M}$, hoặc bằng tập rỗng, hoặc có tập rỗng làm phần tử.
+
+Tiếp theo, đặt $1 = \varnothing \cup \{\varnothing\} = \varnothing^+$, thuộc vào $HF$. Đặt $z = \varnothing \cup \{1\}$. Tính toán một chút, chúng ta có được:
+\begin{align*}
+   z &= \varnothing \cup \{1\} = \{1\} \\
+      &= \{\varnothing \cup \{\varnothing\}\} \\
+      &= \{\{\varnothing\}\}.
+\end{align*}
+Từ cách đặt và khẳng định $\varnothing$ và $1$ cùng thuộc $HF$, có $z \in HF$. Tuy nhiên, phần tử duy nhất trong $z$ là $\{\varnothing\}$ nên $\varnothing \notin z$. Vì vậy, $\mathcal{M} \neq HF$. Điều phải chứng minh.
+

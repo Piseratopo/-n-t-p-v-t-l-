@@ -173,7 +173,7 @@ nên $s(n) \in U$. Theo quy nạp, $U = \mathbb{N}$, tức là $a = \mathfrak{a}
 \exercise Gọi $A$ là một tập khác rỗng. Quan hệ $\preccurlyeq$ là một quan hệ thứ tự trong $\mathfrak{P}(A)$ được định nghĩa là \[
    \forall B \in \mathfrak{P}(A), C \in \mathfrak{P}(A), \left(B \preccurlyeq C \iff B \subseteq C\right).
 \]
-Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng.
+Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng (theo $\preccurlyeq$).
 \begin{enumerate}
    \item Chứng minh rằng tồn tại hai dãy vô hạn $(D(n))_{n \in \mathbb{N}}$ và $(T(n))_{n \in \mathbb{N}}$ trong $\mathfrak{P}(A)$ sao cho \[
       \begin{cases}
@@ -185,15 +185,14 @@ Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng.
          \forall n \in \mathbb{N}, T(s(n)) = S(T(n))
       \end{cases}.
    \]
-   \item Chứng minh rằng $(D(n))_{n \in \mathbb{N}}$ đơn điệu tăng (theo $\subseteq$) và $(T(n))_{n \in \mathbb{N}}$ đơn điệu giảm (theo $\subseteq$). Chứng minh thêm rằng $D(n) \subseteq T(n)$ với mọi $n \in \mathbb{N}$.
+   \item Chứng minh rằng $(D(n))_{n \in \mathbb{N}}$ đơn điệu tăng và $(T(n))_{n \in \mathbb{N}}$ đơn điệu giảm (cùng theo $\preccurlyeq$). Chứng minh $\forall n \in \mathbb{N}, D(n) \subseteq T(n)$.
+   \item Đặt $\mathcal{D} = \bigcup_{i \in \mathbb{N}}(D(i))$ và $\mathcal{T} = \bigcap_{i \in \mathbb{N}}(T(i))$. Gọi $G$ là một phần tử trong $\mathfrak{P}(A)$ thỏa mãn $G = S(G)$. Chứng minh rằng $\mathcal{D} \subseteq G$ và $G \subseteq \mathcal{T}$.
+   \item Có tồn tại ánh xạ $S$ sao cho $\mathcal{D} \neq S(\mathcal{D})$ và $\mathcal{T} \neq S(\mathcal{T})$ không?
 \end{enumerate}
 
 \solution
 
-\resetSubexercise Theo định lí đệ quy, với $f = S$, $\bar{a} = \varnothing$, tồn tại duy nhất dãy $(D(n))_{n \in \mathbb{N}}$ trong $\mathfrak{P}(A)$ thỏa $D(0) = \varnothing$ và $\forall n, D(s(n)) = S(D(n))$. Tương tự, với $\bar{a} = A$, tồn tại duy nhất dãy $(T(n))_{n \in \mathbb{N}}$ thỏa $T(0) = A$ và $\forall n, T(s(n)) = S(T(n))$.
+\resetSubexercise Theo định lí đệ quy, với ánh xạ $S$ và giá trị ban đầu $\varnothing$, tồn tại duy nhất dãy $(D(n))_{n \in \mathbb{N}}$ trong $\mathfrak{P}(A)$ thỏa $D(0) = \varnothing$ và $\forall n, D(s(n)) = S(D(n))$. Tương tự, với giá trị ban đầu là $A$, tồn tại duy nhất dãy $(T(n))_{n \in \mathbb{N}}$ thỏa $T(0) = A$ và $\forall n, T(s(n)) = S(T(n))$. Điều phải chứng minh.
 
-\stepSubexercise Chứng minh $D(n) \subseteq D(s(n))$ bằng quy nạp. Cơ sở: $D(0) = \varnothing \subseteq S(\varnothing) = D(1)$. Giả sử $D(k) \subseteq D(s(k))$. Do $S$ tăng, $S(D(k)) \subseteq S(D(s(k)))$, tức $D(s(k)) \subseteq D(s(s(k)))$. Vậy $D(n) \subseteq D(s(n))$ với mọi $n$.
+\stepSubexercise Chúng ta sẽ khẳng định $\forall n \in \mathbb{N}, D(n) \preccurlyeq D(s(n))$ bằng quy nạp. Xét trường hợp cơ sở --- $n = 0$ ---, có $D(0) = \varnothing$, là tập con của mọi tập hợp. Điều này có nghĩa là $D(0) \subseteq D(s(0))$, tức $D(0) \preccurlyeq D(s(0))$. Tiếp theo, xét trường hợp quy nạp, giả sử có $n$ thỏa mãn $D(n) \preccurlyeq D(s(n))$. Do $S$ là một ánh xạ tăng, $S(D(n)) \preccurlyeq S(D(s(n)))$, hay $D(s(n)) = D(s(s(n)))$. Khẳng định cũng đúng với $s(n)$. Chúng ta đã chứng minh $D(n) \preccurlyeq D(s(n))$ đúng với mọi $n$ tự nhiên bằng quy nạp.
 
-Chứng minh $T(s(n)) \subseteq T(n)$ tương tự: $T(0) = A \supseteq S(A) = T(1)$; nếu $T(k) \supseteq T(s(k))$ thì $S(T(k)) \supseteq S(T(s(k)))$, tức $T(s(k)) \supseteq T(s(s(k)))$.
-
-Chứng minh $D(n) \subseteq T(n)$ bằng quy nạp. Cơ sở: $D(0) = \varnothing \subseteq A = T(0)$. Giả sử $D(k) \subseteq T(k)$. Do $S$ tăng, $S(D(k)) \subseteq S(T(k))$, tức $D(s(k)) \subseteq T(s(k))$. Điều phải chứng minh.
