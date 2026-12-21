@@ -79,3 +79,22 @@ Tiếp theo, đặt $1 = \varnothing \cup \{\varnothing\} = \varnothing^+$, thu�
 \end{align*}
 Từ cách đặt và khẳng định $\varnothing$ và $1$ cùng thuộc $HF$, có $z \in HF$. Tuy nhiên, phần tử duy nhất trong $z$ là $\{\varnothing\}$ nên $\varnothing \notin z$. Vì vậy, $\mathcal{M} \neq HF$. Điều phải chứng minh.
 
+\exercise Định nghĩa quan hệ $\leq$ trong $\mathcal{M}$ là
+\begin{equation*}
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leq n \iff m \in n \lor m = n).  
+\end{equation*}
+Chứng minh rằng $\leq$ là một quan hệ thứ tự trong $\mathcal{M}$.
+
+\solution 
+
+Với mọi số tự nhiên Phôn Nôi-man $m$, $m = m$ cho nên $m \leq m$ là chắc chắn. Chúng ta có tính chất phản xạ của $\leq$.
+
+Với mọi $m$ và $n$ cùng là số tự nhiên Phôn Nôi-man, hãy giả sử có được $m \leq n$ và $n \leq m$ để đi chứng minh $m = n$. Từ $m \leq n$, hai khả năng có thể xảy ra. Bỏ qua một khả năng hiển nhiên, xét $m \in n$, có $m \neq n$ và $n \notin m$ do \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_co_so:khong_tu_thuoc}. Nhưng khi đó, sẽ có mâu thuẫn với giả thiết $n \leq m$. Vì vậy, chỉ xảy ra khả năng hiển nhiên, và dễ thấy $\leq$ có tính phản đối xứng.
+
+Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả thiết $m \leq n \land n \leq q$. Khi đó, $\left[\begin{array}{l}
+   m \in n \\
+   m = n
+\end{array}\right. \land \left[\begin{array}{l}
+   n \in p \\
+   n = p
+\end{array}\right.$

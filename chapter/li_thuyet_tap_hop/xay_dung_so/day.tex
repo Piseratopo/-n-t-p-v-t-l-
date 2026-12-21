@@ -59,7 +59,6 @@ Sử dụng định lí đệ quy, chúng ta có một khẳng định mở rộ
 \end{quotation}
 Ở đây, $R^n$ được gọi là \defText{lũy thừa thứ $n$ của quan hệ $R$}. Định nghĩa này tương thích với định nghĩa tích các quan hệ đã đề cập trước đó $\left(R^2 = R \circ R^1 = R \circ (R \circ R^0) = R \circ (R \circ \mathds{1}_x) = R \circ R\right)$\footnote{Chúng ta chưa đề cập đến cộng trừ số tự nhiên mà đã có lũy thừa các quan hệ rồi. Đó là sự ảo diệu của lí thuyết tập hợp.}.
 
-
 \exercise[ex:li_thuyet_tap_hop:xay_dung_so:day:cap_day] Cho $X, Y$ là hai tập hợp khác rỗng, $\bar{a} \in X$, $\bar{b} \in Y$ và hai ánh xạ $f: X \times Y \to X$, $g: X \times Y \to Y$. Chứng minh rằng tồn tại duy nhất một cặp dãy vô hạn $(a(n))_{n \in \mathbb{N}}$ trong $X$ và $(b(n))_{n \in \mathbb{N}}$ trong $Y$ sao cho
 \[
    \begin{cases}
@@ -185,7 +184,8 @@ Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng 
          \forall n \in \mathbb{N}, T(s(n)) = S(T(n))
       \end{cases}.
    \]
-   \item Chứng minh rằng $(D(n))_{n \in \mathbb{N}}$ đơn điệu tăng và $(T(n))_{n \in \mathbb{N}}$ đơn điệu giảm (cùng theo $\preccurlyeq$). Chứng minh $\forall n \in \mathbb{N}, D(n) \subseteq T(n)$.
+   \item Chứng minh rằng $D$ là ánh xạ đơn điệu tăng và $T$ đơn điệu giảm (cùng theo $\preccurlyeq$). 
+   \item Chứng minh $\forall n \in \mathbb{N}, D(n) \subseteq T(n)$.
    \item Đặt $\mathcal{D} = \bigcup_{i \in \mathbb{N}}(D(i))$ và $\mathcal{T} = \bigcap_{i \in \mathbb{N}}(T(i))$. Gọi $G$ là một phần tử trong $\mathfrak{P}(A)$ thỏa mãn $G = S(G)$. Chứng minh rằng $\mathcal{D} \subseteq G$ và $G \subseteq \mathcal{T}$.
    \item Có tồn tại ánh xạ $S$ sao cho $\mathcal{D} \neq S(\mathcal{D})$ và $\mathcal{T} \neq S(\mathcal{T})$ không?
 \end{enumerate}
@@ -194,5 +194,7 @@ Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng 
 
 \resetSubexercise Theo định lí đệ quy, với ánh xạ $S$ và giá trị ban đầu $\varnothing$, tồn tại duy nhất dãy $(D(n))_{n \in \mathbb{N}}$ trong $\mathfrak{P}(A)$ thỏa $D(0) = \varnothing$ và $\forall n, D(s(n)) = S(D(n))$. Tương tự, với giá trị ban đầu là $A$, tồn tại duy nhất dãy $(T(n))_{n \in \mathbb{N}}$ thỏa $T(0) = A$ và $\forall n, T(s(n)) = S(T(n))$. Điều phải chứng minh.
 
-\stepSubexercise Chúng ta sẽ khẳng định $\forall n \in \mathbb{N}, D(n) \preccurlyeq D(s(n))$ bằng quy nạp. Xét trường hợp cơ sở --- $n = 0$ ---, có $D(0) = \varnothing$, là tập con của mọi tập hợp. Điều này có nghĩa là $D(0) \subseteq D(s(0))$, tức $D(0) \preccurlyeq D(s(0))$. Tiếp theo, xét trường hợp quy nạp, giả sử có $n$ thỏa mãn $D(n) \preccurlyeq D(s(n))$. Do $S$ là một ánh xạ tăng, $S(D(n)) \preccurlyeq S(D(s(n)))$, hay $D(s(n)) = D(s(s(n)))$. Khẳng định cũng đúng với $s(n)$. Chúng ta đã chứng minh $D(n) \preccurlyeq D(s(n))$ đúng với mọi $n$ tự nhiên bằng quy nạp.
+\stepSubexercise Chúng ta sẽ khẳng định $\forall n \in \mathbb{N}, D(n) \preccurlyeq D(s(n))$ bằng quy nạp. Xét trường hợp cơ sở --- $n = 0$ ---, có $D(0) = \varnothing$, là tập con của mọi tập hợp. Điều này có nghĩa là $D(0) \subseteq D(s(0))$, tức $D(0) \preccurlyeq D(s(0))$. Tiếp theo, xét trường hợp quy nạp, giả sử có $n$ thỏa mãn $D(n) \preccurlyeq D(s(n))$. Do $S$ là một ánh xạ tăng, $S(D(n)) \preccurlyeq S(D(s(n)))$, hay $D(s(n)) = D(s(s(n)))$. Khẳng định cũng đúng với $s(n)$. Chúng ta đã chứng minh $D(n) \preccurlyeq D(s(n))$ đúng với mọi $n$ tự nhiên bằng quy nạp. Vì thế, $D$ là ánh xạ đơn điệu tăng.
+
+Tương tự với khẳng định còn lại, chúng ta cũng sẽ chứng minh bằng quy nạp. Nếu $n = 0$, có $T(0) = A$ dẫn đến $S(T(0)) = S(A)$. Từ định nghĩa của $S$, $S(A) \in \mathfrak{P}(A)$. Do đó, $S(T(0)) \subseteq A$, hay $T(s(0)) \subseteq T(0)$. Khẳng định $T(s(n)) \subseteq T(n)$
 
