@@ -20,13 +20,13 @@ Gọi $S$ là một tập quy nạp. Xây dựng tập $\mathcal{M}$ được x�
 \end{equation*}
 Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\} \neq \varnothing$ do $S \in \left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}$. Theo tính chất vừa chứng minh, $\mathcal{M}$ là tập quy nạp. Ngoài ra, với mọi tập quy nạp $T$, vì $\{S; T\}$ khác rỗng và các phần tử của nó đều là tập quy nạp nên $S \cap T = \bigcap \{S; T\}$ cũng là một tập quy nạp. Mặt khác, $S \cap T \subseteq S$ nên $S \cap T$ là một tập quy nạp trong $\mathfrak{P}(S)$, kéo theo $\mathcal{M} \subseteq S \cap T$. Vì vậy, $\mathcal{M} \subseteq T$ với mọi tập $T$ quy nạp, hay $\mathcal{M}$ là tập quy nạp nhỏ nhất. Hơn nữa, nếu $\mNom$ cũng là một tập quy nạp nhỏ nhất (chẳng hạn được xây dựng tương tự từ một tập quy nạp khác thay cho $S$), thì do cả $\mathcal{M}$ và $\mNom$ đều là tập quy nạp nên $\mathcal{M} \subseteq \mNom$ và $\mNom \subseteq \mathcal{M}$, suy ra $\mNom = \mathcal{M}$. Như vậy, tập quy nạp nhỏ nhất $\mathcal{M}$ là duy nhất và không phụ thuộc vào cách chọn $S$. Tập quy nạp nhỏ nhất này được gọi là \defText{tập số tự nhiên Phôn Nôi-man}\footnote{John von Neumann (1903--1957).}. Trong tài liệu này, kí hiệu tập số tự nhiên Phôn Nôi-man sẽ luôn là $\mathcal{M}$.
 
-\exercise Định nghĩa $x$ là \defText{tập bắc cầu} nếu $\forall y \in x, y \subseteq x$. Chứng minh rằng 
+\exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau] Định nghĩa $x$ là \defText{tập bắc cầu} nếu $\forall y \in x, y \subseteq x$. Chứng minh rằng 
 \begin{enumerate}
    \item $x$ bắc cầu thì $x^+$ cũng bắc cầu;
    \item mọi phần tử của $\mathcal{M}$ và chính $\mathcal{M}$ đều là tập bắc cầu.
 \end{enumerate}
 
-\solution
+\solution[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau]
 
 \resetSubexercise  Giả thiết $x$ bắc cầu. Xét một phần tử $z$ bất kì thuộc $x^+$, khi đó, $z \in x$ hoặc $z \in \{x\}$. Nếu $z \in x$, vì $x$ bắc cầu nên $z \subseteq x \subseteq x^+$. Nếu $z \in \{x\}$, thì hiển nhiên có $z \subseteq x^+$ do $z = x$ là tập con của $x^+$. Do đó, hiển nhiên có được điều phải chứng minh.
 
@@ -83,7 +83,7 @@ Từ cách đặt và khẳng định $\varnothing$ và $1$ cùng thuộc $HF$, 
 \begin{equation*}
    \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leq n \iff m \in n \lor m = n).  
 \end{equation*}
-Chứng minh rằng $\leq$ là một quan hệ thứ tự trong $\mathcal{M}$.
+Chứng minh rằng $\leq$ là một quan hệ thứ tự toàn phần trong $\mathcal{M}$.
 
 \solution 
 
@@ -97,4 +97,16 @@ Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả
 \end{array}\right. \land \left[\begin{array}{l}
    n \in p \\
    n = p
-\end{array}\right.$
+\end{array}\right.$ Có tổng cộng bốn trường hợp có thể xảy ra:
+\begin{itemize}
+   \item Trường hợp $m = n$ và $n = p$. Khi đó, $m = p$, suy ra $m \leq p$.
+   \item Trường hợp $m = n$ và $n \in p$. Sử dụng nguyên lí không thể phân biệt được của các đối tượng đồng nhất, $m \in p$, và theo định nghĩa, $m \leq q$.
+   \item Trường hợp $m \in n$ và $n = p$. Có $m \in p$, dẫn đến $m \leq p$.
+   \item Trường hợp $m \in n$ và $n \in p$. Do $p \in \mathcal{M}$ là tập bắc cầu (nhắc lại từ \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau}), $n \subseteq p$. $m$ là một phần tử trong $n$ nên cũng là một phần tử trong $p$. Từ đó, $m \leq p$.
+\end{itemize}
+Mọi trường hợp đều kết luận được \begin{equation*}
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, \forall p \in \mathcal{M}, (m \leq n \land n \leq p \implies m \leq p).
+\end{equation*}
+Vì vậy, $\leq$ có tính bắc cầu.
+
+Kết hợp các tính chất vừa chứng minh lại, $\leq$ là một quan hệ thứ tự. 
