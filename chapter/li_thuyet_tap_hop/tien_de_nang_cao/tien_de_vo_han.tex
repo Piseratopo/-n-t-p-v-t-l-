@@ -109,4 +109,20 @@ Mọi trường hợp đều kết luận được \begin{equation*}
 \end{equation*}
 Vì vậy, $\leq$ có tính bắc cầu.
 
-Kết hợp các tính chất vừa chứng minh lại, $\leq$ là một quan hệ thứ tự. 
+Kết hợp các tính chất vừa chứng minh lại, $\leq$ là một quan hệ thứ tự. Tuy nhiên, chúng ta vẫn còn phải thể hiện tính toán phần của $\leq$. Để thực hiện điều đó, chúng ta cần chứng minh \begin{equation*}
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, \left(n \in m \implies n^+ \in m \lor n^+ = m\right).
+\end{equation*}
+Đặt $
+   C = \{m \in \mathcal{M} \mid \forall n \in \mathcal{M}, \left(n \in m \implies n^+ \in m \lor n^+ = m\right)\}.
+$
+Có $\varnothing \in C$ do $n \in \varnothing$ không xảy ra. Giả sử có $m \in C$ với giá trị $m$ nào đó, xét $s(m) = m^+$. Nếu $n \in m^+$, theo định nghĩa $m^+ = m \cup {m}$, có $n \in m$ hoặc $n = m$.
+\begin{itemize}
+   \item Nếu $n \in m$, do giả thiết quy nạp, $n^+ \in m$ hoặc $n^+ = m$. Trong trường hợp thứ nhất, $n^+ \in m$ và $m \subseteq m^+$, dẫn đến $n^+ \in m^+$. Còn trong trường hợp thứ hai, $n^+ = m$ và $m \in m^+$, cũng suy ra $n^+ \in m^+$.
+   \item Nếu $n = m$, hiển nhiên $n^+ = m^+$.
+\end{itemize}
+Kết hợp lại, luôn có $n^+ \in m^+ \lor n^+ = m^+$. Từ đó, $s(m) \in C$. Vì vậy, $C$ là một tập quy nạp. Sử dụng thêm các khẳng định liên quan đến tập quy nạp nhỏ nhất $\mathcal{M}$ và tiên đề tách $C$ từ $\mathcal{M}$, có thể nhận ra được rằng $C = \mathcal{M}$. Khẳng định con đã được chứng minh.
+
+Quay lại chứng minh tính toàn phần, đặt \begin{equation*}
+   P = \{n \in \mathcal{M} \mid \}
+\end{equation*}
+
