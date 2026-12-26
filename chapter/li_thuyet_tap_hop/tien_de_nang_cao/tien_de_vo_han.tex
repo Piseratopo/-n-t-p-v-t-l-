@@ -126,4 +126,8 @@ Kết hợp lại, luôn có $n^+ \in m^+ \lor n^+ = m^+$. Từ đó, $s(m) \in 
 Quay lại chứng minh tính toàn phần, đặt \begin{equation*}
    P = \{m \in \mathcal{M} \mid \forall n \in \mathcal{M}, (m \leq n \lor n \leq m)\}.
 \end{equation*}
+Trả lời câu hỏi $\varnothing$ có thuộc $P$ không tương đương với việc trả lời với mọi $n$ thuộc $\mathcal{M}$, liệu có $\varnothing \leq n \lor n \leq \varnothing$, và để làm điều đó, xét tập hợp $K = \{n \in \mathcal{M} \mid \varnothing \leq n\}$. Có $\varnothing \in K$ do $\varnothing = \varnothing$. Và, từ $n \in K$, có $\varnothing \leq n$, Khi đó, kết hợp với $n \leq s(n)$, dẫn đến $\varnothing \leq s(n)$ bởi tính bắc cầu của $\leq$. Có được khẳng định, $n \in K \implies s(n) \in K$ với mọi $K$. Tương tự như các chứng minh chúng ta đã làm, dễ dàng khẳng định được $K = \mathcal{M}$, có nghĩa là mọi số tự nhiên Phôn Nôi-man $n$ đều thỏa mãn $\varnothing \leq n$, dễ dàng suy ra được $\varnothing \in P$.
 
+Nếu có $m \in P$, xét hai trường hợp. $m \leq n$ hiển nhiên suy ra $m \leq s(n)$ do bắc cầu. Còn lại, nếu $\neg m \leq n$, điều đó tương đương với $n < m$\footnote{Gợi nhớ lại, $<$ là quan hệ thứ tự nghiêm ngặt sinh từ $\leq$.}. Để như vậy, cần thiết phải $n \in m$. Sử dụng \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep}, được $n^+ \in m \lor n^+ = m$. Cả hai đều suy ra $s(n) \leq m$. Kết hợp lại, khẳng định được $m \leq s(n)\lor s(n) \leq m$. Do đó, điều kiện cần của $s(n) \in P$ là $n \in P$.
+
+Qua những lập luận vừa rồi, chúng ta có 
