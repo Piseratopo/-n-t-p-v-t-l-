@@ -79,19 +79,19 @@ Tiếp theo, đặt $1 = \varnothing \cup \{\varnothing\} = \varnothing^+$, thu�
 \end{align*}
 Từ cách đặt và khẳng định $\varnothing$ và $1$ cùng thuộc $HF$, có $z \in HF$. Tuy nhiên, phần tử duy nhất trong $z$ là $\{\varnothing\}$ nên $\varnothing \notin z$. Vì vậy, $\mathcal{M} \neq HF$. Điều phải chứng minh.
 
-\exercise Định nghĩa quan hệ $\leq$ trong $\mathcal{M}$ là
+\exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang] Định nghĩa quan hệ $\leqslant$ trong $\mathcal{M}$ là
 \begin{equation*}
-   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leq n \iff m \in n \lor m = n).  
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leqslant n \iff m \in n \lor m = n).  
 \end{equation*}
-Chứng minh rằng $\leq$ là một quan hệ thứ tự toàn phần trong $\mathcal{M}$.
+Chứng minh rằng $\leqslant$ là một quan hệ thứ tự toàn phần trong $\mathcal{M}$.
 
-\solution 
+\solution[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang] 
 
-Với mọi số tự nhiên Phôn Nôi-man $m$, $m = m$ cho nên $m \leq m$ là chắc chắn. Chúng ta có tính chất phản xạ của $\leq$.
+Với mọi số tự nhiên Phôn Nôi-man $m$, $m = m$ cho nên $m \leqslant m$ là chắc chắn. Chúng ta có tính chất phản xạ của $\leqslant$.
 
-Với mọi $m$ và $n$ cùng là số tự nhiên Phôn Nôi-man, hãy giả sử có được $m \leq n$ và $n \leq m$ để đi chứng minh $m = n$. Từ $m \leq n$, hai khả năng có thể xảy ra. Bỏ qua một khả năng hiển nhiên, xét $m \in n$, có $m \neq n$ và $n \notin m$ do \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_co_so:khong_tu_thuoc}. Nhưng khi đó, sẽ có mâu thuẫn với giả thiết $n \leq m$. Vì vậy, chỉ xảy ra khả năng hiển nhiên, và dễ thấy $\leq$ có tính phản đối xứng.
+Với mọi $m$ và $n$ cùng là số tự nhiên Phôn Nôi-man, hãy giả sử có được $m \leqslant n$ và $n \leqslant m$ để đi chứng minh $m = n$. Từ $m \leqslant n$, hai khả năng có thể xảy ra. Bỏ qua một khả năng hiển nhiên, xét $m \in n$, có $m \neq n$ và $n \notin m$ do \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_co_so:khong_tu_thuoc}. Nhưng khi đó, sẽ có mâu thuẫn với giả thiết $n \leqslant m$. Vì vậy, chỉ xảy ra khả năng hiển nhiên, và dễ thấy $\leqslant$ có tính phản đối xứng.
 
-Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả thiết $m \leq n \land n \leq q$. Khi đó, $\left[\begin{array}{l}
+Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả thiết $m \leqslant n \land n \leqslant q$. Khi đó, $\left[\begin{array}{l}
    m \in n \\
    m = n
 \end{array}\right. \land \left[\begin{array}{l}
@@ -99,35 +99,54 @@ Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả
    n = p
 \end{array}\right.$ Có tổng cộng bốn trường hợp có thể xảy ra:
 \begin{itemize}
-   \item Trường hợp $m = n$ và $n = p$. Khi đó, $m = p$, suy ra $m \leq p$.
-   \item Trường hợp $m = n$ và $n \in p$. Sử dụng nguyên lí không thể phân biệt được của các đối tượng đồng nhất, $m \in p$, và theo định nghĩa, $m \leq q$.
-   \item Trường hợp $m \in n$ và $n = p$. Có $m \in p$, dẫn đến $m \leq p$.
-   \item Trường hợp $m \in n$ và $n \in p$. Do $p \in \mathcal{M}$ là tập bắc cầu (nhắc lại từ \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau}), $n \subseteq p$. $m$ là một phần tử trong $n$ nên cũng là một phần tử trong $p$. Từ đó, $m \leq p$.
+   \item Trường hợp $m = n$ và $n = p$. Khi đó, $m = p$, suy ra $m \leqslant p$.
+   \item Trường hợp $m = n$ và $n \in p$. Sử dụng nguyên lí không thể phân biệt được của các đối tượng đồng nhất, $m \in p$, và theo định nghĩa, $m \leqslant q$.
+   \item Trường hợp $m \in n$ và $n = p$. Có $m \in p$, dẫn đến $m \leqslant p$.
+   \item Trường hợp $m \in n$ và $n \in p$. Do $p \in \mathcal{M}$ là tập bắc cầu (nhắc lại từ \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau}), $n \subseteq p$. $m$ là một phần tử trong $n$ nên cũng là một phần tử trong $p$. Từ đó, $m \leqslant p$.
 \end{itemize}
 Mọi trường hợp đều kết luận được \begin{equation*}
-   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, \forall p \in \mathcal{M}, (m \leq n \land n \leq p \implies m \leq p).
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, \forall p \in \mathcal{M}, (m \leqslant n \land n \leqslant p \implies m \leqslant p).
 \end{equation*}
-Vì vậy, $\leq$ có tính bắc cầu.
+Vì vậy, $\leqslant$ có tính bắc cầu.
 
-Kết hợp các tính chất vừa chứng minh lại, $\leq$ là một quan hệ thứ tự. Tuy nhiên, chúng ta vẫn còn phải thể hiện tính toán phần của $\leq$. Để thực hiện điều đó, chúng ta cần chứng minh \begin{equation}
+Kết hợp các tính chất vừa chứng minh lại, $\leqslant$ là một quan hệ thứ tự. Tuy nhiên, chúng ta vẫn còn phải thể hiện tính toán phần của $\leqslant$. Để thực hiện điều đó, chúng ta cần chứng minh \begin{equation}
    \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, \left(n \in m \implies n^+ \in m \lor n^+ = m\right).
    \label{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep}
 \end{equation}
 Đặt $
    C = \{m \in \mathcal{M} \mid \forall n \in \mathcal{M}, \left(n \in m \implies n^+ \in m \lor n^+ = m\right)\}.
 $
-Có $\varnothing \in C$ do $n \in \varnothing$ không xảy ra. Giả sử có $m \in C$ với giá trị $m$ nào đó, xét $s(m) = m^+$. Nếu $n \in m^+$, theo định nghĩa $m^+ = m \cup {m}$, có $n \in m$ hoặc $n = m$.
+Có $\varnothing \in C$ do $n \in \varnothing$ không xảy ra. Giả sử có $m \in C$ với giá trị $m$ nào đó. Nếu $n \in m^+$, theo định nghĩa $m^+ = m \cup {m}$, có $n \in m$ hoặc $n = m$.
 \begin{itemize}
    \item Nếu $n \in m$, do giả thiết quy nạp, $n^+ \in m$ hoặc $n^+ = m$. Trong trường hợp thứ nhất, $n^+ \in m$ và $m \subseteq m^+$, dẫn đến $n^+ \in m^+$. Còn trong trường hợp thứ hai, $n^+ = m$ và $m \in m^+$, cũng suy ra $n^+ \in m^+$.
    \item Nếu $n = m$, hiển nhiên $n^+ = m^+$.
 \end{itemize}
-Kết hợp lại, luôn có $n^+ \in m^+ \lor n^+ = m^+$. Từ đó, $s(m) \in C$. Vì vậy, $C$ là một tập quy nạp. Sử dụng thêm các khẳng định liên quan đến tập quy nạp nhỏ nhất $\mathcal{M}$ và tiên đề tách $C$ từ $\mathcal{M}$, có thể nhận ra được rằng $C = \mathcal{M}$. Khẳng định \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep} đã được chứng minh.
+Kết hợp lại, luôn có $n^+ \in m^+ \lor n^+ = m^+$. Từ đó, $m^+ \in C$. Vì vậy, $C$ là một tập quy nạp. Sử dụng thêm các khẳng định liên quan đến tập quy nạp nhỏ nhất $\mathcal{M}$ và tiên đề tách $C$ từ $\mathcal{M}$, có thể nhận ra được rằng $C = \mathcal{M}$. Khẳng định \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep} đã được chứng minh.
 
 Quay lại chứng minh tính toàn phần, đặt \begin{equation*}
-   P = \{m \in \mathcal{M} \mid \forall n \in \mathcal{M}, (m \leq n \lor n \leq m)\}.
+   P = \{m \in \mathcal{M} \mid \forall n \in \mathcal{M}, (m \leqslant n \lor n \leqslant m)\}.
 \end{equation*}
-Trả lời câu hỏi $\varnothing$ có thuộc $P$ không tương đương với việc trả lời với mọi $n$ thuộc $\mathcal{M}$, liệu có $\varnothing \leq n \lor n \leq \varnothing$, và để làm điều đó, xét tập hợp $K = \{n \in \mathcal{M} \mid \varnothing \leq n\}$. Có $\varnothing \in K$ do $\varnothing = \varnothing$. Và, từ $n \in K$, có $\varnothing \leq n$, Khi đó, kết hợp với $n \leq s(n)$, dẫn đến $\varnothing \leq s(n)$ bởi tính bắc cầu của $\leq$. Có được khẳng định, $n \in K \implies s(n) \in K$ với mọi $K$. Tương tự như các chứng minh chúng ta đã làm, dễ dàng khẳng định được $K = \mathcal{M}$, có nghĩa là mọi số tự nhiên Phôn Nôi-man $n$ đều thỏa mãn $\varnothing \leq n$, dễ dàng suy ra được $\varnothing \in P$.
+Trả lời câu hỏi $\varnothing$ có thuộc $P$ không tương đương với việc trả lời với mọi $n$ thuộc $\mathcal{M}$, liệu có $\varnothing \leqslant n \lor n \leqslant \varnothing$, và để làm điều đó, xét tập hợp $K = \{n \in \mathcal{M} \mid \varnothing \leqslant n\}$. Có $\varnothing \in K$ do $\varnothing = \varnothing$. Và, từ $n \in K$, có $\varnothing \leqslant n$, Khi đó, kết hợp với $n \leqslant n^+$, kéo theo $\varnothing \leqslant n^+$ bởi tính bắc cầu của $\leqslant$. Có được khẳng định, $n \in K \implies n^+ \in K$ với mọi $K$. Tương tự như các chứng minh chúng ta đã làm, dễ dàng khẳng định được $K = \mathcal{M}$, có nghĩa là mọi số tự nhiên Phôn Nôi-man $n$ đều thỏa mãn $\varnothing \leqslant n$, dễ dàng suy ra được $\varnothing \in P$.
 
-Nếu có $m \in P$, xét hai trường hợp. $m \leq n$ hiển nhiên suy ra $m \leq s(n)$ do bắc cầu. Còn lại, nếu $\neg m \leq n$, điều đó tương đương với $n < m$\footnote{Gợi nhớ lại, $<$ là quan hệ thứ tự nghiêm ngặt sinh từ $\leq$.}. Để như vậy, cần thiết phải $n \in m$. Sử dụng \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep}, được $n^+ \in m \lor n^+ = m$. Cả hai đều suy ra $s(n) \leq m$. Kết hợp lại, khẳng định được $m \leq s(n)\lor s(n) \leq m$. Do đó, điều kiện cần của $s(n) \in P$ là $n \in P$.
+Nếu có $m \in P$, xét hai trường hợp. $m \leqslant n$ hiển nhiên suy ra $m \leqslant n^+$ do bắc cầu. Còn lại, nếu $\neg m \leqslant n$, điều đó tương đương với $n < m$\footnote{Gợi nhớ lại, $<$ là quan hệ thứ tự nghiêm ngặt sinh từ $\leqslant$.}. Để như vậy, cần thiết phải $n \in m$. Sử dụng \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep}, được $n^+ \in m \lor n^+ = m$. Cả hai đều suy ra $n^+ \leqslant m$. Kết hợp lại, khẳng định được $m \leqslant n^+\lor n^+ \leqslant m$. Do đó, điều kiện cần của $n^+ \in P$ là $n \in P$.
 
-Qua những lập luận vừa rồi, chúng ta có 
+Qua những lập luận vừa rồi, chúng ta có $P$ là một tập quy nạp được tách ra từ $\mathcal{M}$. Vì vậy, $P$ chính là $\mathcal{M}$, kéo theo 
+\begin{equation*}
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leqslant n \land n \leqslant m).
+\end{equation*}
+Chúng ta có $\leqslant$ là một quan hệ toàn phần. Điều phải chứng minh.
+
+\exercise Trang bị quan hệ thứ tự $\leqslant$ định nghĩa ở bài \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho tập hợp $\mathcal{M}$, gọi quan hệ thứ tự $\preccurlyeq$ cho một tập hợp $A$ có sẵn và một ánh xạ $f: \mathcal{M} \to A$ sao cho 
+\begin{equation*}
+   \forall m \in \mathcal{M}, f(m) \preccurlyeq f(m^+).
+\end{equation*}
+Chứng minh rằng $f$ đồng biến.
+
+\solution 
+
+Đặt $
+   P = \{n \in \mathcal{M} \mid \forall m \in \mathcal{M}, m \leqslant n \implies f(m) \preccurlyeq f(n)\}.
+$ Xét xem $n = \varnothing$ có thuộc $P$ không; nhắc lại rằng $m \leqslant n \iff m = n \lor m \in n$, cho nên $m \leqslant \varnothing \iff m = \varnothing \lor m \in \varnothing$. Mà, không có phần tử nào trong một tập rỗng nên phải có $m \leqslant \varnothing \iff m = \varnothing$. Điều này dễ dàng dẫn đến $f(m) = f(\varnothing)$ nên $m \leqslant \varnothing \implies f(m) \preccurlyeq f(\varnothing)$. Có $\varnothing \in P$.
+
+Tiếp theo, như thường lệ, hãy bổ sung giả thiết đã có $n \in P$. 
+

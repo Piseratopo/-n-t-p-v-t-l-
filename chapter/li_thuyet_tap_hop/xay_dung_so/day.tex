@@ -172,7 +172,7 @@ nên $s(n) \in U$. Theo quy nạp, $U = \mathbb{N}$, tức là $a = \mathfrak{a}
 \exercise Gọi $A$ là một tập khác rỗng. Quan hệ $\preccurlyeq$ là một quan hệ thứ tự trong $\mathfrak{P}(A)$ được định nghĩa là \[
    \forall B \in \mathfrak{P}(A), C \in \mathfrak{P}(A), \left(B \preccurlyeq C \iff B \subseteq C\right).
 \]
-Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng (theo $\preccurlyeq$).
+Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng.
 \begin{enumerate}
    \item Chứng minh rằng tồn tại hai dãy vô hạn $(D(n))_{n \in \mathbb{N}}$ và $(T(n))_{n \in \mathbb{N}}$ trong $\mathfrak{P}(A)$ sao cho \[
       \begin{cases}
@@ -184,7 +184,7 @@ Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng 
          \forall n \in \mathbb{N}, T(s(n)) = S(T(n))
       \end{cases}.
    \]
-   \item Chứng minh rằng $D$ là ánh xạ đơn điệu tăng và $T$ đơn điệu giảm (cùng theo $\preccurlyeq$). 
+   \item Sử dụng quan hệ thứ tự toàn phần $\leqslant$ được xác định ở \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho các phần tử trong $\mathbb{N}$, chứng minh rằng $D$ đồng biến và $T$ nghịch biến. 
    \item Chứng minh $\forall n \in \mathbb{N}, D(n) \subseteq T(n)$.
    \item Đặt $\mathcal{D} = \bigcup_{i \in \mathbb{N}}(D(i))$ và $\mathcal{T} = \bigcap_{i \in \mathbb{N}}(T(i))$. Gọi $G$ là một phần tử trong $\mathfrak{P}(A)$ thỏa mãn $G = S(G)$. Chứng minh rằng $\mathcal{D} \subseteq G$ và $G \subseteq \mathcal{T}$.
    \item Có tồn tại ánh xạ $S$ sao cho $\mathcal{D} \neq S(\mathcal{D})$ và $\mathcal{T} \neq S(\mathcal{T})$ không?
