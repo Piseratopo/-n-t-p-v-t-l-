@@ -13,3 +13,4 @@ venv/
 *.synctex*
 *.pdf
 build/
+.continue/
