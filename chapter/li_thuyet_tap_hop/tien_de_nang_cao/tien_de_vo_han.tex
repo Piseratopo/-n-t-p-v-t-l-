@@ -1,12 +1,12 @@
 \section{Tiên đề vô hạn}
 
-Sử dụng những tiên đề đã có, chúng ta có thể xây dựng rất nhiều, có thể là vô hạn, tập hợp, từ tập rỗng làm khởi nguyên. Mặc dù vậy, nếu chỉ sử dụng những tiên đề đó, chúng ta sẽ chỉ có các tập hợp hữu hạn. Muốn có thêm tập không giới hạn số lượng phần tử, chúng ta cần thêm một tiên đề nữa, phát biểu là 
+Sử dụng những tiên đề đã có, chúng ta có thể xây dựng rất nhiều, có thể là vô hạn, tập hợp, từ tập rỗng làm khởi nguyên. Mặc dù vậy, nếu chỉ sử dụng những tiên đề đó, chúng ta sẽ chỉ có các tập hợp hữu hạn. Muốn có thêm tập không giới hạn số lượng phần tử, chúng ta cần thêm một tiên đề nữa, phát biểu là
 \begin{equation*}
    \exists x, \left(\varnothing \in x \land \forall y \in x, y^+ \in x\right).
 \end{equation*}
-Khác với một số tiên đề mà chúng ta đã đề cập, tập hợp $x$ thỏa mãn tiên đề vô hạn, tức chứa tập rỗng và với mọi $y \in x$ thì $y^+$ cũng trong $x$, không phải là duy nhất. Những tập hợp như vậy được gọi là \defText{tập quy nạp} hoặc \defText{tập liền tiếp}. 
+Khác với một số tiên đề mà chúng ta đã đề cập, tập hợp $x$ thỏa mãn tiên đề vô hạn, tức chứa tập rỗng và với mọi $y \in x$ thì $y^+$ cũng trong $x$, không phải là duy nhất. Những tập hợp như vậy được gọi là \defText{tập quy nạp} hoặc \defText{tập liền tiếp}.
 
-Sau khi giả định sự tồn tại của tập quy nạp, chúng ta sẽ chứng minh sự tồn tại của tập quy nạp nhỏ nhất. Nhưng trước hết, chúng ta sẽ chứng minh một tính chất của tập quy nạp:
+Sau khi giả định sự tồn tại của tập quy nạp, chúng ta sẽ chứng minh sự tồn tại của tập quy nạp nhỏ nhất. Nhưng trước hết, cần khẳng định một tính chất của tập quy nạp:
 \begin{quotation}
    ``Cho $A$ là một tập hợp khác rỗng mà các phần tử của nó là tập quy nạp. Khi đó, $\bigcap A$ cũng là một tập quy nạp.''.
 \end{quotation}
@@ -14,13 +14,13 @@ Vì $A$ khác rỗng, dạng tương đương \eqref{eq:li_thuyet_tap_hop:tien_d
 
 Trước hết, lấy phần tử $a \in A$ bất kì. Theo giả thiết, $a$ là tập quy nạp, dẫn đến $\varnothing \in a$. Vì khẳng định này đúng với mọi $a \in A$ nên $\varnothing \in \bigcap A$. Bây giờ, xét $e$ và giả sử $e \in \bigcap A$. Khi đó, $\forall a \in A, e \in a$. Vì mọi phần tử $a$ trong $A$ là tập quy nạp nên $\forall a \in A, \left(e \in a \implies e^+ \in a\right)$, dẫn đến $\forall a \in A, e^+ \in a$. Suy ra, $e^+ \in \bigcap A$. Qua đó, theo định nghĩa, $\bigcap A$ là một tập quy nạp.
 
-Gọi $S$ là một tập quy nạp. Xây dựng tập $\mathcal{M}$ được xác định là 
+Gọi $S$ là một tập quy nạp. Xây dựng tập $\mathcal{M}$ được xác định là
 \begin{equation*}
    \mathcal{M} = \bigcap\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}.
 \end{equation*}
-Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\} \neq \varnothing$ do $S \in \left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}$. Theo tính chất vừa chứng minh, $\mathcal{M}$ là tập quy nạp. Ngoài ra, với mọi tập quy nạp $T$, vì $\{S; T\}$ khác rỗng và các phần tử của nó đều là tập quy nạp nên $S \cap T = \bigcap \{S; T\}$ cũng là một tập quy nạp. Mặt khác, $S \cap T \subseteq S$ nên $S \cap T$ là một tập quy nạp trong $\mathfrak{P}(S)$, kéo theo $\mathcal{M} \subseteq S \cap T$. Vì vậy, $\mathcal{M} \subseteq T$ với mọi tập $T$ quy nạp, hay $\mathcal{M}$ là tập quy nạp nhỏ nhất. Hơn nữa, nếu $\mNom$ cũng là một tập quy nạp nhỏ nhất (chẳng hạn được xây dựng tương tự từ một tập quy nạp khác thay cho $S$), thì do cả $\mathcal{M}$ và $\mNom$ đều là tập quy nạp nên $\mathcal{M} \subseteq \mNom$ và $\mNom \subseteq \mathcal{M}$, suy ra $\mNom = \mathcal{M}$. Như vậy, tập quy nạp nhỏ nhất $\mathcal{M}$ là duy nhất và không phụ thuộc vào cách chọn $S$. Tập quy nạp nhỏ nhất này được gọi là \defText{tập số tự nhiên Phôn Nôi-man}\footnote{John von Neumann (1903--1957).}. Trong tài liệu này, kí hiệu tập số tự nhiên Phôn Nôi-man sẽ luôn là $\mathcal{M}$.
+Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\} \neq \varnothing$ do $S \in \left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy nạp}\right\}$. Theo tính chất vừa chứng minh, $\mathcal{M}$ là tập quy nạp. Ngoài ra, với mọi tập quy nạp $T$, vì $\{S; T\}$ khác rỗng và các phần tử của nó đều là tập quy nạp nên $S \cap T = \bigcap \{S; T\}$ cũng là một tập quy nạp. Mặt khác, $S \cap T \subseteq S$ nên $S \cap T$ là một tập quy nạp trong $\mathfrak{P}(S)$, kéo theo $\mathcal{M} \subseteq S \cap T$. Vì vậy, $\mathcal{M} \subseteq T$ với mọi tập $T$ quy nạp, hay $\mathcal{M}$ là tập quy nạp nhỏ nhất. Hơn nữa, nếu $\mNom$ cũng là một tập quy nạp nhỏ nhất (chẳng hạn được xây dựng tương tự từ một tập quy nạp khác thay cho $S$), thì do cả $\mathcal{M}$ và $\mNom$ đều là tập quy nạp nên $\mathcal{M} \subseteq \mNom$ và $\mNom \subseteq \mathcal{M}$, suy ra $\mNom = \mathcal{M}$. Như vậy, tập quy nạp nhỏ nhất $\mathcal{M}$ là duy nhất và không phụ thuộc vào cách chọn $S$. Tập quy nạp nhỏ nhất này được gọi là \defText{tập số tự nhiên Phôn Nôi-man}\footnote{John von Neumann (1903 -- 1957).}. Trong tài liệu này, kí hiệu tập số tự nhiên Phôn Nôi-man sẽ luôn là $\mathcal{M}$.
 
-\exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau] Định nghĩa $x$ là \defText{tập bắc cầu} nếu $\forall y \in x, y \subseteq x$. Chứng minh rằng 
+\exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau] Định nghĩa $x$ là \defText{tập bắc cầu} nếu $\forall y \in x, y \subseteq x$. Chứng minh rằng
 \begin{enumerate}
    \item $x$ bắc cầu thì $x^+$ cũng bắc cầu;
    \item mọi phần tử của $\mathcal{M}$ và chính $\mathcal{M}$ đều là tập bắc cầu.
@@ -35,12 +35,12 @@ Chúng ta có $\left\{s \in \mathfrak{P}(S)\,\middle|\,s\text{~là tập quy n�
 $$
 theo tiên đề tách. Trước hết, có $\varnothing \in B$ do, dễ thấy, $\varnothing$ là tập bắc cầu và $\varnothing \subseteq \mathcal{M}$. Giả sử $m \in B$, theo phần trước, $m^+$ cũng là tập bắc cầu. Hơn nữa, vì $m \subseteq \mathcal{M}$ ($m \in B$) và $\{m\} \subseteq \mathcal{M}$ ($m \in \mathcal{M}$) nên hiển nhiên rằng $m^+ \subseteq \mathcal{M}$. Vậy, $m^+ \in B$. Do đó, $B$ là tập quy nạp khác rỗng và $B \subseteq \mathcal{M}$. Vì $\mathcal{M}$ là tập quy nạp nhỏ nhất nên $\mathcal{M} \subseteq B$, suy ra $\mathcal{M} = B$. Như vậy, mọi phần tử của $\mathcal{M}$ và chính $\mathcal{M}$ đều là tập bắc cầu, dẫn đến điều phải chứng minh.
 
-\exercise Chứng minh với mọi $m \in \mathcal{M}$, nếu $m \neq \varnothing$ thì luôn tồn tại $n$ cũng thuộc $\mathcal{M}$ sao cho $n^+ = m$. 
+\exercise Chứng minh với mọi $m \in \mathcal{M}$, nếu $m \neq \varnothing$ thì luôn tồn tại $n$ cũng thuộc $\mathcal{M}$ sao cho $n^+ = m$.
 
-\solution 
+\solution
 
 Đặt $$H = \left\{m \in \mathcal{M} \mid m = \varnothing \lor \exists n \in \mathcal{M}, n^+ = m\right\}.$$
-Trước hết, $\varnothing \in H$ là hiển nhiên. Sau đó, xét một phần tử $h$ từ $\mathcal{M}$ sao cho $h \in H$. Chắc chắn rằng, $h^+$ cũng thuộc $H$ (do $h \in \mathcal{M}$ là phần tử để\dots $h^+ = h^+$). Vì vậy, $H$ là một tập quy nạp, nên $\mathcal{M} \subseteq H$ do tính chất của $\mathcal{M}$. Ngoài ra, từ hệ quả của tiên đề tách, $H \subseteq \mathcal{M}$. Do đó, $H$ với $\mathcal{M}$ bằng nhau.
+Trước hết, $\varnothing \in H$ là hiển nhiên. Sau đó, xét một phần tử $h$ từ $\mathcal{M}$ sao cho $h \in H$. Chắc chắn rằng, $h^+$ cũng thuộc $H$ (do $n = h$ là phần tử trong $\mathcal{M}$ để $n^+ = h^+$). Vì vậy, $H$ là một tập quy nạp, nên $\mathcal{M} \subseteq H$ do tính chất của $\mathcal{M}$. Ngoài ra, từ hệ quả của tiên đề tách, $H \subseteq \mathcal{M}$. Do đó, $H$ với $\mathcal{M}$ bằng nhau.
 
 Chúng ta có với mọi $m \in \mathcal{M}$, $m = \varnothing$ hoặc tồn tại $n$ cũng thuộc $\mathcal{M}$ sao cho $n^+ = m$. Từ đó, việc suy ra điều phải chứng minh là hiển nhiên.
 
@@ -57,15 +57,15 @@ Chứng minh rằng
    \end{enumerate}
 \end{multicols}
 
-\solution 
+\solution
 
 \resetSubexercise Với mọi $y \in HF$, áp dụng điều kiện thứ hai, có được $y \cup \{y\} \in HF$. Do đó, $\forall y \in HF, y^+ \in HF$. Kết hợp với điều kiện thứ nhất, chúng ta khẳng định được $HF$ là một tập quy nạp. Điều phải chứng minh.
 
 \stepSubexercise Đầu tiên, chúng ta chứng minh một tính chất của số tự nhiên Phôn Nôi-man. Đặt $
    N = \{n \in \mathcal{M} \mid n = \varnothing \lor \varnothing \in n\}.
 $
-Thứ nhất, hiển nhiên có $\varnothing \in N$. Thứ hai, nếu như $n \in N$, sẽ suy ra $n= \varnothing$ hoặc $\varnothing \in n$. Xét trường hợp $n = \varnothing$, chúng ta có $$n^+ = n \cup \{n\} = \varnothing \cup \{\varnothing\} = \{\varnothing\},$$  
-dẫn đến $\varnothing \in n^+$. Trong trường hợp còn lại --- $n \ni \varnothing$ ---, dễ thấy khi đó $\varnothing \in n \cup \{n\}$ và cũng dẫn đến $\varnothing \in n^+$. Qua đó, chúng ta có  
+Thứ nhất, hiển nhiên có $\varnothing \in N$. Thứ hai, nếu như $n \in N$, sẽ suy ra $n= \varnothing$ hoặc $\varnothing \in n$. Xét trường hợp $n = \varnothing$, chúng ta có $$n^+ = n \cup \{n\} = \varnothing \cup \{\varnothing\} = \{\varnothing\},$$
+dẫn đến $\varnothing \in n^+$. Trong trường hợp còn lại --- $n \ni \varnothing$ ---, dễ thấy khi đó $\varnothing \in n \cup \{n\}$ và cũng dẫn đến $\varnothing \in n^+$. Qua đó, chúng ta có
 $$
    \forall n \in N, n^+ \in N.
 $$
@@ -73,34 +73,34 @@ Từ hai tính chất vừa chứng minh, suy ra được $N$ là một tập qu
 
 Tiếp theo, đặt $1 = \varnothing \cup \{\varnothing\} = \varnothing^+$, thuộc vào $HF$. Đặt $z = \varnothing \cup \{1\}$. Tính toán một chút, chúng ta có được:
 \begin{align*}
-   z &= \varnothing \cup \{1\} = \{1\} \\
-      &= \{\varnothing \cup \{\varnothing\}\} \\
-      &= \{\{\varnothing\}\}.
+   z & = \varnothing \cup \{1\} = \{1\}       \\
+     & = \{\varnothing \cup \{\varnothing\}\} \\
+     & = \{\{\varnothing\}\}.
 \end{align*}
 Từ cách đặt và khẳng định $\varnothing$ và $1$ cùng thuộc $HF$, có $z \in HF$. Tuy nhiên, phần tử duy nhất trong $z$ là $\{\varnothing\}$ nên $\varnothing \notin z$. Vì vậy, $\mathcal{M} \neq HF$. Điều phải chứng minh.
 
 \exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang] Định nghĩa quan hệ $\leqslant$ trong $\mathcal{M}$ là
 \begin{equation*}
-   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leqslant n \iff m \in n \lor m = n).  
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leqslant n \iff (m \in n \lor m = n)).
 \end{equation*}
 Chứng minh rằng $\leqslant$ là một quan hệ thứ tự toàn phần trong $\mathcal{M}$.
 
-\solution[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang] 
+\solution[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang]
 
 Với mọi số tự nhiên Phôn Nôi-man $m$, $m = m$ cho nên $m \leqslant m$ là chắc chắn. Chúng ta có tính chất phản xạ của $\leqslant$.
 
 Với mọi $m$ và $n$ cùng là số tự nhiên Phôn Nôi-man, hãy giả sử có được $m \leqslant n$ và $n \leqslant m$ để đi chứng minh $m = n$. Từ $m \leqslant n$, hai khả năng có thể xảy ra. Bỏ qua một khả năng hiển nhiên, xét $m \in n$, có $m \neq n$ và $n \notin m$ do \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_co_so:khong_tu_thuoc}. Nhưng khi đó, sẽ có mâu thuẫn với giả thiết $n \leqslant m$. Vì vậy, chỉ xảy ra khả năng hiển nhiên, và dễ thấy $\leqslant$ có tính phản đối xứng.
 
-Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả thiết $m \leqslant n \land n \leqslant q$. Khi đó, $\left[\begin{array}{l}
-   m \in n \\
-   m = n
-\end{array}\right. \land \left[\begin{array}{l}
-   n \in p \\
-   n = p
-\end{array}\right.$ Có tổng cộng bốn trường hợp có thể xảy ra:
+Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả thiết $m \leqslant n \land n \leqslant p$. Khi đó, $\left[\begin{array}{l}
+      m \in n \\
+      m = n
+   \end{array}\right. \land \left[\begin{array}{l}
+      n \in p \\
+      n = p
+   \end{array}\right.$ Có tổng cộng bốn trường hợp có thể xảy ra:
 \begin{itemize}
    \item Trường hợp $m = n$ và $n = p$. Khi đó, $m = p$, suy ra $m \leqslant p$.
-   \item Trường hợp $m = n$ và $n \in p$. Sử dụng nguyên lí không thể phân biệt được của các đối tượng đồng nhất, $m \in p$, và theo định nghĩa, $m \leqslant q$.
+   \item Trường hợp $m = n$ và $n \in p$. Sử dụng nguyên lí không thể phân biệt được của các đối tượng đồng nhất, $m \in p$, và theo định nghĩa, $m \leqslant p$.
    \item Trường hợp $m \in n$ và $n = p$. Có $m \in p$, dẫn đến $m \leqslant p$.
    \item Trường hợp $m \in n$ và $n \in p$. Do $p \in \mathcal{M}$ là tập bắc cầu (nhắc lại từ \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau}), $n \subseteq p$. $m$ là một phần tử trong $n$ nên cũng là một phần tử trong $p$. Từ đó, $m \leqslant p$.
 \end{itemize}
@@ -109,44 +109,63 @@ Mọi trường hợp đều kết luận được \begin{equation*}
 \end{equation*}
 Vì vậy, $\leqslant$ có tính bắc cầu.
 
-Kết hợp các tính chất vừa chứng minh lại, $\leqslant$ là một quan hệ thứ tự. Tuy nhiên, chúng ta vẫn còn phải thể hiện tính toán phần của $\leqslant$. Để thực hiện điều đó, chúng ta cần chứng minh \begin{equation}
+Kết hợp các tính chất vừa chứng minh lại, $\leqslant$ là một quan hệ thứ tự. Tuy nhiên, chúng ta vẫn còn phải thể hiện tính toàn phần của $\leqslant$. Để thực hiện điều đó, chúng ta cần chứng minh \begin{equation}
    \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, \left(n \in m \implies n^+ \in m \lor n^+ = m\right).
    \label{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep}
 \end{equation}
 Đặt $
    C = \{m \in \mathcal{M} \mid \forall n \in \mathcal{M}, \left(n \in m \implies n^+ \in m \lor n^+ = m\right)\}.
 $
-Có $\varnothing \in C$ do $n \in \varnothing$ không xảy ra. Giả sử có $m \in C$ với giá trị $m$ nào đó. Nếu $n \in m^+$, theo định nghĩa $m^+ = m \cup {m}$, có $n \in m$ hoặc $n = m$.
+Có $\varnothing \in C$ do $n \in \varnothing$ không xảy ra. Giả sử có $m \in C$ với giá trị $m$ nào đó. Nếu $n \in m^+$, theo định nghĩa $m^+ = m \cup \{m\}$, có $n \in m$ hoặc $n = m$.
 \begin{itemize}
    \item Nếu $n \in m$, do giả thiết quy nạp, $n^+ \in m$ hoặc $n^+ = m$. Trong trường hợp thứ nhất, $n^+ \in m$ và $m \subseteq m^+$, dẫn đến $n^+ \in m^+$. Còn trong trường hợp thứ hai, $n^+ = m$ và $m \in m^+$, cũng suy ra $n^+ \in m^+$.
    \item Nếu $n = m$, hiển nhiên $n^+ = m^+$.
 \end{itemize}
-Kết hợp lại, luôn có $n^+ \in m^+ \lor n^+ = m^+$. Từ đó, $m^+ \in C$. Vì vậy, $C$ là một tập quy nạp. Sử dụng thêm các khẳng định liên quan đến tập quy nạp nhỏ nhất $\mathcal{M}$ và tiên đề tách $C$ từ $\mathcal{M}$, có thể nhận ra được rằng $C = \mathcal{M}$. Khẳng định \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep} đã được chứng minh.
+Kết hợp lại, luôn có $n^+ \in m^+ \lor n^+ = m^+$. Vì $m \in \mathcal{M}$ và $\mathcal{M}$ là tập quy nạp nên $m^+ \in \mathcal{M}$. Do đó, $m^+ \in C$. Vậy $C$ là tập quy nạp và $C \subseteq \mathcal{M}$. Tính nhỏ nhất của $\mathcal{M}$ cho $\mathcal{M} \subseteq C$, suy ra $C=\mathcal{M}$. Khẳng định \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep} đã được chứng minh.
 
 Quay lại chứng minh tính toàn phần, đặt \begin{equation*}
    P = \{m \in \mathcal{M} \mid \forall n \in \mathcal{M}, (m \leqslant n \lor n \leqslant m)\}.
 \end{equation*}
-Trả lời câu hỏi $\varnothing$ có thuộc $P$ không tương đương với việc trả lời với mọi $n$ thuộc $\mathcal{M}$, liệu có $\varnothing \leqslant n \lor n \leqslant \varnothing$, và để làm điều đó, xét tập hợp $K = \{n \in \mathcal{M} \mid \varnothing \leqslant n\}$. Có $\varnothing \in K$ do $\varnothing = \varnothing$. Và, từ $n \in K$, có $\varnothing \leqslant n$, Khi đó, kết hợp với $n \leqslant n^+$, kéo theo $\varnothing \leqslant n^+$ bởi tính bắc cầu của $\leqslant$. Có được khẳng định, $n \in K \implies n^+ \in K$ với mọi $K$. Tương tự như các chứng minh chúng ta đã làm, dễ dàng khẳng định được $K = \mathcal{M}$, có nghĩa là mọi số tự nhiên Phôn Nôi-man $n$ đều thỏa mãn $\varnothing \leqslant n$, dễ dàng suy ra được $\varnothing \in P$.
+Xét tập hợp $K = \{n \in \mathcal{M} \mid \varnothing \leqslant n\}$. Có $\varnothing \in K$ vì $\varnothing \leqslant \varnothing$. Với mọi $n \in K$, $\varnothing \leqslant n$ và $n \leqslant n^+$, nên $\varnothing \leqslant n^+$ do tính bắc cầu. Vậy, nếu $n \in K$ thì $n^+ \in K$. Vì $K \subseteq \mathcal{M}$ và $K$ là tập quy nạp, tính nhỏ nhất của $\mathcal{M}$ cho $\mathcal{M} \subseteq K$, do đó $K = \mathcal{M}$. Suy ra $\varnothing \leqslant n$ với mọi $n \in \mathcal{M}$, nên $\varnothing \in P$.
 
-Nếu có $m \in P$, xét hai trường hợp. $m \leqslant n$ hiển nhiên suy ra $m \leqslant n^+$ do bắc cầu. Còn lại, nếu $\neg m \leqslant n$, điều đó tương đương với $n < m$\footnote{Gợi nhớ lại, $<$ là quan hệ thứ tự nghiêm ngặt sinh từ $\leqslant$.}. Để như vậy, cần thiết phải $n \in m$. Sử dụng \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep}, được $n^+ \in m \lor n^+ = m$. Cả hai đều suy ra $n^+ \leqslant m$. Kết hợp lại, khẳng định được $m \leqslant n^+\lor n^+ \leqslant m$. Do đó, điều kiện cần của $n^+ \in P$ là $n \in P$.
+Giả sử $m \in P$, cần phải chứng minh $m^+ \in P$. Lấy $n \in \mathcal{M}$. Vì $m \in P$, có được $m \leqslant n$ hoặc $n \leqslant m$.
+\begin{itemize}
+   \item Nếu $n \leqslant m$, thì $m \leqslant m^+$ vì $m \in m^+$. Tính bắc cầu cho $n \leqslant m^+$.
+   \item Nếu $m \leqslant n$, theo định nghĩa, $m \in n$ hoặc $m = n$. Nếu $m = n$, thì $n \in m^+$, nên $n \leqslant m^+$. Nếu $m \in n$, áp dụng \eqref{eq:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:so_sanh_lien_tiep}, chúng ta được $m^+ \in n$ hoặc $m^+ = n$, nên $m^+ \leqslant n$.
+\end{itemize}
+Trong cả hai trường hợp, $m^+ \leqslant n$ hoặc $n \leqslant m^+$. Do đó, $m^+ \in P$.
 
-Qua những lập luận vừa rồi, chúng ta có $P$ là một tập quy nạp được tách ra từ $\mathcal{M}$. Vì vậy, $P$ chính là $\mathcal{M}$, kéo theo 
+Qua những lập luận vừa rồi, chúng ta có $P$ là một tập quy nạp được tách ra từ $\mathcal{M}$. Vì vậy, $P$ chính là $\mathcal{M}$, kéo theo
 \begin{equation*}
-   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leqslant n \land n \leqslant m).
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leqslant n \lor n \leqslant m).
 \end{equation*}
-Chúng ta có $\leqslant$ là một quan hệ toàn phần. Điều phải chứng minh.
+Chúng ta có $\leqslant$ là một quan hệ toàn phần trên $\mathcal{M}$. Điều phải chứng minh.
 
-\exercise Trang bị quan hệ thứ tự $\leqslant$ định nghĩa ở bài \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho tập hợp $\mathcal{M}$, gọi quan hệ thứ tự $\preccurlyeq$ cho một tập hợp $A$ có sẵn và một ánh xạ $f: \mathcal{M} \to A$ sao cho 
+\exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:lien_tiep_dong_nghich] Trang bị quan hệ thứ tự $\leqslant$ định nghĩa ở bài \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho tập hợp $\mathcal{M}$. Gọi quan hệ thứ tự $\preccurlyeq$ cho một tập hợp $A$ có sẵn, một ánh xạ $f: \mathcal{M} \to A$ và một ánh xạ $g: \mathcal{M} \to A$ sao cho
 \begin{equation*}
-   \forall m \in \mathcal{M}, f(m) \preccurlyeq f(m^+).
+   \forall m \in \mathcal{M}, \begin{cases}
+      f(m) \preccurlyeq f(m^+) \\
+      g(m^+) \preccurlyeq g(m)
+   \end{cases}.
 \end{equation*}
-Chứng minh rằng $f$ đồng biến.
+Chứng minh rằng $f$ đồng biến và $g$ nghịch biến.
 
-\solution 
+\solution[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:lien_tiep_dong_nghich]
 
 Đặt $
-   P = \{n \in \mathcal{M} \mid \forall m \in \mathcal{M}, m \leqslant n \implies f(m) \preccurlyeq f(n)\}.
-$ Xét xem $n = \varnothing$ có thuộc $P$ không; nhắc lại rằng $m \leqslant n \iff m = n \lor m \in n$, cho nên $m \leqslant \varnothing \iff m = \varnothing \lor m \in \varnothing$. Mà, không có phần tử nào trong một tập rỗng nên phải có $m \leqslant \varnothing \iff m = \varnothing$. Điều này dễ dàng dẫn đến $f(m) = f(\varnothing)$ nên $m \leqslant \varnothing \implies f(m) \preccurlyeq f(\varnothing)$. Có $\varnothing \in P$.
+   P = \left\{n \in \mathcal{M} \mid \forall m \in \mathcal{M}, m \leqslant n \implies \left(
+      f(m) \preccurlyeq f(n) \land
+      g(n) \preccurlyeq g(m)
+   \right)\right\}.
+$ Xét xem $n = \varnothing$ có thuộc $P$ không; nhắc lại rằng $m \leqslant n \iff m = n \lor m \in n$, cho nên $m \leqslant \varnothing \iff m = \varnothing \lor m \in \varnothing$. Mà, không có phần tử nào trong một tập rỗng nên phải có $m \leqslant \varnothing \iff m = \varnothing$. Điều này dễ dàng dẫn đến $f(m) = f(\varnothing)$ và $g(\varnothing) = g(m)$ nên $m \leqslant \varnothing \implies \begin{cases}
+   f(m) \preccurlyeq f(n) \\
+   g(n) \preccurlyeq g(m)
+\end{cases}$. Có $\varnothing \in P$.
 
-Tiếp theo, như thường lệ, hãy bổ sung giả thiết đã có $n \in P$. 
+Tiếp theo, như thường lệ, hãy bổ sung giả thiết đã có $n \in P$. Với $m \leqslant n^+$, có thể $m < n^+$\footnote{Chúng ta định nghĩa $<$ là quan hệ thứ tự nghiêm ngặt sinh từ $\leqslant$.} hoặc $m = n^+$. Khả năng thứ hai suy ra đồng thời $f(m) \preccurlyeq f(n^+)$ và $g(n^+) \preccurlyeq g(m)$ là hiển nhiên. Khả năng còn lại, từ định nghĩa của $<$, thu được $m \in n^+$. Điều đó có nghĩa $m \in n$ hoặc $m = n$, cả hai trường hợp đều dẫn ra $m \leqslant n$. Do $n \in P$, chúng ta có $f(m) \preccurlyeq f(n) \land g(n) \preccurlyeq g(m)$. Kết hợp với $f(n) \preccurlyeq f(n^+) \land g(n^+) \preccurlyeq g(n)$ từ giả thiết sẵn có dẫn đến $f(m) \preccurlyeq f(n^+)$ và $g(n^+) \preccurlyeq g(m)$. Vì vậy, do tính chất bắc cầu, với mọi $m \in \mathcal{M}$, $m \leqslant n^+ \implies \left(f(m) \preccurlyeq f(n^+) \land g(n^+) \preccurlyeq g(m)\right)$. Vậy, $n^+ \in P$ mỗi khi $n \in P$.
 
+Như vậy, khẳng định được $P$ là tập quy nạp. Vì $P$ tách ra từ $\mathcal{M}$ mà $\mathcal{M}$ là tập quy nạp nhỏ nhất nên $P = \mathcal{M}$. Do đó, sử dụng tính chất của $P$, suy ra
+\begin{equation*}
+   \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, (m \leqslant n \implies \left(f(m) \preccurlyeq f(n) \land g(n) \preccurlyeq g(m)\right)).
+\end{equation*}
+Qua đó, $f$ tăng và $g$ giảm. Điều phải chứng minh.
