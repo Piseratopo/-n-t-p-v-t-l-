@@ -185,8 +185,8 @@ Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng.
       \end{cases}.
    \]
    \item Sử dụng quan hệ thứ tự toàn phần $\leqslant$ được xác định ở \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho các phần tử trong $\mathbb{N}$, chứng minh rằng $D$ đồng biến và $T$ nghịch biến. 
-   \item Chứng minh $\forall n \in \mathbb{N}, D(n) \preccurlyeq T(n)$.
-   \item Đặt $\mathcal{D} = \bigcup_{i \in \mathbb{N}}(D(i))$ và $\mathcal{T} = \bigcap_{i \in \mathbb{N}}(T(i))$. Chứng minh rằng $\mathcal{D} \preccurlyeq \mathcal{T}$.
+   \item Đặt $\mathcal{D} = \bigcup_{i \in \mathbb{N}}(D(i))$ và $\mathcal{T} = \bigcap_{i \in \mathbb{N}}(T(i))$. Gọi $G$ thuộc $\mathfrak{P}(A)$ sao cho $S(G) = G$. Chứng minh rằng $\mathcal{D} \preccurlyeq G$ và $G \preccurlyeq \mathcal{T}$.
+   \item Có thể khẳng định được rằng $S(\mathcal{D}) = \mathcal{D}$ và $S(\mathcal{T}) = \mathcal{T}$ được không? Tại sao?
 \end{enumerate}
 
 \solution
@@ -202,4 +202,17 @@ Tương tự, khẳng định còn lại cũng sẽ được chứng minh bằng
 $$
 Ứng dụng \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:lien_tiep_dong_nghich} để có được $T$ đơn điệu giảm. Qua đó, điều phải chứng minh.
 
+\stepSubexercise Gọi $C = \{n \in \mathbb{N} \mid D(n) \preccurlyeq G\}$. Dễ thấy $0 \in C$ ($D(0) = \varnothing$). Nếu như có $n \in C$, tức $D(n) \preccurlyeq G$. Sử dụng giả thiết $S$ tăng, $S(D(n)) \preccurlyeq S(G)$. Từ cách định nghĩa dãy $(D(n))_{n \in \mathbb{N}}$, $S(D(n)) = D(s(n))$. Từ giả thiết của phần, $S(G) = G$. Vì thế, $D(s(n)) \preccurlyeq G$, có nghĩa là $s(n) \in C$. Bằng tính chất quy nạp của tập số tự nhiên, khẳng định được $C = \mathbb{N}$. Suy ra, $$
+   \forall n \in \mathbb{N}, D(n) \preccurlyeq G.
+$$
+Với mọi $d \in \mathcal{D}$, tồn tại số tự nhiên $i$ sao cho $d \in D(i)$. Từ khẳng định ở những câu trước, $D(i) \subseteq G$. Do đó, $d \in G$. Kết luận được $\mathcal{D} \subseteq G$, tức $\mathcal{D} \preccurlyeq G$.
 
+Đặt $H = \{n \in \mathbb{N} \mid G \preccurlyeq T(n)\}$. Hiển nhiên $0 \in C$ ($T(0) = A$ và $G \subseteq A$). Với giả thiết quy nạp $n \in H$, do $S$ đồng biến, $S(G) \preccurlyeq S(T(n))$. Mặt khác, $\begin{cases}
+   S(G) = G \\
+   S(T(n)) = T(s(n))
+\end{cases}$, cho nên $G \preccurlyeq T(s(n))$, hay $s(n) \in H$. Hệ quả của chứng minh quy nạp lần này là, với $t \in G$, mọi $i \in \mathbb{N}$ đều phải thỏa mãn $t \in T(i)$. $\mathbb{N}$ khác rỗng, nên có được $t \in \mathcal{T}$. Vì vậy, $G \preccurlyeq \mathcal{T}$. Điều phải chứng minh.
+
+\stepSubexercise Không. Ví dụ, chọn $A = \mathbb{N} \times \{0; 1\}$. Đặt $E = \left(\mathbb{N} \setminus \{0\}\right) \times \{0\}$ và $E = \left(\mathbb{N} \setminus \{0\}\right) \times \{1\}$. Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ bởi $S(x) = P(x) \cup Q(x)$, trong đó, với mọi $x \in \mathfrak{P}(A)$,
+\begin{itemize}
+   \item $P(x) = \{(1; 0)\} \cup \phuNom(x) \cup \phuNomMo(x)$, với 
+\end{itemize}

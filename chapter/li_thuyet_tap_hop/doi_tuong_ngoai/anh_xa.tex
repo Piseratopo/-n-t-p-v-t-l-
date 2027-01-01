@@ -346,7 +346,13 @@ Xét một phần tử $d$ bất kì thuộc $D$. Từ định nghĩa hợp củ
    f(D) \subseteq D
 \end{cases}$, suy ra $D = f(D)$. Sự tồn tại của $G$ theo yêu cầu đã được chứng minh.
 
-Chúng ta cũng có thể giải bài tập này theo một cách khác. Đặt $H = \{A \in \mathfrak{P}(x) \mid f(A) \subseteq A\}$ và $I = \bigcap H$. Xét quan hệ giữa $I$ và một tập $J$ bất kì thuộc $H$.
+Chúng ta cũng có thể giải bài tập này theo một cách khác. Đặt $H = \{A \in \mathfrak{P}(x) \mid f(A) \subseteq A\}$ và $I = \bigcap H$. Xét quan hệ giữa $I$ và một tập $J$ bất kì thuộc $H$. Với mọi phần tử $i \in I$, theo định nghĩa $\bigcap$, $\forall J \in H, i \in J$. Vì vậy, \begin{equation*}
+   \forall J \in H, I \subseteq J.
+\end{equation*}
+Từ đó, $f(I) \subseteq f(J)$. Lại có $f(J) \subseteq J$ từ việc $J \in H$, cho nên $\forall J \in H, f(I) \subseteq J$. Xét một phần tử $k$ tùy ý thuộc vào $f(I)$, chúng ta có $\forall J \in H, k \in J$ suy ra từ mệnh đề ngay trước đó. Ngoài ra, do $f$ là một ánh xạ từ $\mathfrak{P}(x)$ đến chính nó, $f(x)$ xác định và $f(x) \in \mathfrak{P}(x)$; dẫn đến $f(x) \subseteq x$. Qua đó, $x \in H$\footnote{Tương tự như $H$, $C$ cũng có thể được chứng minh là không rỗng. Bạn đọc có thể dễ dàng kiểm chứng rằng $\varnothing \in C$.}. Điều vừa rồi là quan trọng bởi khi này, \begin{equation*}
+   \forall J \in H, k \in J \implies \exists J \in H, k \in J
+\end{equation*}
+mới được khẳng định đúng. Tổng hợp lại, $k \in \bigcap H$ với mọi $k \in f(I)$, hay $k \in I$. Vì vậy, $f(I) \subseteq I$. Giả thiết đề bài cho chúng ta thêm $f(f(I)) \subseteq f(I)$, kéo theo $f(I) \in H$, và $I \subseteq f(I)$. Kết hợp hai ý, $f(I) = I$. Nhận thấy rằng, $I$ cũng là một tập có thể ví dụ cho sự tồn tại của $G$.
 
 \subsection{Tích hai ánh xạ}
 
