@@ -89,7 +89,7 @@ Chứng minh rằng $\leqslant$ là một quan hệ thứ tự toàn phần tron
 
 Với mọi số tự nhiên Phôn Nôi-man $m$, $m = m$ cho nên $m \leqslant m$ là chắc chắn. Chúng ta có tính chất phản xạ của $\leqslant$.
 
-Với mọi $m$ và $n$ cùng là số tự nhiên Phôn Nôi-man, hãy giả sử có được $m \leqslant n$ và $n \leqslant m$ để đi chứng minh $m = n$. Từ $m \leqslant n$, hai khả năng có thể xảy ra. Bỏ qua một khả năng hiển nhiên, xét $m \in n$, có $m \neq n$ và $n \notin m$ do \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_co_so:khong_tu_thuoc}. Nhưng khi đó, sẽ có mâu thuẫn với giả thiết $n \leqslant m$. Vì vậy, chỉ xảy ra khả năng hiển nhiên, và dễ thấy $\leqslant$ có tính phản đối xứng.
+Với mọi $m$ và $n$ cùng là số tự nhiên Phôn Nôi-man, hãy giả sử có được $m \leqslant n$ và $n \leqslant m$ để đi chứng minh $m = n$. Từ $m \leqslant n$, hai khả năng có thể xảy ra. Bỏ qua một khả năng hiển nhiên, xét $m \in n$, có $m \neq n$ và $n \notin m$ do \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_co_so:khong_tu_thuoc}. Nhưng khi đó, sẽ có mâu thuẫn với giả thiết $n \leqslant m$. Vì vậy, chỉ xảy ra khả năng hiển nhiên, và dễ thấy $\leqslant$ có tính phản đối xứng.
 
 Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả thiết $m \leqslant n \land n \leqslant p$. Khi đó, $\left[\begin{array}{l}
       m \in n \\
@@ -102,7 +102,7 @@ Cuối cùng, xét $m$, $n$ và $p$ đều nằm trong $\mathcal{M}$ với giả
    \item Trường hợp $m = n$ và $n = p$. Khi đó, $m = p$, suy ra $m \leqslant p$.
    \item Trường hợp $m = n$ và $n \in p$. Sử dụng nguyên lí không thể phân biệt được của các đối tượng đồng nhất, $m \in p$, và theo định nghĩa, $m \leqslant p$.
    \item Trường hợp $m \in n$ và $n = p$. Có $m \in p$, dẫn đến $m \leqslant p$.
-   \item Trường hợp $m \in n$ và $n \in p$. Do $p \in \mathcal{M}$ là tập bắc cầu (nhắc lại từ \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau}), $n \subseteq p$. $m$ là một phần tử trong $n$ nên cũng là một phần tử trong $p$. Từ đó, $m \leqslant p$.
+   \item Trường hợp $m \in n$ và $n \in p$. Do $p \in \mathcal{M}$ là tập bắc cầu (nhắc lại từ \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:tap_bac_cau}), $n \subseteq p$. $m$ là một phần tử trong $n$ nên cũng là một phần tử trong $p$. Từ đó, $m \leqslant p$.
 \end{itemize}
 Mọi trường hợp đều kết luận được \begin{equation*}
    \forall m \in \mathcal{M}, \forall n \in \mathcal{M}, \forall p \in \mathcal{M}, (m \leqslant n \land n \leqslant p \implies m \leqslant p).
@@ -141,7 +141,7 @@ Qua những lập luận vừa rồi, chúng ta có $P$ là một tập quy nạ
 \end{equation*}
 Chúng ta có $\leqslant$ là một quan hệ toàn phần trên $\mathcal{M}$. Điều phải chứng minh.
 
-\exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:lien_tiep_dong_nghich] Trang bị quan hệ thứ tự $\leqslant$ định nghĩa ở bài \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho tập hợp $\mathcal{M}$. Gọi quan hệ thứ tự $\preccurlyeq$ cho một tập hợp $A$ có sẵn, một ánh xạ $f: \mathcal{M} \to A$ và một ánh xạ $g: \mathcal{M} \to A$ sao cho
+\exercise[ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:lien_tiep_dong_nghich] Trang bị quan hệ thứ tự $\leqslant$ định nghĩa ở bài \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho tập hợp $\mathcal{M}$. Gọi quan hệ thứ tự $\preccurlyeq$ cho một tập hợp $A$ có sẵn, một ánh xạ $f: \mathcal{M} \to A$ và một ánh xạ $g: \mathcal{M} \to A$ sao cho
 \begin{equation*}
    \forall m \in \mathcal{M}, \begin{cases}
       f(m) \preccurlyeq f(m^+) \\

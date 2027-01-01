@@ -133,7 +133,7 @@ Gọi $g$ là quan hệ từ $\mathcal{A} \times \mathbb{N} \to A$ với định
       x \notin A(n) \land z = \bar{a}
    \end{array}\right.\right)\right).
 \end{equation*}
-Với mọi $d \in \mathcal{A} \times \mathbb{N}$, tồn tại duy nhất $x \in \mathcal{A}$ và chỉ một $n \in \mathbb{N}$ sao cho $d = (x; n)$. Khi đó, có hai trường hợp có thể xảy ra: $x$ thuộc $A(n)$ hoặc $x$ không thuộc $A(n)$. Trong mọi trường hợp, chúng ta chỉ có thể xác định được một $z$ tương ứng $x$ cho trước \footnote{Lập luận này tương tự như việc xây dựng $h$ trong lời giải \refex{ex:li_thuyet_tap_hop:xay_dung_so:day:cap_day}.}. Suy ra, $$\forall d \in \mathcal{A} \times \mathbb{N}, \exists ! z \in \mathcal{A}, d\;g\;z.$$ 
+Với mọi $d \in \mathcal{A} \times \mathbb{N}$, tồn tại duy nhất $x \in \mathcal{A}$ và chỉ một $n \in \mathbb{N}$ sao cho $d = (x; n)$. Khi đó, có hai trường hợp có thể xảy ra: $x$ thuộc $A(n)$ hoặc $x$ không thuộc $A(n)$. Trong mọi trường hợp, chúng ta chỉ có thể xác định được một $z$ tương ứng $x$ cho trước \footnote{Lập luận này tương tự như việc xây dựng $h$ trong lời giải \exref{ex:li_thuyet_tap_hop:xay_dung_so:day:cap_day}.}. Suy ra, $$\forall d \in \mathcal{A} \times \mathbb{N}, \exists ! z \in \mathcal{A}, d\;g\;z.$$ 
 Do đó, $g$ là một ánh xạ từ $\mathcal{A} \times \mathbb{N}$ vào $\mathcal{A}$. 
 
 Gọi $h$ là quan hệ từ $\mathcal{A} \to \mathbb{N}$ đến $\mathbb{N}$ xác định là
@@ -142,7 +142,7 @@ Gọi $h$ là quan hệ từ $\mathcal{A} \to \mathbb{N}$ đến $\mathbb{N}$ x�
 \end{equation*}
 Với mọi $d \in \mathcal{A} \times \mathbb{N}$, vì biểu diễn $d = (x; n)$ là duy nhất nên chỉ xác định được một $m = s(n)$. Suy ra $h$ là một ánh xạ.
 
-Áp dụng kết quả của \refex{ex:li_thuyet_tap_hop:xay_dung_so:day:cap_day}, từ hai tập hợp khác rỗng $\mathcal{A}$ và $\mathbb{N}$, phần tử $\bar{a} \in \mathcal{A}$, $0 \in \mathbb{N}$ xác định từ trước, hai ánh xạ $g$ và $h$, chúng ta có duy nhất một cặp dãy vô hạn $(a(n))_{n \in \mathbb{N}}$ trong $\mathcal{A}$ và $(b(n))_{n \in \mathbb{N}}$ trong $\mathbb{N}$ sao cho 
+Áp dụng kết quả của \exref{ex:li_thuyet_tap_hop:xay_dung_so:day:cap_day}, từ hai tập hợp khác rỗng $\mathcal{A}$ và $\mathbb{N}$, phần tử $\bar{a} \in \mathcal{A}$, $0 \in \mathbb{N}$ xác định từ trước, hai ánh xạ $g$ và $h$, chúng ta có duy nhất một cặp dãy vô hạn $(a(n))_{n \in \mathbb{N}}$ trong $\mathcal{A}$ và $(b(n))_{n \in \mathbb{N}}$ trong $\mathbb{N}$ sao cho 
 \begin{equation*}
    \begin{cases}
          a(0) = \bar{a} \land b(0) = \bar{b} \\
@@ -184,17 +184,22 @@ Xác định $S: \mathfrak{P}(A) \to \mathfrak{P}(A)$ là một ánh xạ tăng.
          \forall n \in \mathbb{N}, T(s(n)) = S(T(n))
       \end{cases}.
    \]
-   \item Sử dụng quan hệ thứ tự toàn phần $\leqslant$ được xác định ở \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho các phần tử trong $\mathbb{N}$, chứng minh rằng $D$ đồng biến và $T$ nghịch biến. 
-   \item Chứng minh $\forall n \in \mathbb{N}, D(n) \subseteq T(n)$.
-   \item Đặt $\mathcal{D} = \bigcup_{i \in \mathbb{N}}(D(i))$ và $\mathcal{T} = \bigcap_{i \in \mathbb{N}}(T(i))$. Gọi $G$ là một phần tử trong $\mathfrak{P}(A)$ thỏa mãn $G = S(G)$. Chứng minh rằng $\mathcal{D} \subseteq G$ và $G \subseteq \mathcal{T}$.
-   \item Có tồn tại ánh xạ $S$ sao cho $\mathcal{D} \neq S(\mathcal{D})$ và $\mathcal{T} \neq S(\mathcal{T})$ không?
+   \item Sử dụng quan hệ thứ tự toàn phần $\leqslant$ được xác định ở \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:dn_nho_hon_bang} cho các phần tử trong $\mathbb{N}$, chứng minh rằng $D$ đồng biến và $T$ nghịch biến. 
+   \item Chứng minh $\forall n \in \mathbb{N}, D(n) \preccurlyeq T(n)$.
+   \item Đặt $\mathcal{D} = \bigcup_{i \in \mathbb{N}}(D(i))$ và $\mathcal{T} = \bigcap_{i \in \mathbb{N}}(T(i))$. Chứng minh rằng $\mathcal{D} \preccurlyeq \mathcal{T}$.
 \end{enumerate}
 
 \solution
 
+%  Sử dụng \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:bst}, điều phải chứng minh là hiển nhiên. 
+
 \resetSubexercise Theo định lí đệ quy, với ánh xạ $S$ và giá trị ban đầu $\varnothing$, tồn tại duy nhất dãy $(D(n))_{n \in \mathbb{N}}$ trong $\mathfrak{P}(A)$ thỏa $D(0) = \varnothing$ và $\forall n, D(s(n)) = S(D(n))$. Tương tự, với giá trị ban đầu là $A$, tồn tại duy nhất dãy $(T(n))_{n \in \mathbb{N}}$ thỏa $T(0) = A$ và $\forall n, T(s(n)) = S(T(n))$. Điều phải chứng minh.
 
-\stepSubexercise Chúng ta sẽ khẳng định $\forall n \in \mathbb{N}, D(n) \preccurlyeq D(s(n))$ bằng quy nạp. Xét trường hợp cơ sở --- $n = 0$ ---, có $D(0) = \varnothing$, là tập con của mọi tập hợp. Điều này có nghĩa là $D(0) \subseteq D(s(0))$, tức $D(0) \preccurlyeq D(s(0))$. Tiếp theo, xét trường hợp quy nạp, giả sử có $n$ thỏa mãn $D(n) \preccurlyeq D(s(n))$. Do $S$ là một ánh xạ tăng, $S(D(n)) \preccurlyeq S(D(s(n)))$, hay $D(s(n)) = D(s(s(n)))$. Khẳng định cũng đúng với $s(n)$. Chúng ta đã chứng minh $D(n) \preccurlyeq D(s(n))$ đúng với mọi $n$ tự nhiên bằng quy nạp. Vì thế, sử dụng kết quả \refex{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:anh_xa_dong_bien}, $D$ là ánh xạ đơn điệu tăng.
+\stepSubexercise Chúng ta sẽ khẳng định $\forall n \in \mathbb{N}, D(n) \preccurlyeq D(s(n))$ bằng quy nạp. Xét trường hợp cơ sở --- $n = 0$ ---, có $D(0) = \varnothing$, là tập con của mọi tập hợp. Điều này có nghĩa là $D(0) \subseteq D(s(0))$, tức $D(0) \preccurlyeq D(s(0))$. Tiếp theo, xét trường hợp quy nạp, giả sử có $n$ thỏa mãn $D(n) \preccurlyeq D(s(n))$. Do $S$ là một ánh xạ tăng, $S(D(n)) \preccurlyeq S(D(s(n)))$, hay $D(s(n)) \preccurlyeq D(s(s(n)))$. Mệnh đề cũng đúng với $s(n)$. Chúng ta đã chứng minh $D(n) \preccurlyeq D(s(n))$ đúng với mọi $n$ tự nhiên bằng quy nạp. Vì thế, sử dụng kết quả \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:lien_tiep_dong_nghich}, $D$ là ánh xạ đơn điệu tăng.
 
-Tương tự với khẳng định còn lại, chúng ta cũng sẽ chứng minh bằng quy nạp. Nếu $n = 0$, có $T(0) = A$ dẫn đến $S(T(0)) = S(A)$. Từ định nghĩa của $S$, $S(A) \in \mathfrak{P}(A)$. Do đó, $S(T(0)) \subseteq A$, hay $T(s(0)) \subseteq T(0)$. Khẳng định $T(s(n)) \subseteq T(n)$
+Tương tự, khẳng định còn lại cũng sẽ được chứng minh bằng quy nạp. Nếu $n = 0$, có $T(0) = A$ dẫn đến $S(T(0)) = S(A)$. Từ định nghĩa của $S$, $S(A) \in \mathfrak{P}(A)$. Do đó, $S(T(0)) \subseteq A$, hay $T(s(0)) \subseteq T(0)$. Đến bước quy nạp, nếu như $n$ thỏa mãn $T(s(n)) \preccurlyeq T(n)$, $S(T(s(n))) \preccurlyeq S(T(n))$ do $S$ tăng. Từ định nghĩa xây dựng dãy vô hạn $(T(n))_{n \in \mathbb{N}}$, $T(s(s(n))) \preccurlyeq T(s(n))$. Bước quy nạp là hoàn tất, và vì thế, $$
+   \forall n \in \mathbb{N}, T(s(n)) \preccurlyeq T(n).
+$$
+Ứng dụng \exref{ex:li_thuyet_tap_hop:tien_de_nang_cao:tien_de_vo_han:lien_tiep_dong_nghich} để có được $T$ đơn điệu giảm. Qua đó, điều phải chứng minh.
+
 

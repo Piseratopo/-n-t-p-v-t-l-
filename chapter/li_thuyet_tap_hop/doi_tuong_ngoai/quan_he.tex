@@ -732,7 +732,7 @@ Từ đó, $R|_{u \times v} = R \cap (u \times v).$ Đây chính là điều ph�
    
 \solution[ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh]
 
-\resetSubexercise Giả sử $A \subseteq B$. Xét phần tử $a \in \Dom\left(R|_{A \times y}\right)$, theo định nghĩa của tập xác định, tồn tại phần tử $b \in y$ sao cho bộ $(a; b) \in R|_{A \times y}$. Vì $R|_{A \times y} = R \cap (A \times y)$ theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh} nên chúng ta có $(a; b) \in R$ và $a \in A$. Do giả thiết $A \subseteq B$ kéo theo $a \in B$, dẫn đến bộ $(a; b) \in B \times y$. Từ đó, chúng ta có
+\resetSubexercise Giả sử $A \subseteq B$. Xét phần tử $a \in \Dom\left(R|_{A \times y}\right)$, theo định nghĩa của tập xác định, tồn tại phần tử $b \in y$ sao cho bộ $(a; b) \in R|_{A \times y}$. Vì $R|_{A \times y} = R \cap (A \times y)$ theo \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh} nên chúng ta có $(a; b) \in R$ và $a \in A$. Do giả thiết $A \subseteq B$ kéo theo $a \in B$, dẫn đến bộ $(a; b) \in B \times y$. Từ đó, chúng ta có
 \begin{equation*}
    (a; b) \in R \cap (B \times y)
 \end{equation*}
@@ -853,7 +853,7 @@ Chúng ta đã chứng minh được hệ quả đã được đưa ra. Sử d�
    \Dom\left(R|_{v\times y}\right) = \Dom(R) \cap v \\
    \Imf\left(R|_{x \times w}\right) = \Imf(R) \cap w
 \end{cases}.$$
-Thật vậy, theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh} và định nghĩa tập xác định, với mọi $a$, 
+Thật vậy, theo \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:quan_he_cam_sinh} và định nghĩa tập xác định, với mọi $a$, 
 \begin{align*}
    a \in \Dom\left(R|_{v\times y}\right) &\iff \exists b \in y, (a; b) \in R \cap (v \times y); \\
    a \in \Dom\left(R|_{v\times y}\right) &\iff \exists b \in y, \begin{cases}
@@ -1065,7 +1065,7 @@ Ngoài ra, dễ thấy $d \in y$. Bởi vì $A$ và $B$ đều thuộc $\mathfra
 \end{cases}$ nên $e = f$. Suy ra $e \in B$, dẫn đến $e \in A \cap B$. Qua đó, có được $(e; d) \in R \cap ((A \cap B) \times y)$ hay $d \in \Imf\left(R|_{(A \cap B) \times y}\right)$. Vì vậy, \begin{equation*}
    \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right) \subseteq \Imf\left(R|_{(A \cap B) \times y}\right).
 \end{equation*}
-Kết hợp với $\Imf\left(R|_{(A \cap B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right)$ đã chứng minh trong \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh}, chúng ta kết luận được \begin{equation*}
+Kết hợp với $\Imf\left(R|_{(A \cap B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right)$ đã chứng minh trong \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh}, chúng ta kết luận được \begin{equation*}
    \Imf\left(R|_{(A \cap B) \times y}\right) = \Imf\left(R|_{A \times y}\right) \cap \Imf\left(R|_{B \times y}\right).
 \end{equation*}
 
@@ -1074,7 +1074,7 @@ Nếu $d \in \Imf\left(R|_{(A \setminus B) \times y}\right)$, tồn tại $g \in
 Giả sử rằng $d \in \Imf\left(R|_{B \times y}\right)$. Tồn tại $h \in B$ sao cho $h\;R\;d$. Do $g\;R\;d$ và $h\;R\;d$ nên $g = h$, dẫn đến việc $g \in B$, mâu thuẫn với $g \in A \setminus B$. Sử dụng chứng minh bằng phản chứng, chúng ta có $d \notin \Imf\left(R|_{B \times y}\right)$, và vì vậy, \begin{equation*}
    d \in \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right).
 \end{equation*}
-Do đó, $\Imf\left(R|_{(A \setminus B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$. Thêm vào đó, do đã có $\Imf\left(R|_{(A \setminus B) \times y}\right) \supseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$ trong \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh}, \begin{equation*}
+Do đó, $\Imf\left(R|_{(A \setminus B) \times y}\right) \subseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$. Thêm vào đó, do đã có $\Imf\left(R|_{(A \setminus B) \times y}\right) \supseteq \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right)$ trong \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:dom_imf_cam_sinh}, \begin{equation*}
    \Imf\left(R|_{(A \setminus B) \times y}\right) = \Imf\left(R|_{A \times y}\right) \setminus \Imf\left(R|_{B \times y}\right).
 \end{equation*}
 
@@ -1771,12 +1771,12 @@ và vì vậy, $S$ có tính bắc cầu.
 
 Do $S$ đều có tính phản xạ, đối xứng và bắc cầu nên chúng ta có quan hệ tương đương $S$, hay nói theo cách khác, điều phải chứng minh.
 
-\stepSubexercise Xét $d$ là phần tử bất kì thuộc $\mathscr{U}/S$. Vì $\mathscr{U}/S$ là phân hoạch của $\mathscr{U}$ theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong} nên $d$ không rỗng, có nghĩa là tồn tại $e \in d$. Vì $R$ phản xạ nên $e\;R\;e$, dẫn đến $d \preccurlyeq d$. Vậy, $\preccurlyeq$ có tính phản xạ.
+\stepSubexercise Xét $d$ là phần tử bất kì thuộc $\mathscr{U}/S$. Vì $\mathscr{U}/S$ là phân hoạch của $\mathscr{U}$ theo \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong} nên $d$ không rỗng, có nghĩa là tồn tại $e \in d$. Vì $R$ phản xạ nên $e\;R\;e$, dẫn đến $d \preccurlyeq d$. Vậy, $\preccurlyeq$ có tính phản xạ.
 
 Bổ sung thêm $g \in \mathscr{U}/S$ vào lập luận. Nếu $d \preccurlyeq g$ và $g \preccurlyeq d$, tồn tại $h$ và $k$ thuộc $d$ và $i$, $j$ thuộc $g$ sao cho $h\;R\;i$ và $j\;R\;k$. Cần nhớ lại rằng $d$ và $g$ đều là lớp tương đương mô-đun $S$, cho nên $\begin{cases}
    (h; k) \in d^2 \\
    (i; j) \in g^2
-\end{cases}$ kéo theo $h\;S\;k$ và $i\;S\;j$. Từ định nghĩa của $S$, chúng ta lại có $k\;R\;h$ và $i\;R\;j$. Khi đó, $h\;R\;j$ (do $h\;R\;i$ và $i\;R\;j$) và $j\;R\;h$ (do $j\;R\;k$ và $k\;R\;h$), suy ra $h\;S\;j$, và $j$ thuộc lớp tương đương $d$. $d$ và $g$ cùng thuộc phân hoạch $\mathscr{U}/S$ theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong} có chung phần tử $j$ nên $d = g$. Chúng ta có tính phản đối xứng của $\preccurlyeq$.
+\end{cases}$ kéo theo $h\;S\;k$ và $i\;S\;j$. Từ định nghĩa của $S$, chúng ta lại có $k\;R\;h$ và $i\;R\;j$. Khi đó, $h\;R\;j$ (do $h\;R\;i$ và $i\;R\;j$) và $j\;R\;h$ (do $j\;R\;k$ và $k\;R\;h$), suy ra $h\;S\;j$, và $j$ thuộc lớp tương đương $d$. $d$ và $g$ cùng thuộc phân hoạch $\mathscr{U}/S$ theo \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong} có chung phần tử $j$ nên $d = g$. Chúng ta có tính phản đối xứng của $\preccurlyeq$.
 
 Gọi thêm $l \in \mathscr{U}/S$ để có thể giả sử $d \preccurlyeq g$ và $g \preccurlyeq l$. Sử dụng lại $h \in d$ và $i \in g$ thỏa mãn $h\;R\;i$. Vì $g \preccurlyeq l$, tồn tại $m \in g$ và $n \in l$ sao cho $m\;R\;n$. $i$ và $m$ cùng thuộc $g$ nên có được $i\;R\;m$. Có 
 \begin{align*}
@@ -1908,7 +1908,7 @@ $$
 \right..
 $$
 
-$h \prec j \land j \prec l$ cho $h \prec l$ và hệ quả  $(h; i)\,L\,(l; m)$ theo tính bắc cầu của $\prec$ trong \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:tinh_chat_thu_tu_nghiat}. Hai trường hợp tiếp theo cũng suy ra $h \prec l$ và hệ quả y hệt do thay thế bằng nhau. Trường hợp cuối cùng, chúng ta có $h = l$ và $i \preccurlyeq m$, đều do tính bắc cầu. Điều này cũng cho $(h; i)\,L\,(l; m)$ theo định nghĩa của $L$. Qua đó, tổng hợp các trường hợp, 
+$h \prec j \land j \prec l$ cho $h \prec l$ và hệ quả  $(h; i)\,L\,(l; m)$ theo tính bắc cầu của $\prec$ trong \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:tinh_chat_thu_tu_nghiat}. Hai trường hợp tiếp theo cũng suy ra $h \prec l$ và hệ quả y hệt do thay thế bằng nhau. Trường hợp cuối cùng, chúng ta có $h = l$ và $i \preccurlyeq m$, đều do tính bắc cầu. Điều này cũng cho $(h; i)\,L\,(l; m)$ theo định nghĩa của $L$. Qua đó, tổng hợp các trường hợp, 
 \begin{equation*}
    (h; i)\,L\,(l; m),
 \end{equation*}
@@ -1967,7 +1967,7 @@ Gọi $\mathscr{E} = \{\varnothing\}$ và $K = \varnothing$. Xét quan hệ
 \begin{equation*}
    \preccurlyeq\;=\{(\varnothing; \varnothing)\}.
 \end{equation*}
-Dễ dàng kiểm chứng được rằng $\preccurlyeq$ là một quan hệ thứ tự toàn phần trên $\mathscr{E}$, và hiển nhiên rằng $\varnothing$ là phần tử nhỏ nhất trong $\mathscr{E}$. Theo \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:max_inf_cua_tap_rong} chúng ta đã chứng minh
+Dễ dàng kiểm chứng được rằng $\preccurlyeq$ là một quan hệ thứ tự toàn phần trên $\mathscr{E}$, và hiển nhiên rằng $\varnothing$ là phần tử nhỏ nhất trong $\mathscr{E}$. Theo \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:max_inf_cua_tap_rong} chúng ta đã chứng minh
 \begin{equation*}
    \min_{\preccurlyeq} (\mathscr{E}) = \sup_{(\mathscr{E}; \preccurlyeq)} (\varnothing),
 \end{equation*}

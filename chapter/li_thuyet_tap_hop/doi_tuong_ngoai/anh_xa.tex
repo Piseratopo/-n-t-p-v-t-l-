@@ -346,6 +346,8 @@ Xét một phần tử $d$ bất kì thuộc $D$. Từ định nghĩa hợp củ
    f(D) \subseteq D
 \end{cases}$, suy ra $D = f(D)$. Sự tồn tại của $G$ theo yêu cầu đã được chứng minh.
 
+Chúng ta cũng có thể giải bài tập này theo một cách khác. Đặt $H = \{A \in \mathfrak{P}(x) \mid f(A) \subseteq A\}$ và $I = \bigcap H$. Xét quan hệ giữa $I$ và một tập $J$ bất kì thuộc $H$.
+
 \subsection{Tích hai ánh xạ}
 
 Để xác định tích hai ánh xạ, chúng ta cần phải trước hết chứng minh một tính chất: Cho $f:x \to y$ và $g: y \to z$. Gọi quan hệ $h$ từ $x$ đến $z$ xác định bởi $h = g \circ f$. Theo định nghĩa quan hệ hợp, 
@@ -615,7 +617,7 @@ Không xét đơn ánh nữa, chúng ta hãy thử xem xét một điều kiện
    \caption{Minh họa ánh xạ \coloringDodgerblue{$f$} là toàn ánh và ánh xạ \coloringCrimson{$g$} không phải là toàn ánh.}
 \end{figure}
 
-Trong khi tác giả đưa ra ví dụ cho ánh xạ toàn ánh, tác giả sẽ dẫn nhiều kết quả có được từ \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong}. Nếu bạn đọc cảm thấy lạ lẫm với một số lập luận, bạn đọc nên dành thời gian đọc lại bài tập đó. Cho $x$ là một tập hợp được trang bị quan hệ tương đương $\sim$. Xây dựng quan hệ $q$ từ $x$ đến tập thương $\frac{x}{\sim}$ thỏa mãn
+Trong khi tác giả đưa ra ví dụ cho ánh xạ toàn ánh, tác giả sẽ dẫn nhiều kết quả có được từ \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:phan_hoach_tuong_duong}. Nếu bạn đọc cảm thấy lạ lẫm với một số lập luận, bạn đọc nên dành thời gian đọc lại bài tập đó. Cho $x$ là một tập hợp được trang bị quan hệ tương đương $\sim$. Xây dựng quan hệ $q$ từ $x$ đến tập thương $\frac{x}{\sim}$ thỏa mãn
 \begin{equation*}
    \defMath{\forall y \in x, \forall z \in \frac{x}{\sim}, \big(y\;q\;z \iff z = [y]_\sim\big)}.
 \end{equation*}
@@ -802,7 +804,7 @@ Cho nên, với mọi ánh xạ $e$ từ $B$ đến $A$, $e = e \circ \mathds{1}
 
 \solution
 
-Dễ thấy $f \circ g \circ f$ là ánh xạ từ $A$ đến $B$. Sử dụng kết quả của \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dtst}, có $f \circ (g \circ f)$ toàn ánh nên $f$ là toàn ánh, và có $(f \circ g) \circ f$ song ánh với $f$ toàn ánh nên $f$ và $f \circ g$ đều là song ánh. Suy ra, $f^{-1}$ là một song ánh và có $f^{-1} \circ (f \circ g)$ cũng là song ánh. Chúng ta có \begin{equation*}
+Dễ thấy $f \circ g \circ f$ là ánh xạ từ $A$ đến $B$. Sử dụng kết quả của \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:dtst}, có $f \circ (g \circ f)$ toàn ánh nên $f$ là toàn ánh, và có $(f \circ g) \circ f$ song ánh với $f$ toàn ánh nên $f$ và $f \circ g$ đều là song ánh. Suy ra, $f^{-1}$ là một song ánh và có $f^{-1} \circ (f \circ g)$ cũng là song ánh. Chúng ta có \begin{equation*}
    f^{-1} \circ (f \circ g) = (f^{-1} \circ f) \circ g = \mathds{1}_A \circ g = g
 \end{equation*}
 nên $g$ là song ánh. Điều phải chứng minh.
@@ -1350,7 +1352,7 @@ Vậy, $O_a = \sigma[O_a]$. Hiển nhiên $O_a$ là tập con của $A$, nên $O
 
 Xét thêm $S$ cũng thuộc $Q$. Nếu như $R \cap S \neq \varnothing$, gọi $d$ là một trong các phần tử chung của $R$ và $S$. Có ngay được $\forall C \in \mathfrak{R}, d \in C$, sử dụng thêm đặc điểm của $\mathfrak{R}$, $\forall C \in \mathfrak{R}, (d \in C \land C \text{~là $\sigma$-bất biến})$. Nếu đặt $\mathfrak{D} = \{b \in \mathfrak{P}(A) \mid d \in b \land b\text{~là $\sigma$-bất biến}\}$, suy ra được $\forall C \in \mathfrak{R}, C \in \mathfrak{D}$, kéo theo $\mathfrak{R} \subseteq \mathfrak{D}$.
 
-Giả sử $\mathfrak{R} \subsetneq \mathfrak{D}$, tồn tại $D \in \mathfrak{D}$ sao cho $D \notin \mathfrak{R}$. Nhận thấy rằng $D$ thuộc $\mathfrak{P}(A)$ và $D$ là $\sigma$-bất biến, cho nên để $D$ không nằm trong $\mathfrak{R}$ thì $r \notin D$. Gọi $E$ là một phần tử của $\mathfrak{R}$, khi đó có $E$ cũng $\sigma$-bất biến và $r \in E$. Sử dụng kết quả đã có (từ \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:bt_qhaxn}), do $\sigma$ là song ánh nên
+Giả sử $\mathfrak{R} \subsetneq \mathfrak{D}$, tồn tại $D \in \mathfrak{D}$ sao cho $D \notin \mathfrak{R}$. Nhận thấy rằng $D$ thuộc $\mathfrak{P}(A)$ và $D$ là $\sigma$-bất biến, cho nên để $D$ không nằm trong $\mathfrak{R}$ thì $r \notin D$. Gọi $E$ là một phần tử của $\mathfrak{R}$, khi đó có $E$ cũng $\sigma$-bất biến và $r \in E$. Sử dụng kết quả đã có (từ \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:quan_he:bt_qhaxn}), do $\sigma$ là song ánh nên
 \begin{equation*}
    \sigma[E\setminus D] = \sigma[E] \setminus \sigma[D] = E \setminus D.
 \end{equation*}
@@ -1406,7 +1408,7 @@ Gọi $S = A_{\complement} \circ G \circ B_{\complement} \circ F$. Thứ nhất,
    x \subseteq y &\implies (A_{\complement} \circ G \circ B_{\complement} \circ F)(x) \subseteq (A_{\complement} \circ G \circ B_{\complement} \circ F)(y); \\
    x \subseteq y &\implies S(x) \subseteq S(y).
 \end{align*}
-Dựa vào \refex{ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:bst}, tồn tại $C \in \mathfrak{P}(A)$ để $S(C) = C$. Đặt $D = f[C] = F(C)$. Gọi $m = f|_{C \times D}$. Vì $f$ là ánh xạ đơn ánh nên dễ dàng thấy được $m$ cũng là đơn ánh. Ngoài ra, $m$ toàn ánh theo cách đặt $D$, nên $m$ song ánh. Thêm vào đó, có biến đổi 
+Dựa vào \exref{ex:li_thuyet_tap_hop:doi_tuong_ngoai:anh_xa:bst}, tồn tại $C \in \mathfrak{P}(A)$ để $S(C) = C$. Đặt $D = f[C] = F(C)$. Gọi $m = f|_{C \times D}$. Vì $f$ là ánh xạ đơn ánh nên dễ dàng thấy được $m$ cũng là đơn ánh. Ngoài ra, $m$ toàn ánh theo cách đặt $D$, nên $m$ song ánh. Thêm vào đó, có biến đổi 
 \begin{align*}
    A \setminus C &= A \setminus (A_{\complement} \circ G \circ B_{\complement} \circ F)(C) = A \setminus (A \setminus (G \circ B_{\complement} \circ F)(C)); \\
    &= (G \circ B_{\complement} \circ F)(C) = (G \circ B_{\complement})(F(C)); \\
